@@ -1,7 +1,7 @@
 {
- "date": "2026-11-29",
+ "date": "2026-11-30",
  "reading_minutes": 6,
- "generated_at": "2026-11-29T06:45+00:00",
+ "generated_at": "2026-11-30T06:45+00:00",
  "markets": [
   {
    "name": "FTSE 100",
@@ -20,38 +20,38 @@
   },
   {
    "name": "VAS",
-   "value": 109.5,
-   "change_pct": 0.82
+   "value": 110.54,
+   "change_pct": 0.95
   },
   {
    "name": "VEU",
-   "value": 116.26,
-   "change_pct": 0.5
+   "value": 118.51,
+   "change_pct": 1.94
   },
   {
    "name": "VGS",
-   "value": 162.42,
-   "change_pct": 0.64
+   "value": 164.09,
+   "change_pct": 1.03
   },
   {
    "name": "GBP/CHF",
-   "value": 1.0949,
-   "change_pct": 0.11
+   "value": 1.0973,
+   "change_pct": 0.33
   },
   {
    "name": "GBP/USD",
-   "value": 1.3099,
-   "change_pct": -0.07
+   "value": 1.3081,
+   "change_pct": -0.2
   },
   {
    "name": "Gold",
-   "value": 3668.5,
-   "change_pct": 3.75
+   "value": 3682.5,
+   "change_pct": 1.18
   },
   {
    "name": "Bitcoin",
-   "value": 59442.49,
-   "change_pct": -0.71
+   "value": 60005.12,
+   "change_pct": 1.15
   }
  ],
  "sections": [
@@ -61,63 +61,81 @@
    "emoji": "🌍",
    "stories": [
     {
-     "headline": "Israeli rivals hold talks to break deadlock",
-     "summary": "Caretaker Prime Minister Benjamin Netanyahu will meet Gadi Eisenkot, who has a week to form an administration. Netanyahu has proposed a rotational government that would share the premiership with Eisenkot. Mansour Abbas, head of the Arab Ra'am party, said in a TV interview that he sees Hamas as a terrorist organisation.",
-     "link": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
+     "headline": "Spain's conservatives win, Vox kingmaker role",
+     "summary": "The People's Party and far-right Vox are on track to hold a majority of seats if they agree a coalition, ending eight years of Socialist rule under Pedro Sánchez, who has conceded defeat. Vox could enter national government for the first time since Spain returned to democracy in 1975. The PP already works with Vox in four regions, but governing nationally would be very different.",
+     "link": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
      "paywalled": false,
      "also": [
       "Al Jazeera",
-      "Bloomberg Markets"
+      "BBC World",
+      "CNBC",
+      "FT",
+      "NPR World"
      ]
     },
     {
-     "headline": "Duterte's ICC trial to begin",
-     "summary": "Rodrigo Duterte, 81, becomes the first Asian leader to go on trial at the International Criminal Court on Monday, facing crimes against humanity charges over his 'war on drugs'. The campaign killed thousands. The trial offers victims accountability that has been denied since the killings began.",
-     "link": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
+     "headline": "Trump and Meloni welcome Sánchez defeat",
+     "summary": "Donald Trump and Giorgia Meloni praised the result, which drew cheers from right-wing leaders. Sánchez was a leading leftist and vocal Trump critic. Analysts say the result could pull Madrid closer to Washington.",
+     "link": "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html",
+     "source": "CNBC",
+     "paywalled": false,
+     "also": [
+      "CNBC",
+      "FT"
+     ]
+    },
+    {
+     "headline": "Iran war disrupts Gulf shipping and Saudi sites",
+     "summary": "Iran's navy said three oil tankers hit mines in the Strait of Hormuz, blaming misleading US assurances, and the Revolutionary Guard later claimed a third tanker struck a mine. Shipping traffic remains below prewar levels. The Houthis said they targeted Saudi gas facilities and the port of Jeddah, while Saudi-led coalition forces said they struck the Houthi-held port of Ras Isa. Pakistan will send troops to help strengthen Saudi defences.",
+     "link": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says?traffic_source=rss",
+     "source": "Al Jazeera",
+     "paywalled": false,
+     "also": [
+      "BBC World",
+      "CNBC",
+      "FT",
+      "NPR World"
+     ]
+    },
+    {
+     "headline": "Kim Jong Un to visit China",
+     "summary": "North Korean leader Kim Jong Un will make a state visit to China at Xi Jinping's invitation, state media in both countries reported. He may travel by train as soon as Monday. It would be his second meeting with Xi this year, after Xi visited Pyongyang in June.",
+     "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
      "paywalled": false,
      "also": [
+      "CNBC",
       "Guardian World"
      ]
     },
     {
-     "headline": "Taiwan's ruling party gains in local elections",
-     "summary": "The DPP secured its best result in a decade, nearly doubling the number of constituencies it controls. The opposition nonetheless held the Taipei mayoralty against a Beijing critic. China insisted on 'reunification' and Taipei urged Beijing to take a pragmatic approach and engage in dialogue.",
-     "link": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
+     "headline": "Duterte goes on trial at the ICC",
+     "summary": "Former Philippine president Rodrigo Duterte is on trial before the International Criminal Court for alleged crimes against humanity. The BBC explains the historic nature of the case.",
+     "link": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
      "paywalled": false,
-     "also": [
-      "Al Jazeera",
-      "Guardian World",
-      "NPR World"
-     ]
+     "also": []
     },
     {
-     "headline": "Spain votes amid far-right surge",
-     "summary": "Spaniards went to the polls in one of the most contested and polarised elections in recent memory. The Socialist PM seeks a new term, but polls suggested a conservative victory that would need the far-right party to govern. The far right could win its first government role in half a century.",
-     "link": "https://www.aljazeera.com/news/2026/11/29/spain-votes-as-far-right-eyes-first-government-role-in-half-a-century?traffic_source=rss",
-     "source": "Al Jazeera",
+     "headline": "Israeli unity government talks collapse",
+     "summary": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot ended talks on a unity government after a two-hour meeting on Sunday without agreement. Both had sought to bridge what were described as substantial differences. No further talks are planned, according to reports.",
+     "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
      "paywalled": false,
      "also": [
       "NPR World"
      ]
     },
     {
-     "headline": "Myanmar air strikes kill dozens",
-     "summary": "Air strikes by Myanmar's military government have killed dozens of civilians across the country in recent days, including strikes on a wedding venue and a school. The reports come from BBC World coverage.",
-     "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+     "headline": "Los Angeles hit by magnitude 5.0 earthquake",
+     "summary": "A magnitude 5.0 earthquake and several aftershocks struck Los Angeles, the largest in Southern California in more than a decade. Windows at LAX were shattered and some stores and residents reported damage.",
+     "link": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
      "paywalled": false,
-     "also": []
-    },
-    {
-     "headline": "Israeli strike kills two at Gaza clinic",
-     "summary": "Two staff were killed in an Israeli strike on a Gaza medical clinic, MSF said. The Israeli military said it targeted 'Hamas terrorists', and the World Health Organization condemned the strike.",
-     "link": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "paywalled": false,
-     "also": []
+     "also": [
+      "Bloomberg Markets"
+     ]
     }
    ]
   },
@@ -127,57 +145,61 @@
    "emoji": "💷",
    "stories": [
     {
-     "headline": "Kospi boom and bust in 2026",
-     "summary": "South Korea's Kospi index rose 116% before crashing within a single year, an extent with few parallels among major benchmarks, according to Bloomberg. India's market is also rallying, but options traders show signs of caution.",
-     "link": "https://www.bloomberg.com/news/articles/2026-11-29/korean-stocks-116-run-gives-way-to-a-bust-with-few-parallels",
+     "headline": "Thames Water creditors offer golden share",
+     "summary": "Creditors to Thames Water, a consortium led by US hedge funds, are expected to offer the UK government a 'golden share' giving ministers influence over the utility's future. The proposal comes as Andy Burnham considers options for the debt-ridden firm.",
+     "link": "https://www.theguardian.com/business/2026/nov/29/thames-water-creditors-offer-uk-government-golden-share-in-rescue-proposal",
+     "source": "Guardian Business",
+     "paywalled": false,
+     "also": []
+    },
+    {
+     "headline": "Nvidia's Jensen Huang faces Congress",
+     "summary": "Nvidia's reinstated chief executive will be questioned by US lawmakers behind closed doors. Democrats want to know what he told Alice Huang during their alleged affair, amid concerns that China gained access to top US chips. Nvidia has not been reported to have responded in these items.",
+     "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "paywalled": false,
+     "also": [
+      "Guardian Business",
+      "MarketWatch"
+     ]
+    },
+    {
+     "headline": "Stocks post best week since 2023",
+     "summary": "Global equities built on their best week in three years as the artificial-intelligence trade rebounded after early-November turmoil. Tech stocks climbed as South Korea readies a $15bn backstop fund. The dollar gained.",
+     "link": "https://www.bloomberg.com/news/articles/2026-11-29/stock-market-today-dow-s-p-live-updates",
      "source": "Bloomberg Markets",
      "paywalled": true,
+     "also": [
+      "Bloomberg Markets",
+      "FT"
+     ]
+    },
+    {
+     "headline": "Bank of Japan signals possible rate hike",
+     "summary": "Governor Kazuo Ueda flagged that monthly core inflation could exceed 3% in 2027, with Japan's producer price index around 7%. Ueda gave further backing to expectations of a December hike, and a two-year bond auction drew weaker demand.",
+     "link": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
+     "source": "CNBC",
+     "paywalled": false,
      "also": [
       "Bloomberg Markets"
      ]
     },
     {
-     "headline": "Oil surplus expectations weaken",
-     "summary": "Oil prices sold off in November as investors saw Middle East exports recovering, leading to expected surpluses for the first time since the Iran war began. CNBC reports the war could shatter those expectations in coming months.",
-     "link": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
+     "headline": "China factory activity contracts again",
+     "summary": "China's factory activity contracted for a second straight month in November, as weak domestic demand and high production costs weighed on manufacturers. The slowdown adds to worries about the world's second-largest economy.",
+     "link": "https://www.cnbc.com/2026/11/30/china-economy-pmi-october-.html",
      "source": "CNBC",
      "paywalled": false,
      "also": []
     },
     {
-     "headline": "Trump-linked crypto token plunges",
-     "summary": "A cryptocurrency tied to the Trump family-backed World Liberty Financial lost more than half its value over the past day. World Liberty Financial blamed Binance.",
-     "link": "https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html",
-     "source": "CNBC",
-     "paywalled": false,
-     "also": []
-    },
-    {
-     "headline": "AI data centre boom strains US construction",
-     "summary": "CNBC reported from Abilene, Texas on how the AI data centre construction boom is affecting local jobs and economy in both positive and negative ways. Google has also halted construction of a Belgian AI data centre over what it calls illegal construction, amid growing backlash over environmental concerns.",
-     "link": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
-     "source": "CNBC",
-     "paywalled": false,
-     "also": [
-      "BBC World"
-     ]
-    },
-    {
-     "headline": "Eli Lilly's $34bn dealmaking spree",
-     "summary": "Eli Lilly is spending its obesity-drug windfall on a $34bn run of acquisitions across a diverse range of assets. The drugmaker aims to secure its future beyond weight-loss treatments.",
-     "link": "https://www.ft.com/content/a03029d1-93ae-4dd7-b2e5-9078f130ef91?syn-25a6b1a6=1",
-     "source": "FT",
-     "paywalled": true,
-     "also": []
-    },
-    {
-     "headline": "DWP confirms cyber-attack",
-     "summary": "The Department for Work and Pensions confirmed it was the subject of a cyber-attack, a day after it took benefits and pension services offline. It is working to understand the cause, and services remained down.",
-     "link": "https://www.theguardian.com/technology/2026/nov/28/department-for-work-and-pensions-cyber-attack-benefits-pension-services",
+     "headline": "Energy price cap rises 26% in January",
+     "summary": "The energy price cap will rise 26% in January, announced as a cold snap swept Britain. The IEA's Fatih Birol warned a harsh European winter could push energy prices even higher and said the system cannot return to its pre-war state.",
+     "link": "https://www.theguardian.com/business/2026/nov/29/anxious-workers-financial-insecurity-uk-labour-market-risks-entering-deep-freeze",
      "source": "Guardian Business",
      "paywalled": false,
      "also": [
-      "BBC Tech"
+      "BBC Business"
      ]
     }
    ]
@@ -188,9 +210,21 @@
    "emoji": "⚽",
    "stories": [
     {
-     "headline": "All Blacks beat England at Twickenham",
-     "summary": "New Zealand beat England 26-8 at a wet Allianz Stadium, taking revenge for the previous defeat in the Nations Championship. England looked one-dimensional and were exposed by a canny All Blacks side. Commentary said England's tactics were predetermined.",
-     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cw8dv76yvgn5o?at_medium=RSS&at_campaign=rss",
+     "headline": "England beat Australia in T20 thriller to take series",
+     "summary": "England beat Australia by seven runs in the fourth T20 international at the SCG to win the series 3-1 with one match to play. Henry Crocombe held his nerve at the death as Mitch Marsh made 119 off 57 for Australia. Crocombe's final over defeated Marsh's innings.",
+     "link": "https://www.bbc.co.uk/sport/cricket/articles/c8752qglyp5xo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Cricket",
+     "paywalled": false,
+     "also": [
+      "BBC Cricket",
+      "ESPNcricinfo",
+      "Guardian AU Sport"
+     ]
+    },
+    {
+     "headline": "France win Nations Championship final",
+     "summary": "France beat South Africa at Twickenham to claim the inaugural Nations Championship. Theo Attissogbe scored a last-gasp try in the closing seconds of a dramatic final. Commentators called it one of the best Tests in the rivalry.",
+     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c6zxvkg8zxggo?at_medium=RSS&at_campaign=rss",
      "source": "BBC Rugby Union",
      "paywalled": false,
      "also": [
@@ -199,29 +233,19 @@
      ]
     },
     {
-     "headline": "Wales beat Japan 40-10",
-     "summary": "Wales ended their Nations Championship with a 40-10 win over Japan, scoring six tries. Hooker Botham broke the world Test tackle record after a remarkable month that also included beating New Zealand and becoming a father.",
-     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cm7021z6xze6o?at_medium=RSS&at_campaign=rss",
+     "headline": "England lose to New Zealand",
+     "summary": "England finished their Nations Championship campaign with a defeat by New Zealand, with ill-discipline costing them. Matt Dawson said the defeat would help their progress.",
+     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cqx2wjpxj3gpo?at_medium=RSS&at_campaign=rss",
      "source": "BBC Rugby Union",
      "paywalled": false,
      "also": [
-      "BBC Rugby Union"
+      "Guardian AU Sport"
      ]
     },
     {
-     "headline": "Villa and Ipswich draw",
-     "summary": "Aston Villa drew 0-0 with Ipswich... ",
-     "link": "https://www.bbc.co.uk/sport/football/videos/c65y1ee1qzx7o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Premier League",
-     "paywalled": false,
-     "also": [
-      "BBC Aston Villa"
-     ]
-    },
-    {
-     "headline": "Man Utd thrashed by Brentford",
-     "summary": "Brentford beat Manchester United 4-0 at Old Trafford, their first away win there since 1937. Mauricio Pochettino, in his first league game in charge, admitted relegation pressure is affecting the players. Manchester United are in the relegation zone.",
-     "link": "https://www.bbc.co.uk/sport/football/articles/cm782446d9n6o?at_medium=RSS&at_campaign=rss",
+     "headline": "Premier League results: Arsenal and Man City draw; Spurs beat Sunderland",
+     "summary": "Arsenal and Manchester City drew 1-1 in a controversy-filled game with VAR involvement, Manchester City will complain about key decisions. Spurs beat 10-man Sunderland with two goals from James Maddison. Everton and Liverpool drew in the Merseyside derby after Szoboszlai gave Liverpool an early lead.",
+     "link": "https://www.bbc.co.uk/sport/football/articles/c9m2j7nxg8kmo?at_medium=RSS&at_campaign=rss",
      "source": "BBC Premier League",
      "paywalled": false,
      "also": [
@@ -230,9 +254,9 @@
      ]
     },
     {
-     "headline": "Leeds beat Coventry",
-     "summary": "Sean Longstaff scored twice as Leeds United beat Coventry City, boosting their hopes of European football. Leeds have climbed to sixth in the Premier League under Daniel Farke.",
-     "link": "https://www.bbc.co.uk/sport/football/videos/cq5y1pn7j72ro?at_medium=RSS&at_campaign=rss",
+     "headline": "Premier League: Newcastle, Hull and Bournemouth win",
+     "summary": "Newcastle beat Brighton, inflicting the Seagulls' first home defeat of the season. Hull beat Crystal Palace 3-2 at home. Bournemouth extended their win streak to six with a Justin Kluivert winner at Fulham.",
+     "link": "https://www.bbc.co.uk/sport/football/videos/c6kg7jljrl4eo?at_medium=RSS&at_campaign=rss",
      "source": "BBC Premier League",
      "paywalled": false,
      "also": [
@@ -240,30 +264,14 @@
      ]
     },
     {
-     "headline": "India trail in Christchurch Test",
-     "summary": "New Zealand ended day three 243 ahead with seven wickets in hand against India. Prasidh Krishna became India's first concussion substitute in Test cricket after Akash Deep was hit in the helmet.",
-     "link": "https://www.cricinfo.com/ci/content/story/1564601.html?ex_cid=OTC-RSS",
-     "source": "ESPNcricinfo",
+     "headline": "Nicolai von Dellingshausen wins Australian PGA",
+     "summary": "Germany's Nicolai von Dellingshausen claimed a two-stroke victory at the Australian PGA Championship in Sydney, holding off Nicolai Højgaard. It is the opening DP World Tour event of the season.",
+     "link": "https://www.theguardian.com/sport/2026/nov/29/unflappable-nicolai-von-dellingshausen-wins-australian-pga-holding-off-local-hope-haydn-barron",
+     "source": "Guardian AU Sport",
      "paywalled": false,
      "also": [
-      "ESPNcricinfo"
+      "BBC Golf"
      ]
-    },
-    {
-     "headline": "Matildas beat Colombia",
-     "summary": "Australia's Matildas beat Colombia 3-1 in Canberra, with Steph Catley winning her 150th cap. Goals came from Alanna Kennedy and Caitlin Foord.",
-     "link": "https://www.theguardian.com/football/2026/nov/28/steph-catley-celebrates-milestone-as-matildas-battle-past-colombia-in-feisty-canberra-friendly",
-     "source": "Guardian AU Sport",
-     "paywalled": false,
-     "also": []
-    },
-    {
-     "headline": "Russell takes Qatar GP pole",
-     "summary": "George Russell took pole position for the Qatar Grand Prix ahead of teammate Kimi Antonelli, with Lando Norris third. Piastri was fourth, Hadjar fifth and Verstappen sixth.",
-     "link": "https://www.theguardian.com/sport/2026/nov/28/george-russell-takes-f1-qatar-gp-pole-from-kimi-antonelli-lando-norris-third-f1",
-     "source": "Guardian AU Sport",
-     "paywalled": false,
-     "also": []
     }
    ]
   },
@@ -273,25 +281,33 @@
    "emoji": "🔬",
    "stories": [
     {
-     "headline": "Thanksgiving storms leave power cut",
-     "summary": "Hundreds of thousands of people remained without power a day after storms lashed both US coasts over Thanksgiving, with Pennsylvania and neighbouring states badly affected.",
-     "link": "https://www.bbc.co.uk/news/articles/cre3dj5n7dpwo?at_medium=RSS&at_campaign=rss",
+     "headline": "Bottled water scare in India",
+     "summary": "Regulators in India said they found a sample from the country's biggest water brand to be unsafe, and the company has pushed back. The episode has highlighted the country's struggle for safe drinking water.",
+     "link": "https://www.bbc.co.uk/news/articles/ckregv25130do?at_medium=RSS&at_campaign=rss",
      "source": "BBC Science",
      "paywalled": false,
      "also": []
     },
     {
-     "headline": "El Niño floods in Peru and Ecuador",
-     "summary": "Rivers overflowed across northern Peru and coastal Ecuador, prompting rescues and evacuations as a powerful El Niño drenched the region. Weeks of downpours have killed at least 34 in Ecuador, and forecasters warn of more rain.",
-     "link": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region",
+     "headline": "Mining for cobalt in Congo",
+     "summary": "Communities living near Congo's cobalt mines say pollution is poisoning their lives and claiming lives, as global powers race for the metal. Residents are fighting for justice.",
+     "link": "https://www.npr.org/2026/11/29/nx-s1-6042912-e1/communities-say-race-for-congos-cobalt-is-poisoning-their-lives",
+     "source": "NPR World",
+     "paywalled": false,
+     "also": []
+    },
+    {
+     "headline": "Copper thefts hit Japan's temples",
+     "summary": "Thieves are stealing roofing panels and wiring from Japanese temples and shrines as metal prices surge, with demand from renewables and electric vehicles cited. Laws have been tightened in response.",
+     "link": "https://www.theguardian.com/world/2026/nov/30/copper-theft-japan-temples-shrines-metal-prices-surge",
      "source": "Guardian World",
      "paywalled": false,
      "also": []
     },
     {
-     "headline": "Iowa explosion water tests clear",
-     "summary": "The EPA found no elevated lead levels in drinking water following an explosion in Iowa. The blast had been paused several times after public outcry and legal challenges over health and environmental fears.",
-     "link": "https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o?at_medium=RSS&at_campaign=rss",
+     "headline": "Airport delays across US",
+     "summary": "Flights were delayed across the US on one of the busiest travel days of the year, with more than 3 million people expected at airports on Sunday amid foul weather.",
+     "link": "https://www.bbc.co.uk/news/articles/c6x29nl15n9po?at_medium=RSS&at_campaign=rss",
      "source": "BBC Science",
      "paywalled": false,
      "also": []
@@ -304,34 +320,37 @@
    "emoji": "🎬",
    "stories": [
     {
-     "headline": "Mike Love dies at 85",
-     "summary": "Mike Love, co-founder and singer of the Beach Boys, has died aged 85. Sky News reported the death.",
-     "link": "https://news.sky.com/story/beach-boys-co-founder-and-singer-mike-love-dies-aged-85-13617859",
+     "headline": "Mike Love dies aged 85",
+     "summary": "Beach Boys co-founder and singer Mike Love has died at 85. He was known for hits including California Girls, Good Vibrations and I Get Around.",
+     "link": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "paywalled": false,
+     "also": [
+      "Guardian Culture",
+      "Sky News Entertainment"
+     ]
+    },
+    {
+     "headline": "Huw Edwards documentary criticised",
+     "summary": "A Channel 4 documentary about disgraced former BBC presenter Huw Edwards has been criticised by the BBC's media editor, who questioned its public interest. Channel 4 has defended the programme.",
+     "link": "https://www.bbc.co.uk/news/articles/cqy7re6378k8o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Entertainment",
+     "paywalled": false,
+     "also": []
+    },
+    {
+     "headline": "Netflix and the BBC licence fee",
+     "summary": "The education secretary said the BBC needs to be future-proofed, amid reports that viewers of some streaming services may have to pay the licence fee even if they do not watch BBC programmes.",
+     "link": "https://news.sky.com/story/streaming-service-users-will-have-to-pay-bbc-licence-fee-even-if-they-dont-watch-its-programmes-report-13617895",
      "source": "Sky News Entertainment",
      "paywalled": false,
      "also": []
     },
     {
-     "headline": "PJ Gallagher dies at 51",
-     "summary": "Irish actor and comedian PJ Gallagher died aged 51. He appeared on Irish television for more than two decades, in shows including Naked Camera and The Young Offenders.",
-     "link": "https://www.bbc.co.uk/news/articles/cwp83j2k31g3o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Entertainment",
-     "paywalled": false,
-     "also": []
-    },
-    {
-     "headline": "Take That top the album chart",
-     "summary": "Take That's album Dreamers reached number one on the UK album chart, the group's 10th number one. Band members said it feels as special as the first.",
-     "link": "https://www.bbc.co.uk/news/articles/cvlyj7wy7j5go?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Entertainment",
-     "paywalled": false,
-     "also": []
-    },
-    {
-     "headline": "Channel 4 defends Huw Edwards documentary",
-     "summary": "Channel 4 has defended its documentary following disgraced former BBC presenter Huw Edwards, which airs on 1 December. The broadcaster says it does not diminish the seriousness of his actions or entitle him to sympathy. The film faces fierce backlash.",
-     "link": "https://www.theguardian.com/media/2026/nov/28/channel-4-defends-controversial-huw-edwards-documentary",
-     "source": "Guardian Culture",
+     "headline": "Harry Styles fan injured at Melbourne concert",
+     "summary": "A fan fell from a balcony at a Harry Styles concert in Melbourne after losing her balance while posing for a photo. Audience members watched in horror.",
+     "link": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
      "paywalled": false,
      "also": []
     }
@@ -343,38 +362,38 @@
    "emoji": "🌱",
    "stories": [
     {
-     "headline": "Taiwan's Babydoll tops charts",
-     "summary": "Jamie Miller, originally from Cardiff, claimed the UK singles chart top spot for a sixth week with Babydoll. It is the longest-running UK number one by a Welsh artist in 56 years.",
-     "link": "https://www.bbc.co.uk/news/articles/c920x6071g10o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Entertainment",
+     "headline": "Shedeur Sanders pays for shoppers' groceries",
+     "summary": "Cleveland Browns backup quarterback Shedeur Sanders paid for everyone's groceries in a Cleveland store the Tuesday before Thanksgiving.",
+     "link": "https://www.goodnewsnetwork.org/shedeur-sanders-pays-for-everyones-groceries-waiting-in-line-at-cleveland-store/",
+     "source": "Good News Network",
      "paywalled": false,
      "also": []
     },
     {
-     "headline": "Macy's parade returns for 100th year",
-     "summary": "After a weather-related postponement, the Macy's Thanksgiving Day Parade made its 100th-year return through New York City with giant balloons, marching bands and celebrity performers.",
-     "link": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
+     "headline": "Gingerbread Hadrian's Wall honours sycamore",
+     "summary": "David Foster, 71, built a gingerbread version of Hadrian's Wall, including the spot where a famous sycamore was felled by vandals, for a competition at the Gingerbread House Festival.",
+     "link": "https://www.goodnewsnetwork.org/iconic-tree-honored-in-gingerbread-version-of-hadrians-wall-where-sycamore-was-felled-by-vandals/",
+     "source": "Good News Network",
      "paywalled": false,
      "also": []
     },
     {
-     "headline": "Domestic abuse survivors turn to boxing",
-     "summary": "Survivors of domestic abuse are using boxing to heal from trauma and rebuild lost confidence. In Vienna, 2,500 people joined a rally against violence towards women.",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/domestic-abuse-survivors-find-strength-through-boxing?traffic_source=rss",
-     "source": "Al Jazeera",
+     "headline": "Airplane wings could cut fuel use",
+     "summary": "University of Colorado Boulder researchers are testing engineered microscopic vibrations inside aircraft wings that could dramatically cut fuel consumption by reducing turbulence.",
+     "link": "https://www.goodnewsnetwork.org/tiny-vibrations-harnessed-inside-airplane-wings-could-dramatically-cut-fuel-cost/",
+     "source": "Good News Network",
+     "paywalled": false,
+     "also": []
+    },
+    {
+     "headline": "Crocombe's hero moment",
+     "summary": "Young England quick Henry Crocombe bowled the final over that sealed the T20 series win in Sydney, after describing it as the toughest situation he had faced.",
+     "link": "https://www.theguardian.com/sport/2026/nov/29/england-australia-fourth-t20-cricket-international-match-report",
+     "source": "Guardian AU Sport",
      "paywalled": false,
      "also": [
-      "Al Jazeera"
+      "BBC Cricket"
      ]
-    },
-    {
-     "headline": "Fans hail Leeds' rise",
-     "summary": "Leeds United fans are dreaming of Europe after the club climbed to sixth in the Premier League under Daniel Farke, having moved from jeers to praise.",
-     "link": "https://www.bbc.co.uk/sport/football/articles/c60rk07wp22vo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Premier League",
-     "paywalled": false,
-     "also": []
     }
    ]
   },
@@ -384,21 +403,19 @@
    "emoji": "📖",
    "stories": [
     {
-     "headline": "AI and encryption maths",
-     "summary": "Experts believe AI labs may be holding 'bombshell' revelations that could disrupt encryption used by banks and governments within months. The Guardian reports AI may have cracked decades-old maths problems underpinning encryption, and the Bank of England governor has suggested the same.",
-     "link": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
+     "headline": "Inside the AI Gilded Age",
+     "summary": "A Guardian column asks who will reap the riches of the AI boom, noting that Anthropic's chief executive Dario Amodei and his six co-founders have become immensely rich. The piece considers a future where owners of capital take all, or small businesses gain huge productivity.",
+     "link": "https://www.theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality",
      "source": "Guardian Business",
      "paywalled": false,
-     "also": [
-      "Guardian Business"
-     ]
+     "also": []
     }
    ]
   }
  ],
  "feed_failures": [],
  "usage": {
-  "input_tokens": 16456,
-  "output_tokens": 3432
+  "input_tokens": 17763,
+  "output_tokens": 3714
  }
 }
