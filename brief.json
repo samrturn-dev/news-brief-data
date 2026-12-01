@@ -1,57 +1,57 @@
 {
- "date": "2026-11-30",
- "reading_minutes": 6,
- "generated_at": "2026-11-30T06:45+00:00",
+ "date": "2026-12-01",
+ "reading_minutes": 8,
+ "generated_at": "2026-12-01T06:45+00:00",
  "markets": [
   {
    "name": "FTSE 100",
-   "value": 10698.8,
-   "change_pct": 0.84
+   "value": 10695.2,
+   "change_pct": -0.03
   },
   {
    "name": "SMI",
-   "value": 14879.97,
-   "change_pct": 0.42
+   "value": 14862.27,
+   "change_pct": -0.12
   },
   {
    "name": "S&P 500",
-   "value": 7297.49,
-   "change_pct": 1.6
+   "value": 7344.73,
+   "change_pct": 0.65
   },
   {
    "name": "VAS",
-   "value": 110.54,
-   "change_pct": 0.95
+   "value": 111.46,
+   "change_pct": 0.83
   },
   {
    "name": "VEU",
-   "value": 118.51,
-   "change_pct": 1.94
+   "value": 119.12,
+   "change_pct": 0.51
   },
   {
    "name": "VGS",
-   "value": 164.09,
-   "change_pct": 1.03
+   "value": 164.16,
+   "change_pct": 0.04
   },
   {
    "name": "GBP/CHF",
-   "value": 1.0973,
-   "change_pct": 0.33
+   "value": 1.097,
+   "change_pct": 0.14
   },
   {
    "name": "GBP/USD",
-   "value": 1.3081,
-   "change_pct": -0.2
+   "value": 1.3052,
+   "change_pct": -0.34
   },
   {
    "name": "Gold",
-   "value": 3682.5,
-   "change_pct": 1.18
+   "value": 3664.1,
+   "change_pct": -0.05
   },
   {
    "name": "Bitcoin",
-   "value": 60005.12,
-   "change_pct": 1.15
+   "value": 60246.72,
+   "change_pct": 0.48
   }
  ],
  "sections": [
@@ -61,80 +61,78 @@
    "emoji": "🌍",
    "stories": [
     {
-     "headline": "Spain's conservatives win, Vox kingmaker role",
-     "summary": "The People's Party and far-right Vox are on track to hold a majority of seats if they agree a coalition, ending eight years of Socialist rule under Pedro Sánchez, who has conceded defeat. Vox could enter national government for the first time since Spain returned to democracy in 1975. The PP already works with Vox in four regions, but governing nationally would be very different.",
-     "link": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
+     "headline": "Kim Jong Un makes first state visit to China",
+     "summary": "North Korean leader Kim Jong Un left Pyongyang by private train for a state visit to China at Xi Jinping's invitation. Talks in Beijing are expected to cover bilateral relations, regional issues and strategic trust. It is his second China visit in a month, and it comes amid renewed speculation about a Trump-Kim meeting.",
+     "link": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping",
+     "source": "Guardian World",
+     "paywalled": false,
+     "also": [
+      "Al Jazeera",
+      "Bloomberg Markets",
+      "NPR World"
+     ]
+    },
+    {
+     "headline": "Estonia closes all border crossings with Russia",
+     "summary": "Estonia has shut its road and pedestrian crossings with Russia for at least six months over national security concerns. The move cuts off one of the few remaining land routes for Russians, and families on both sides face a dilemma.",
+     "link": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "paywalled": false,
+     "also": [
+      "Al Jazeera"
+     ]
+    },
+    {
+     "headline": "Former Syrian general arrested in Lebanon",
+     "summary": "Bassam al-Hassan, who oversaw Syria's chemical weapons programme and was a senior adviser to ousted President Bashar al-Assad, has been arrested in Lebanon. He is wanted by France over a 2013 chemical attack and is described as wanted for crimes against humanity. He was also linked to the kidnapping of US journalist Austin Tice.",
+     "link": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
      "paywalled": false,
      "also": [
       "Al Jazeera",
-      "BBC World",
-      "CNBC",
-      "FT",
       "NPR World"
      ]
     },
     {
-     "headline": "Trump and Meloni welcome Sánchez defeat",
-     "summary": "Donald Trump and Giorgia Meloni praised the result, which drew cheers from right-wing leaders. Sánchez was a leading leftist and vocal Trump critic. Analysts say the result could pull Madrid closer to Washington.",
-     "link": "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html",
-     "source": "CNBC",
+     "headline": "Duterte pleads not guilty at ICC",
+     "summary": "Former Philippine president Rodrigo Duterte pleaded not guilty as his crimes against humanity trial opened at the International Criminal Court. He is charged with three counts of murder and attempted murder allegedly committed during his anti-drug campaign. The trial is seen as a test of faith in international justice.",
+     "link": "https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
      "paywalled": false,
      "also": [
-      "CNBC",
-      "FT"
+      "NPR World"
      ]
     },
     {
-     "headline": "Iran war disrupts Gulf shipping and Saudi sites",
-     "summary": "Iran's navy said three oil tankers hit mines in the Strait of Hormuz, blaming misleading US assurances, and the Revolutionary Guard later claimed a third tanker struck a mine. Shipping traffic remains below prewar levels. The Houthis said they targeted Saudi gas facilities and the port of Jeddah, while Saudi-led coalition forces said they struck the Houthi-held port of Ras Isa. Pakistan will send troops to help strengthen Saudi defences.",
-     "link": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says?traffic_source=rss",
+     "headline": "Canada warns of suspected AI-enabled cyberattack",
+     "summary": "The Canadian government says it detected unauthorised activity in its digital networks, apparently involving AI tools, over the past several weeks. Some public websites and services may go offline, and Canada's trade portal was temporarily suspended after a security breach, according to the foreign minister.",
+     "link": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack",
+     "source": "Guardian World",
+     "paywalled": false,
+     "also": [
+      "Al Jazeera",
+      "NPR World"
+     ]
+    },
+    {
+     "headline": "Houthi strikes reach Saudi Arabia as Yemen fighting displaces 370,000",
+     "summary": "Houthis fired cruise missiles toward Riyadh, according to the Saudi-led coalition, and attacked a gas station in Khamis Mushait with a drone. The Iran-linked group's escalation comes as the wider conflict, begun by the US and Israel against Iran in late February, has drawn in Gulf states and disrupted global energy supplies. Displaced families in Taiz face worsening food shortages.",
+     "link": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000?traffic_source=rss",
      "source": "Al Jazeera",
      "paywalled": false,
      "also": [
-      "BBC World",
-      "CNBC",
-      "FT",
+      "CNBC"
+     ]
+    },
+    {
+     "headline": "Spain's conservatives win election",
+     "summary": "Spain's conservative Partido Popular won the election, and prime minister Pedro Sánchez conceded shortly after polls closed. Alberto Núñez Feijóo is set to replace him. Commentators say the result could shape Europe if voters elsewhere embrace parties of the right.",
+     "link": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "paywalled": false,
+     "also": [
+      "Carbon Brief",
       "NPR World"
-     ]
-    },
-    {
-     "headline": "Kim Jong Un to visit China",
-     "summary": "North Korean leader Kim Jong Un will make a state visit to China at Xi Jinping's invitation, state media in both countries reported. He may travel by train as soon as Monday. It would be his second meeting with Xi this year, after Xi visited Pyongyang in June.",
-     "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "paywalled": false,
-     "also": [
-      "CNBC",
-      "Guardian World"
-     ]
-    },
-    {
-     "headline": "Duterte goes on trial at the ICC",
-     "summary": "Former Philippine president Rodrigo Duterte is on trial before the International Criminal Court for alleged crimes against humanity. The BBC explains the historic nature of the case.",
-     "link": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "paywalled": false,
-     "also": []
-    },
-    {
-     "headline": "Israeli unity government talks collapse",
-     "summary": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot ended talks on a unity government after a two-hour meeting on Sunday without agreement. Both had sought to bridge what were described as substantial differences. No further talks are planned, according to reports.",
-     "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "paywalled": false,
-     "also": [
-      "NPR World"
-     ]
-    },
-    {
-     "headline": "Los Angeles hit by magnitude 5.0 earthquake",
-     "summary": "A magnitude 5.0 earthquake and several aftershocks struck Los Angeles, the largest in Southern California in more than a decade. Windows at LAX were shattered and some stores and residents reported damage.",
-     "link": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "paywalled": false,
-     "also": [
-      "Bloomberg Markets"
      ]
     }
    ]
@@ -145,28 +143,54 @@
    "emoji": "💷",
    "stories": [
     {
-     "headline": "Thames Water creditors offer golden share",
-     "summary": "Creditors to Thames Water, a consortium led by US hedge funds, are expected to offer the UK government a 'golden share' giving ministers influence over the utility's future. The proposal comes as Andy Burnham considers options for the debt-ridden firm.",
-     "link": "https://www.theguardian.com/business/2026/nov/29/thames-water-creditors-offer-uk-government-golden-share-in-rescue-proposal",
-     "source": "Guardian Business",
-     "paywalled": false,
-     "also": []
-    },
-    {
-     "headline": "Nvidia's Jensen Huang faces Congress",
-     "summary": "Nvidia's reinstated chief executive will be questioned by US lawmakers behind closed doors. Democrats want to know what he told Alice Huang during their alleged affair, amid concerns that China gained access to top US chips. Nvidia has not been reported to have responded in these items.",
-     "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Business",
+     "headline": "Anthropic says it can theoretically break post-quantum encryption",
+     "summary": "The AI company Anthropic unveiled a method it says could theoretically break a form of post-quantum encryption. It says the discovery poses no practical threat to encrypted information today. Cybersecurity stocks rallied on Monday, though analysts said the rumours of a breakthrough may be premature, and Anthropic reportedly delayed its next model for security checks.",
+     "link": "https://www.aljazeera.com/economy/2026/12/1/anthropic-unveils-algorithm-that-could-theoretically-break-post-quantum-enc?traffic_source=rss",
+     "source": "Al Jazeera",
      "paywalled": false,
      "also": [
+      "FT",
       "Guardian Business",
       "MarketWatch"
      ]
     },
     {
-     "headline": "Stocks post best week since 2023",
-     "summary": "Global equities built on their best week in three years as the artificial-intelligence trade rebounded after early-November turmoil. Tech stocks climbed as South Korea readies a $15bn backstop fund. The dollar gained.",
-     "link": "https://www.bloomberg.com/news/articles/2026-11-29/stock-market-today-dow-s-p-live-updates",
+     "headline": "US warns firms about risks of doing business in China",
+     "summary": "US officials issued a warning to American companies operating in China, citing 'elevated' or 'heightened' risks from recent Beijing moves that have made the business environment more difficult. The warning came as Nvidia faces scrutiny over chip diversion to China, and Nvidia has named a new compliance chief reporting to CEO Jensen Huang. Huang is due to testify before Congress.",
+     "link": "https://www.theguardian.com/us-news/2026/nov/30/trump-officials-china-risks",
+     "source": "Guardian World",
+     "paywalled": false,
+     "also": [
+      "BBC Business",
+      "CNBC",
+      "FT"
+     ]
+    },
+    {
+     "headline": "Nvidia's Huang faces congressional interviews",
+     "summary": "Nvidia chief executive Jensen Huang and general counsel Tim Teter are due for transcribed interviews before House panels this week. Democrats criticised the exclusion of the House intelligence panel leadership from the interview. Nvidia has also created three senior compliance roles to improve its standing in Washington.",
+     "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "paywalled": false,
+     "also": [
+      "CNBC",
+      "FT"
+     ]
+    },
+    {
+     "headline": "Energy price cap rises ahead of January; chancellor urges fixing bills",
+     "summary": "Household energy bills are set to rise in January, with the price cap increasing by 26%. Chancellor John Healey has advised households to consider fixing energy prices. Consumers are being urged to review their energy deals.",
+     "link": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "paywalled": false,
+     "also": [
+      "BBC Business"
+     ]
+    },
+    {
+     "headline": "Stocks and AI trade mixed; copper rebounds",
+     "summary": "Stocks pared gains as the rebound in the AI trade lost momentum, while oil climbed and Treasuries fell. Copper rose after its biggest monthly decline in 15 years, helped by a softer dollar. Miners have lost more than $500bn since August's peak, per an FT report, as the AI boom fades.",
+     "link": "https://www.bloomberg.com/news/articles/2026-11-30/stock-market-today-dow-s-p-live-updates",
      "source": "Bloomberg Markets",
      "paywalled": true,
      "also": [
@@ -175,32 +199,32 @@
      ]
     },
     {
-     "headline": "Bank of Japan signals possible rate hike",
-     "summary": "Governor Kazuo Ueda flagged that monthly core inflation could exceed 3% in 2027, with Japan's producer price index around 7%. Ueda gave further backing to expectations of a December hike, and a two-year bond auction drew weaker demand.",
-     "link": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
-     "source": "CNBC",
-     "paywalled": false,
+     "headline": "Rupee and Asian currencies rally",
+     "summary": "The Indian rupee breached 92 per dollar, extending its Asia-beating rally and posting its best month in eight years, helped by faster-than-expected growth and foreign inflows. Economists see a bigger rate hike from India's central bank this week. South Korea's swap curve has also inverted for the first time in two years.",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-01/rupee-starts-december-with-gains-after-best-month-in-eight-years",
+     "source": "Bloomberg Markets",
+     "paywalled": true,
      "also": [
       "Bloomberg Markets"
      ]
     },
     {
-     "headline": "China factory activity contracts again",
-     "summary": "China's factory activity contracted for a second straight month in November, as weak domestic demand and high production costs weighed on manufacturers. The slowdown adds to worries about the world's second-largest economy.",
-     "link": "https://www.cnbc.com/2026/11/30/china-economy-pmi-october-.html",
+     "headline": "World Liberty crypto token plunges",
+     "summary": "World Liberty Financial's WLFI token has tumbled more than 50%, and a $105 million USD1 pool left lenders with less than $10 available to withdraw. The token is reported to have sunk to a record low amid scrutiny of the financing, and Trump Media has sold bitcoin to fund a $1bn debt repayment.",
+     "link": "https://www.cnbc.com/2026/11/30/world-liberty-crypto-pool-lender-withdrawal-crunch.html",
      "source": "CNBC",
      "paywalled": false,
-     "also": []
+     "also": [
+      "FT"
+     ]
     },
     {
-     "headline": "Energy price cap rises 26% in January",
-     "summary": "The energy price cap will rise 26% in January, announced as a cold snap swept Britain. The IEA's Fatih Birol warned a harsh European winter could push energy prices even higher and said the system cannot return to its pre-war state.",
-     "link": "https://www.theguardian.com/business/2026/nov/29/anxious-workers-financial-insecurity-uk-labour-market-risks-entering-deep-freeze",
+     "headline": "Vistry shares collapse 75% in a day",
+     "summary": "Housebuilder Vistry's share price fell 75% in a single day after its strategy hit a wall. The Guardian's Nils Pratley said the board was guilty of over-optimism and a summer fundraising would have been safer. The company owns the Bovis and Countryside brands.",
+     "link": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/nov/30/vistry-muddle-through-strategy-hits-wall",
      "source": "Guardian Business",
      "paywalled": false,
-     "also": [
-      "BBC Business"
-     ]
+     "also": []
     }
    ]
   },
@@ -211,41 +235,36 @@
    "stories": [
     {
      "headline": "England beat Australia in T20 thriller to take series",
-     "summary": "England beat Australia by seven runs in the fourth T20 international at the SCG to win the series 3-1 with one match to play. Henry Crocombe held his nerve at the death as Mitch Marsh made 119 off 57 for Australia. Crocombe's final over defeated Marsh's innings.",
-     "link": "https://www.bbc.co.uk/sport/cricket/articles/c8752qglyp5xo?at_medium=RSS&at_campaign=rss",
+     "summary": "England won a T20 thriller against Australia to take the series, according to the items from yesterday. Attention now turns to Test and ODI cricket between the two sides, with Australia's squad selection under discussion.",
+     "link": "https://www.cricinfo.com/ci/content/story/1564877.html?ex_cid=OTC-RSS",
+     "source": "ESPNcricinfo",
+     "paywalled": false,
+     "also": []
+    },
+    {
+     "headline": "New Zealand and India draw Test series 0-0",
+     "summary": "Rain washed out the final day of the second Test in Christchurch, where India needed 303 runs and New Zealand were hunting nine wickets. The draw means the series ends 0-0, and both teams move further from qualification for the World Test Championship final.",
+     "link": "https://www.aljazeera.com/sports/2026/12/1/new-zealand-india-series-drawn-as-rain-washes-out-second-test?traffic_source=rss",
+     "source": "Al Jazeera",
+     "paywalled": false,
+     "also": [
+      "ESPNcricinfo"
+     ]
+    },
+    {
+     "headline": "Sandpapergate: ball-tracking data examined",
+     "summary": "BBC Sport is examining ball-tracking data to see what happened during Australia's ball-tampering scandal, as accusations and denials continue. Australia's current squad has reportedly blocked out the off-field stresses, according to former batter Mike Hussey, and Mitch Marsh was praised for leading the response.",
+     "link": "https://www.bbc.co.uk/sport/cricket/articles/cx5y1e4v68l5o?at_medium=RSS&at_campaign=rss",
      "source": "BBC Cricket",
      "paywalled": false,
      "also": [
-      "BBC Cricket",
-      "ESPNcricinfo",
       "Guardian AU Sport"
      ]
     },
     {
-     "headline": "France win Nations Championship final",
-     "summary": "France beat South Africa at Twickenham to claim the inaugural Nations Championship. Theo Attissogbe scored a last-gasp try in the closing seconds of a dramatic final. Commentators called it one of the best Tests in the rivalry.",
-     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c6zxvkg8zxggo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Rugby Union",
-     "paywalled": false,
-     "also": [
-      "BBC Rugby Union",
-      "Guardian AU Sport"
-     ]
-    },
-    {
-     "headline": "England lose to New Zealand",
-     "summary": "England finished their Nations Championship campaign with a defeat by New Zealand, with ill-discipline costing them. Matt Dawson said the defeat would help their progress.",
-     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cqx2wjpxj3gpo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Rugby Union",
-     "paywalled": false,
-     "also": [
-      "Guardian AU Sport"
-     ]
-    },
-    {
-     "headline": "Premier League results: Arsenal and Man City draw; Spurs beat Sunderland",
-     "summary": "Arsenal and Manchester City drew 1-1 in a controversy-filled game with VAR involvement, Manchester City will complain about key decisions. Spurs beat 10-man Sunderland with two goals from James Maddison. Everton and Liverpool drew in the Merseyside derby after Szoboszlai gave Liverpool an early lead.",
-     "link": "https://www.bbc.co.uk/sport/football/articles/c9m2j7nxg8kmo?at_medium=RSS&at_campaign=rss",
+     "headline": "Man Utd second bottom; Pochettino calls for stop to bad form",
+     "summary": "Manchester United are second bottom of the Premier League and have not won since August. Head coach Mauricio Pochettino has urged players to halt a 'snowball' of poor form and expects to make two defensive signings and maybe a forward in January. Chelsea are backing manager Xabi Alonso despite a difficult run.",
+     "link": "https://www.bbc.co.uk/sport/football/articles/c64gnwre1z9wo?at_medium=RSS&at_campaign=rss",
      "source": "BBC Premier League",
      "paywalled": false,
      "also": [
@@ -254,23 +273,29 @@
      ]
     },
     {
-     "headline": "Premier League: Newcastle, Hull and Bournemouth win",
-     "summary": "Newcastle beat Brighton, inflicting the Seagulls' first home defeat of the season. Hull beat Crystal Palace 3-2 at home. Bournemouth extended their win streak to six with a Justin Kluivert winner at Fulham.",
-     "link": "https://www.bbc.co.uk/sport/football/videos/c6kg7jljrl4eo?at_medium=RSS&at_campaign=rss",
+     "headline": "Hull's rise continues with McBurnie form",
+     "summary": "Hull City continue their climb up the Premier League table, with Oli McBurnie scoring again on Sunday. BBC Sport describes the club as a surprise package.",
+     "link": "https://www.bbc.co.uk/sport/football/articles/ckreg5er8l0po?at_medium=RSS&at_campaign=rss",
      "source": "BBC Premier League",
      "paywalled": false,
-     "also": [
-      "BBC Premier League"
-     ]
+     "also": []
     },
     {
-     "headline": "Nicolai von Dellingshausen wins Australian PGA",
-     "summary": "Germany's Nicolai von Dellingshausen claimed a two-stroke victory at the Australian PGA Championship in Sydney, holding off Nicolai Højgaard. It is the opening DP World Tour event of the season.",
-     "link": "https://www.theguardian.com/sport/2026/nov/29/unflappable-nicolai-von-dellingshausen-wins-australian-pga-holding-off-local-hope-haydn-barron",
+     "headline": "Sindarov leads Gukesh 4-2 in world chess title match",
+     "summary": "Sindarov beat Gukesh Dommaraju with black in 25 moves to lead 4-2 in the world championship match. Game 7 follows a rest day in Geneva.",
+     "link": "https://www.theguardian.com/sport/2026/nov/30/world-chess-championship-game-6-gukesh-sindarov-win",
      "source": "Guardian AU Sport",
      "paywalled": false,
+     "also": []
+    },
+    {
+     "headline": "Jordie Barrett named World Rugby player of the year",
+     "summary": "New Zealand centre Jordie Barrett has been named World Rugby's men's 15s player of the year. Wales flanker Tommy Reffell has signed a new Leicester deal, and Ireland's Jamie Osborne is likely to miss early Six Nations games with a shoulder injury.",
+     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c81dv0xnpl7wo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Rugby Union",
+     "paywalled": false,
      "also": [
-      "BBC Golf"
+      "BBC Rugby Union"
      ]
     }
    ]
@@ -281,34 +306,38 @@
    "emoji": "🔬",
    "stories": [
     {
-     "headline": "Bottled water scare in India",
-     "summary": "Regulators in India said they found a sample from the country's biggest water brand to be unsafe, and the company has pushed back. The episode has highlighted the country's struggle for safe drinking water.",
-     "link": "https://www.bbc.co.uk/news/articles/ckregv25130do?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Science",
+     "headline": "Carbon capture pipeline completed in North Sea",
+     "summary": "The Northern Endurance Partnership has finished installing a 142-kilometre offshore CO2 pipeline in the Southern North Sea. The pipeline is part of carbon storage infrastructure in the region.",
+     "link": "https://carbonherald.com/nep-completes-142-kilometer-offshore-co2-pipeline-installation/?utm_source=rss&utm_medium=rss&utm_campaign=nep-completes-142-kilometer-offshore-co2-pipeline-installation",
+     "source": "Carbon Herald",
      "paywalled": false,
      "also": []
     },
     {
-     "headline": "Mining for cobalt in Congo",
-     "summary": "Communities living near Congo's cobalt mines say pollution is poisoning their lives and claiming lives, as global powers race for the metal. Residents are fighting for justice.",
-     "link": "https://www.npr.org/2026/11/29/nx-s1-6042912-e1/communities-say-race-for-congos-cobalt-is-poisoning-their-lives",
-     "source": "NPR World",
+     "headline": "EU publishes first carbon farming certification methods",
+     "summary": "The European Commission has published a Delegated Regulation setting certification methodologies for carbon farming, covering the first three CRCF methodologies. Separately, Carbon Market Watch accused TotalEnergies and other European oil majors of using carbon offsets to mask fossil fuel growth.",
+     "link": "https://carbonherald.com/eu-commission-releases-a-delegated-regulation-on-the-first-three-crcf-certification-methodologies/?utm_source=rss&utm_medium=rss&utm_campaign=eu-commission-releases-a-delegated-regulation-on-the-first-three-crcf-certification-methodologies",
+     "source": "Carbon Herald",
      "paywalled": false,
-     "also": []
+     "also": [
+      "Carbon Herald"
+     ]
     },
     {
-     "headline": "Copper thefts hit Japan's temples",
-     "summary": "Thieves are stealing roofing panels and wiring from Japanese temples and shrines as metal prices surge, with demand from renewables and electric vehicles cited. Laws have been tightened in response.",
-     "link": "https://www.theguardian.com/world/2026/nov/30/copper-theft-japan-temples-shrines-metal-prices-surge",
-     "source": "Guardian World",
+     "headline": "Carbon removal firms secure funding and projects",
+     "summary": "Carbon removal marketplace Supercritical secured a growth capital facility from HSBC Innovation Banking. IMI joined the €7.49 million COUPLED project to advance CO2-to-fuels technology, and SUBACO registered a biochar facility with Puro.earth in Suriname.",
+     "link": "https://carbonherald.com/supercritical-secures-growth-capital-facility-from-hsbc-innovation-banking/?utm_source=rss&utm_medium=rss&utm_campaign=supercritical-secures-growth-capital-facility-from-hsbc-innovation-banking",
+     "source": "Carbon Herald",
      "paywalled": false,
-     "also": []
+     "also": [
+      "Carbon Herald"
+     ]
     },
     {
-     "headline": "Airport delays across US",
-     "summary": "Flights were delayed across the US on one of the busiest travel days of the year, with more than 3 million people expected at airports on Sunday amid foul weather.",
-     "link": "https://www.bbc.co.uk/news/articles/c6x29nl15n9po?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Science",
+     "headline": "Uber drivers switch to EVs as fuel prices soar",
+     "summary": "US electric vehicle sales fell sharply last year after the federal EV tax credit was removed. High petrol prices are now driving EV adoption among Uber drivers, one of the groups most exposed to fuel costs.",
+     "link": "https://reasonstobecheerful.world/uber-drivers-are-flocking-to-evs/",
+     "source": "Reasons to be Cheerful",
      "paywalled": false,
      "also": []
     }
@@ -320,37 +349,46 @@
    "emoji": "🎬",
    "stories": [
     {
-     "headline": "Mike Love dies aged 85",
-     "summary": "Beach Boys co-founder and singer Mike Love has died at 85. He was known for hits including California Girls, Good Vibrations and I Get Around.",
-     "link": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss",
+     "headline": "Rihanna describes Beverly Hills shooting",
+     "summary": "Rihanna has spoken publicly for the first time about the March shooting at her Los Angeles home, calling it terrifying and traumatic. She said she and her children were lucky to still be here. A 36-year-old woman has been charged with attempted murder over the shooting.",
+     "link": "https://www.bbc.co.uk/news/articles/cr0jxd6w5zevo?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
      "paywalled": false,
      "also": [
-      "Guardian Culture",
-      "Sky News Entertainment"
+      "Guardian Culture"
      ]
     },
     {
-     "headline": "Huw Edwards documentary criticised",
-     "summary": "A Channel 4 documentary about disgraced former BBC presenter Huw Edwards has been criticised by the BBC's media editor, who questioned its public interest. Channel 4 has defended the programme.",
-     "link": "https://www.bbc.co.uk/news/articles/cqy7re6378k8o?at_medium=RSS&at_campaign=rss",
+     "headline": "Huw Edwards interview and Channel 4 film criticised",
+     "summary": "Prime minister Andy Burnham said Channel 4 must 'listen carefully' to abuse victims over a film about Huw Edwards, warning that hearing from perpetrators risks drowning out victims. The Observer's editor-in-chief James Harding defended Edwards' interview and podcast, saying it 'is no rehabilitation exercise'.",
+     "link": "https://www.bbc.co.uk/news/articles/c9ly4zz6vr22o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Entertainment",
+     "paywalled": false,
+     "also": [
+      "BBC Entertainment"
+     ]
+    },
+    {
+     "headline": "Paul McGuinness dies aged 75",
+     "summary": "Paul McGuinness, who managed U2 for 35 years, has died aged 75. U2 described his death as an 'incalculable loss'.",
+     "link": "https://www.bbc.co.uk/news/articles/cjn50165p149o?at_medium=RSS&at_campaign=rss",
      "source": "BBC Entertainment",
      "paywalled": false,
      "also": []
     },
     {
-     "headline": "Netflix and the BBC licence fee",
-     "summary": "The education secretary said the BBC needs to be future-proofed, amid reports that viewers of some streaming services may have to pay the licence fee even if they do not watch BBC programmes.",
-     "link": "https://news.sky.com/story/streaming-service-users-will-have-to-pay-bbc-licence-fee-even-if-they-dont-watch-its-programmes-report-13617895",
-     "source": "Sky News Entertainment",
+     "headline": "Pedro Pascal on grief and therapy",
+     "summary": "Pedro Pascal spoke about grief over his mother's death, saying he has struggled with the loss and has had therapy for much of his life.",
+     "link": "https://www.bbc.co.uk/news/articles/ck5y193llx7ro?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Entertainment",
      "paywalled": false,
      "also": []
     },
     {
-     "headline": "Harry Styles fan injured at Melbourne concert",
-     "summary": "A fan fell from a balcony at a Harry Styles concert in Melbourne after losing her balance while posing for a photo. Audience members watched in horror.",
-     "link": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
+     "headline": "'Slopaganda' named Oxford word of the year",
+     "summary": "Oxford University Press has named 'slopaganda' its word of the year for 2026. It describes low-quality propaganda produced using AI and distributed online.",
+     "link": "https://www.bbc.co.uk/news/articles/c6rrgeevnw8lo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Entertainment",
      "paywalled": false,
      "also": []
     }
@@ -362,38 +400,36 @@
    "emoji": "🌱",
    "stories": [
     {
-     "headline": "Shedeur Sanders pays for shoppers' groceries",
-     "summary": "Cleveland Browns backup quarterback Shedeur Sanders paid for everyone's groceries in a Cleveland store the Tuesday before Thanksgiving.",
-     "link": "https://www.goodnewsnetwork.org/shedeur-sanders-pays-for-everyones-groceries-waiting-in-line-at-cleveland-store/",
+     "headline": "Dog awarded 'Dogtorate' for helping owner through university",
+     "summary": "Dr Jan Hanson's assistance dog McGee walked beside her at her graduation from York St John University. The university created a special 'Dogtor of Education' certificate for the black Lurcher.",
+     "link": "https://www.goodnewsnetwork.org/assistance-dog-receives-dogtorate/",
      "source": "Good News Network",
      "paywalled": false,
      "also": []
     },
     {
-     "headline": "Gingerbread Hadrian's Wall honours sycamore",
-     "summary": "David Foster, 71, built a gingerbread version of Hadrian's Wall, including the spot where a famous sycamore was felled by vandals, for a competition at the Gingerbread House Festival.",
-     "link": "https://www.goodnewsnetwork.org/iconic-tree-honored-in-gingerbread-version-of-hadrians-wall-where-sycamore-was-felled-by-vandals/",
+     "headline": "London cabbies take sick children on Christmas lights tour",
+     "summary": "Volunteer black cab drivers are taking sick children on tours of London's Christmas lights. The drivers take 28 children at a time, offering a few hours of escape from hospital.",
+     "link": "https://www.goodnewsnetwork.org/london-cabbies-volunteer-to-take-sick-children-on-tour-of-the-citys-christmas-lights/",
      "source": "Good News Network",
      "paywalled": false,
      "also": []
     },
     {
-     "headline": "Airplane wings could cut fuel use",
-     "summary": "University of Colorado Boulder researchers are testing engineered microscopic vibrations inside aircraft wings that could dramatically cut fuel consumption by reducing turbulence.",
-     "link": "https://www.goodnewsnetwork.org/tiny-vibrations-harnessed-inside-airplane-wings-could-dramatically-cut-fuel-cost/",
+     "headline": "Niagara Falls power station to be saved as luxury hotel",
+     "summary": "A historic power station at Niagara Falls is set to be spared from decay and turned into a luxury hotel with views of the falls. It is part of a wider trend of industrial heritage sites finding new uses.",
+     "link": "https://www.goodnewsnetwork.org/historic-niagara-falls-power-station-begins-transformation-into-stunning-hotel-and-gallery/",
      "source": "Good News Network",
      "paywalled": false,
      "also": []
     },
     {
-     "headline": "Crocombe's hero moment",
-     "summary": "Young England quick Henry Crocombe bowled the final over that sealed the T20 series win in Sydney, after describing it as the toughest situation he had faced.",
-     "link": "https://www.theguardian.com/sport/2026/nov/29/england-australia-fourth-t20-cricket-international-match-report",
-     "source": "Guardian AU Sport",
+     "headline": "Canadian scientists identify 'Rubik's Cube molecule' for semiconductors",
+     "summary": "Canadian researchers have identified a molecule that conducts electricity well and is flexible enough to bend like natural tissue. It could form the basis of next-generation semiconductors that can change shape, with possible biotechnology uses.",
+     "link": "https://www.goodnewsnetwork.org/rubiks-cube-molecule-puts-the-stretch-into-next-gen-semiconductors/",
+     "source": "Good News Network",
      "paywalled": false,
-     "also": [
-      "BBC Cricket"
-     ]
+     "also": []
     }
    ]
   },
@@ -403,10 +439,10 @@
    "emoji": "📖",
    "stories": [
     {
-     "headline": "Inside the AI Gilded Age",
-     "summary": "A Guardian column asks who will reap the riches of the AI boom, noting that Anthropic's chief executive Dario Amodei and his six co-founders have become immensely rich. The piece considers a future where owners of capital take all, or small businesses gain huge productivity.",
-     "link": "https://www.theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality",
-     "source": "Guardian Business",
+     "headline": "Oxford's word of the year and the rise of AI slop",
+     "summary": "Oxford University Press chose 'slopaganda' as its 2026 word of the year, describing low-quality AI-produced propaganda shared online. The choice reflects how much AI-generated material now circulates.",
+     "link": "https://www.bbc.co.uk/news/articles/c6rrgeevnw8lo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Entertainment",
      "paywalled": false,
      "also": []
     }
@@ -415,7 +451,7 @@
  ],
  "feed_failures": [],
  "usage": {
-  "input_tokens": 17763,
-  "output_tokens": 3714
+  "input_tokens": 20578,
+  "output_tokens": 4610
  }
 }
