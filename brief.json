@@ -1,7 +1,7 @@
 {
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "reading_minutes": 6,
- "generated_at": "2026-12-05T06:45+00:00",
+ "generated_at": "2026-12-06T06:45+00:00",
  "markets": [
   {
    "name": "FTSE 100",
@@ -256,9 +256,9 @@
   },
   {
    "name": "VWRP",
-   "value": 142.42,
-   "change_pct": 0.54,
-   "change_6m_pct": 0.5,
+   "value": 140.82,
+   "change_pct": -1.12,
+   "change_6m_pct": -0.7,
    "spark": [
     141.76,
     137.38,
@@ -293,7 +293,7 @@
     133.52,
     136.8,
     141.66,
-    142.42
+    140.82
    ]
   },
   {
@@ -340,9 +340,9 @@
   },
   {
    "name": "GBP/USD",
-   "value": 1.2966,
-   "change_pct": -0.4,
-   "change_6m_pct": -3.4,
+   "value": 1.2988,
+   "change_pct": 0.17,
+   "change_6m_pct": -3.3,
    "spark": [
     1.3427,
     1.3362,
@@ -377,7 +377,7 @@
     1.3086,
     1.3113,
     1.3015,
-    1.2966
+    1.2988
    ]
   },
   {
@@ -428,79 +428,79 @@
    "change_pct": 0.33,
    "change_6m_pct": -13.3,
    "spark": [
-    4365.3,
-    4114.0,
-    4381.4,
-    4008.8,
-    4038.5,
-    4157.4,
-    4005.7,
-    4018.8,
-    4050.2,
-    4036.3,
-    4152.6,
-    4419.7,
-    4437.3,
-    4571.4,
-    4653.3,
-    4396.4,
-    4439.0,
-    4351.9,
-    4424.9,
-    4298.0,
-    4186.7,
-    4187.1,
-    4190.6,
-    4181.1,
-    4060.4,
-    4051.6,
-    3940.4,
-    4114.5,
-    3886.3,
-    3685.5,
-    3535.8,
-    3679.5,
+    4363.4,
+    4238.8,
+    4245.9,
+    4047.6,
+    4082.4,
+    4082.4,
+    4069.7,
+    4015.9,
+    4070.8,
+    4100.1,
+    4305.2,
+    4441.1,
+    4473.7,
+    4680.6,
+    4664.0,
+    4414.6,
+    4460.7,
+    4332.8,
+    4383.9,
+    4321.2,
+    4202.3,
+    4140.7,
+    4177.3,
+    4160.1,
+    4007.9,
+    4031.4,
+    4073.0,
+    4030.2,
+    3853.0,
+    3515.4,
+    3639.6,
+    3770.9,
     3783.3
    ]
   },
   {
    "name": "Bitcoin",
-   "value": 44521.37,
-   "change_pct": -15.62,
-   "change_6m_pct": -26.9,
+   "value": 43727.57,
+   "change_pct": -3.6,
+   "change_6m_pct": -28.2,
    "spark": [
-    60922.67,
-    63561.05,
-    64418.45,
-    62668.02,
-    60138.38,
-    63547.88,
-    63802.03,
-    63899.46,
-    65044.81,
-    63908.17,
-    64055.95,
-    63910.59,
-    62818.65,
-    77083.41,
-    77830.29,
-    81271.74,
-    78259.52,
-    75612.51,
-    86602.91,
-    84458.09,
-    84763.58,
-    82546.32,
-    82141.46,
-    84011.97,
-    80805.08,
-    76677.3,
-    74584.65,
-    64128.05,
-    58798.98,
-    60494.71,
-    58867.99,
-    44521.37
+    60867.41,
+    63543.2,
+    62896.47,
+    60995.13,
+    58558.86,
+    63995.02,
+    63758.22,
+    64796.6,
+    64098.5,
+    64725.31,
+    64597.5,
+    63551.88,
+    64506.25,
+    77755.27,
+    78245.81,
+    79671.97,
+    76568.12,
+    76150.32,
+    86172.28,
+    83502.61,
+    86480.3,
+    82912.23,
+    81500.8,
+    81311.89,
+    81267.59,
+    77345.05,
+    75223.15,
+    65305.06,
+    60094.09,
+    59866.37,
+    52760.89,
+    43727.57
    ]
   }
  ],
@@ -511,63 +511,68 @@
    "emoji": "🌍",
    "stories": [
     {
-     "headline": "Pilot rescued after US F-16 downed near Strait of Hormuz",
-     "summary": "A US F-16 fighter jet went down off the coast of Oman near the Strait of Hormuz, and its pilot has been rescued. Donald Trump said the pilot \"is in great shape\" and that \"nobody knows exactly what happened to the plane\". An investigation is under way to determine whether enemy fire or a technical malfunction was responsible, and the FT says Trump did not say whether it was shot down.",
-     "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+     "headline": "US military executes Fort Hood attacker",
+     "summary": "The US military carried out a firing squad execution of Nidal Hasan, the Fort Hood attacker, the first such execution by the US military since 1961. The execution followed a years-long legal battle. US Defense Secretary Pete Hegseth called it 'justice'.",
+     "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
      "paywalled": false,
      "also": [
       "Al Jazeera",
-      "FT"
+      "Bloomberg Markets",
+      "CNBC"
      ]
     },
     {
-     "headline": "Five killed in explosion at Russian nuclear centre",
-     "summary": "An explosion at a Russian nuclear weapons development and research facility killed five people, according to officials. Emergency officials said there is \"no threat\" following the incident.",
-     "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+     "headline": "Pilot rescued after US jet downed near Strait of Hormuz",
+     "summary": "A US fighter jet was downed in the Strait of Hormuz and its pilot has been rescued. Donald Trump said the pilot 'is in great shape' and that 'nobody knows exactly what happened to the plane'. The IEA has described the Hormuz crisis as the 'largest energy shock in history'.",
+     "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
      "paywalled": false,
      "also": []
     },
     {
-     "headline": "Riots in Papua, Indonesia leave at least 64 dead",
-     "summary": "Two days of riots linked to the independence ambitions of Indonesia's Papua region killed at least 64 people and displaced thousands across multiple cities, police said. Police said 69 people were injured, and the violence erupted after the anniversary of Papua's independence declaration.",
-     "link": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia",
-     "source": "Guardian World",
-     "paywalled": false,
-     "also": []
-    },
-    {
-     "headline": "Fire in Chinese highway tunnel kills 26",
-     "summary": "A truck caught fire at about midnight in a traffic tunnel in Fujian province, southeastern China, and the fire spread to other vehicles, state media reported. At least 26 people were killed, with vehicles trapped behind the fire, according to CCTV.",
-     "link": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26?traffic_source=rss",
-     "source": "Al Jazeera",
+     "headline": "Iran and the Strait of Hormuz",
+     "summary": "UN Secretary General António Guterres said the Iran-US conflict could be settled if Iran reopens the strait in return for the US accepting Iran's right to enrich uranium domestically. CIA Director John Ratcliffe said Iran will have no oil revenue by the end of the year, for the first time in 47 years.",
+     "link": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
+     "source": "Guardian Business",
      "paywalled": false,
      "also": [
       "Bloomberg Markets"
      ]
     },
     {
-     "headline": "Russian missile attack on Kyiv kills two",
-     "summary": "Two people were killed and at least 11 wounded in a Russian missile attack on Kyiv. It follows days of deadly strikes on the Ukrainian capital.",
-     "link": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss",
-     "source": "Al Jazeera",
-     "paywalled": false,
-     "also": []
-    },
-    {
-     "headline": "Armed fighters take foreign hostages at Pakistan copper-gold mine",
-     "summary": "Armed fighters took foreign hostages at Pakistan's Barrick copper-gold mine. The separatist Balochistan Liberation Front (BLF) claims responsibility for the attack.",
-     "link": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine?traffic_source=rss",
-     "source": "Al Jazeera",
-     "paywalled": false,
-     "also": []
-    },
-    {
-     "headline": "Russia accuses UK and France over Burnham-Macron call",
-     "summary": "Russia claimed to have a leaked call between UK Prime Minister Andy Burnham and French President Emmanuel Macron. The UK and France called the claims \"a new low\" and summoned Moscow's ambassadors in response.",
-     "link": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
+     "headline": "Militant attack on Pakistan mine",
+     "summary": "Gunmen attacked the Reko Diq mining project in Balochistan, Pakistan, killing eight people including three foreigners, according to BBC World. A Pakistani official said about two dozen people, including foreign nationals, were still held hostage.",
+     "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
+     "paywalled": false,
+     "also": [
+      "NPR World"
+     ]
+    },
+    {
+     "headline": "Hezbollah launches political campaign",
+     "summary": "Hezbollah said it is launching a political campaign to defend its existence after days of protests by its supporters. More than 80 Lebanese soldiers and security personnel have been injured in clashes during the protests, including from a grenade.",
+     "link": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "paywalled": false,
+     "also": [
+      "Al Jazeera"
+     ]
+    },
+    {
+     "headline": "Israel says it killed Hamas commander",
+     "summary": "Israel said it killed Hamas commander Nafez Sabih in a Gaza attack. A source at Al-Shifa Hospital said at least four people were killed in an air strike on a residential building in Gaza City.",
+     "link": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack?traffic_source=rss",
+     "source": "Al Jazeera",
+     "paywalled": false,
+     "also": []
+    },
+    {
+     "headline": "Fighting nears Uvira in DRC",
+     "summary": "Renewed clashes near Uvira in the Democratic Republic of the Congo have raised fears of another rebel takeover. Families are fleeing their homes, with many crossing into neighbouring Burundi.",
+     "link": "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira?traffic_source=rss",
+     "source": "Al Jazeera",
      "paywalled": false,
      "also": []
     }
@@ -579,74 +584,57 @@
    "emoji": "💷",
    "stories": [
     {
-     "headline": "Nvidia delays filing over material weaknesses",
-     "summary": "Nvidia delayed a long-awaited quarterly filing over concerns about \"material weaknesses\" in its internal controls, and said it was \"unable to file\" while the board's probe into chief executive Jensen Huang widens. The company says senior leaders \"failed to set an appropriate tone\". Its shares fell further and US markets slid as AI concerns weighed on investors.",
-     "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Business",
-     "paywalled": false,
-     "also": [
-      "Bloomberg Markets",
-      "FT",
-      "MarketWatch"
-     ]
-    },
-    {
-     "headline": "Bitcoin falls below $50,000 on AI encryption fears",
-     "summary": "Bitcoin dropped below $50,000 for the first time in two years, and Bloomberg reported it fell below $42,000. Glassnode called Thursday its \"largest capitulation day ever\", with holders realising $4 billion in losses. The selloff followed fears that AI could crack its encryption, and tech firms have urged organisations to update their encryption systems.",
-     "link": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Business",
-     "paywalled": false,
-     "also": [
-      "Bloomberg Markets",
-      "CNBC"
-     ]
-    },
-    {
-     "headline": "US economy unexpectedly lost 6,000 jobs in November",
-     "summary": "US employers cut 6,000 jobs in November, against economists' expectations of a gain of 90,000. The surprise fall ahead of the Federal Reserve rate decision pushed the 10-year Treasury yield lower.",
-     "link": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Business",
-     "paywalled": false,
-     "also": [
-      "CNBC"
-     ]
-    },
-    {
-     "headline": "FTSE 100 passes 11,000 points for first time",
-     "summary": "The FTSE 100 broke through the 11,000-point barrier for the first time, hitting 11,021 points on Friday. It is a new peak that extends a rally including a series of record highs this year.",
-     "link": "https://www.theguardian.com/business/2026/dec/04/london-ftse-100-breaks-11000-point-barrier-first-time",
-     "source": "Guardian Business",
-     "paywalled": false,
-     "also": []
-    },
-    {
-     "headline": "Wall Street to launch 23-hour trading",
-     "summary": "Round-the-clock trading begins this Sunday for five US stock exchanges, including the tech-heavy Nasdaq. Critics warn that thinner liquidity could increase volatility, according to Bloomberg.",
-     "link": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Business",
-     "paywalled": false,
-     "also": [
-      "Bloomberg Markets",
-      "MarketWatch"
-     ]
-    },
-    {
-     "headline": "TSMC adds $100bn to Arizona chip buildout",
-     "summary": "TSMC increased its investment in Arizona chipmaking by $100bn, bringing the total to $265bn, at a groundbreaking ceremony attended by Donald Trump and Commerce Secretary Howard Lutnick. The announcement came ahead of a Trump speech.",
-     "link": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+     "headline": "Bitcoin falls on AI encryption fears",
+     "summary": "Bitcoin traded below $41,000 and has been cut in half in one month, according to CNBC, amid fears that AI could crack its encryption. OpenAI and Anthropic said they are speeding up safeguards on their models and plan to switch to post-quantum cryptography by the first half of 2027.",
+     "link": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
      "source": "CNBC",
      "paywalled": false,
      "also": [
+      "BBC Tech",
+      "FT",
       "Guardian Business"
      ]
     },
     {
-     "headline": "Kazakh billionaire charged with $4bn fraud by SEC",
-     "summary": "US regulators have charged Kazakh billionaire Timur Turlov with a $4bn fraud. The SEC alleges his Freedom Holding failed to execute trades for millions of shares of US IPO securities.",
-     "link": "https://www.ft.com/content/cab52a5f-f4b6-431d-9450-b9fd81d86910?syn-25a6b1a6=1",
+     "headline": "Nvidia's Jensen Huang grilled in Congress",
+     "summary": "Nvidia CEO Jensen Huang was questioned for many hours by lawmakers in public and private hearings in Washington. Donald Trump defended him the next day, calling chips 'the most powerful weapon in the world' and saying Huang must be protected. Open-source AI developers are reported to be concerned.",
+     "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "paywalled": false,
+     "also": [
+      "BBC Business",
+      "CNBC",
+      "MarketWatch"
+     ]
+    },
+    {
+     "headline": "Chipmakers seek to reduce Nvidia dependence",
+     "summary": "According to the FT, SK Hynix and TSMC rely on Nvidia for nearly a fifth of their revenues. Chipmakers are seeking to reduce that dependence.",
+     "link": "https://www.ft.com/content/557f53e8-f2d7-4595-9525-d7c12f1b2d63?syn-25a6b1a6=1",
      "source": "FT",
      "paywalled": true,
      "also": []
+    },
+    {
+     "headline": "Europe's carmakers scale back",
+     "summary": "Ford announced it is ending production in Germany after 100 years, amid intense competition from Chinese rivals who are beginning to manufacture in Europe. The Geely boss said Chinese EV price wars could come to Britain, with new entrants possibly prompting manufacturers to cut prices.",
+     "link": "https://www.theguardian.com/business/2026/dec/06/why-are-europes-carmakers-scrambling-to-scale-back-their-operations",
+     "source": "Guardian Business",
+     "paywalled": false,
+     "also": [
+      "Guardian World"
+     ]
+    },
+    {
+     "headline": "Dollar strengthens and Wall Street trading extends",
+     "summary": "The US dollar reached its strongest level since March 2025 against a basket of peers after a near-10% surge, according to the FT. NYSE and Nasdaq are extending their opening hours to cater to global investors.",
+     "link": "https://www.ft.com/content/207ea02a-e716-417e-b04a-4e5a3d66e094?syn-25a6b1a6=1",
+     "source": "FT",
+     "paywalled": true,
+     "also": [
+      "Bloomberg Markets",
+      "FT"
+     ]
     }
    ]
   },
@@ -656,9 +644,20 @@
    "emoji": "⚽",
    "stories": [
     {
-     "headline": "Villa and Premier League: yellow-card watch",
-     "summary": "Twenty-three Premier League players are at risk of a one-match ban in the 2026-27 season. Arsenal manager Mikel Arteta said there are \"no plans\" to loan out teenager Max Dowman in January, and Manchester United manager Mauricio Pochettino called on Bruno Fernandes to show calmness and manners.",
-     "link": "https://www.bbc.co.uk/sport/football/articles/c6jd7jvv0k31o?at_medium=RSS&at_campaign=rss",
+     "headline": "Villa draw 3-3 with Palace after trailing 3-0",
+     "summary": "Aston Villa recovered from three goals down with 11 minutes left to draw 3-3 with Crystal Palace at Villa Park. Villa fan Amy Finley said the chaotic draw 'feels like a win'. Alejandro Garnacho has not played for Villa since 31 October and has yet to start a competitive match for the club.",
+     "link": "https://www.bbc.co.uk/sport/football/videos/cr868ye3vnqjo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Aston Villa",
+     "paywalled": false,
+     "also": [
+      "BBC Aston Villa",
+      "BBC Premier League"
+     ]
+    },
+    {
+     "headline": "Premier League results",
+     "summary": "Brentford drew 1-1 with Manchester City, with Igor Thiago equalising in the 88th minute. Chelsea beat 10-man Liverpool 3-0 at Stamford Bridge with goals from Moises Caicedo, Emmanuel Emegha and Estevao. Manchester United beat Coventry 3-1, their first Premier League win since August, after kick-off was delayed 95 minutes by a fan protest.",
+     "link": "https://www.bbc.co.uk/sport/football/videos/c9kgmkj574rxo?at_medium=RSS&at_campaign=rss",
      "source": "BBC Premier League",
      "paywalled": false,
      "also": [
@@ -666,9 +665,9 @@
      ]
     },
     {
-     "headline": "Edinburgh top URC; Bristol climb in Prem",
-     "summary": "Edinburgh came back to beat Dragons and move top of the United Rugby Championship. Bristol held off a Bath comeback to win 38-26 and move up to second in the Premiership. Leinster beat Ospreys with a seven-try win.",
-     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cvp86y9zp360o?at_medium=RSS&at_campaign=rss",
+     "headline": "Rugby union: Premiership and URC results",
+     "summary": "Leicester beat Harlequins 32-28 after coming back from 14-0 down, and Saracens beat Northampton 31-28. Gloucester beat Newcastle 53-21 with eight tries. In the URC, Ulster beat Cardiff 5-try-to-none in their first win of the season, and Benetton drew 1-1... Glasgow top the table after a late Louis Lynagh try for Benetton earned a draw.",
+     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmdx1rwrdwxyo?at_medium=RSS&at_campaign=rss",
      "source": "BBC Rugby Union",
      "paywalled": false,
      "also": [
@@ -676,43 +675,26 @@
      ]
     },
     {
-     "headline": "ECB may block players from Afghanistan league",
-     "summary": "The ECB has decided to withhold NOCs for eight English players for the inaugural Afghanistan Premier League, after independent legal advice. The competition has been ratified by the International Cricket Council.",
-     "link": "https://www.bbc.co.uk/sport/cricket/articles/c9vg2d627gn6o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Cricket",
-     "paywalled": false,
-     "also": [
-      "ESPNcricinfo"
-     ]
-    },
-    {
-     "headline": "McDonald backs Bancroft for Australia Test return",
-     "summary": "Australia coach Andrew McDonald said Cameron Bancroft remains in frame for a Test return despite friction with Pat Cummins, and said the relationship will not affect selection. Jack Clayton is set to debut against New Zealand in the series opener in Perth.",
-     "link": "https://www.cricinfo.com/ci/content/story/1565710.html?ex_cid=OTC-RSS",
+     "headline": "Australia cricket: Sheffield Shield and WBBL",
+     "summary": "Sydney Sixers won the WBBL title by one wicket with one ball to spare against Perth Scorchers, with Ashleigh Gardner starring with bat and ball. In the Sheffield Shield, Victoria beat Queensland by an innings and South Australia's Jake Weatherald made 148 in Adelaide. Cameron Bancroft remains under consideration for the New Zealand Test series, coach Andrew McDonald said.",
+     "link": "https://www.cricinfo.com/ci/content/story/1565754.html?ex_cid=OTC-RSS",
      "source": "ESPNcricinfo",
      "paywalled": false,
      "also": [
+      "BBC Cricket",
+      "ESPNcricinfo",
       "Guardian AU Sport"
      ]
     },
     {
-     "headline": "Tiger Woods struggles at Hero World Challenge",
-     "summary": "Tiger Woods shot a 77 in the first round and followed with a 75 in the second at the Hero World Challenge in the Bahamas, his first competitive return in two years. Woods called it a \"step in the right direction\" and said he has \"a lot to fix\".",
-     "link": "https://www.bbc.co.uk/sport/golf/articles/c6m2lxdgjjx2o?at_medium=RSS&at_campaign=rss",
+     "headline": "Golf: McIlroy and Woods",
+     "summary": "Rory McIlroy is nine shots off the lead at the Australian Open after losing more ground to Joaquin Niemann, and says he is unlikely to win. Tiger Woods is propping up the leaderboard after the third day of the Hero World Challenge in the Bahamas.",
+     "link": "https://www.bbc.co.uk/sport/golf/articles/cwdd1nyj0vv5o?at_medium=RSS&at_campaign=rss",
      "source": "BBC Golf",
      "paywalled": false,
      "also": [
-      "BBC Golf",
-      "Guardian Golf"
+      "BBC Golf"
      ]
-    },
-    {
-     "headline": "McIlroy in contention at Australian Open",
-     "summary": "Rory McIlroy is keeping himself in title contention at the Australian Open at Kingston Heath. England's Richard Mansell, who shared the first-round lead, missed the cut after a poor second round.",
-     "link": "https://www.bbc.co.uk/sport/golf/articles/cw05302jy1pro?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Golf",
-     "paywalled": false,
-     "also": []
     }
    ]
   },
@@ -722,40 +704,34 @@
    "emoji": "🔬",
    "stories": [
     {
-     "headline": "IEA calls Hormuz crisis 'largest energy shock in history'",
-     "summary": "The International Energy Agency says the ongoing Hormuz crisis is the \"largest energy shock in history\". The agency says it is \"turbocharging\" electrification.",
-     "link": "https://www.carbonbrief.org/iea-largest-energy-shock-in-history-is-turbocharging-electrification",
-     "source": "Carbon Brief",
-     "paywalled": false,
-     "also": []
-    },
-    {
-     "headline": "Carney drops Canada's 2030 climate target",
-     "summary": "Canadian Prime Minister Mark Carney abandoned the 2030 climate target, saying earlier goals do not meet current challenges. Bill C-39, which speeds major project approvals, cleared a key House of Commons vote. Carney also launched a Net-Zero Action Agenda that includes natural and engineered carbon removal.",
-     "link": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
+     "headline": "El Niño drives extreme weather",
+     "summary": "The strongest El Niño on record is driving extremes of weather around the world, including floods and wildfires. Heavy rains triggered floods and landslides in Ecuador, with at least one dead and three missing.",
+     "link": "https://www.bbc.co.uk/weather/articles/cvlyj1px1kggo?at_medium=RSS&at_campaign=rss",
      "source": "BBC Science",
      "paywalled": false,
      "also": [
-      "Carbon Herald"
+      "Al Jazeera"
      ]
     },
     {
-     "headline": "Carbon capture moves forward in US and South Korea",
-     "summary": "South Korea is expanding its carbon market to recognise carbon removal and CCUS projects. Ozona CCS agreed to acquire the 181-mile Trinity CO2 pipeline system, and North Dakota's Supreme Court heard a constitutional challenge to a CO2 storage law.",
-     "link": "https://carbonherald.com/south-korea-opens-carbon-market-to-carbon-capture-and-removal-projects/?utm_source=rss&utm_medium=rss&utm_campaign=south-korea-opens-carbon-market-to-carbon-capture-and-removal-projects",
+     "headline": "Anthropic investor warns of AI extinction risk",
+     "summary": "Billionaire Jaan Tallinn, an Anthropic investor and Skype co-founder, told the BBC that governments must act on AI or he expects 'human extinction in the next few years'. He said governments are not braced for the true impact of AI.",
+     "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Tech",
+     "paywalled": false,
+     "also": [
+      "BBC Tech"
+     ]
+    },
+    {
+     "headline": "Carbon storage law challenged in North Dakota",
+     "summary": "The North Dakota Supreme Court heard oral arguments in a constitutional challenge to the state's CO2 storage law. The cases will determine the legal viability of the law. Carbon Herald also reports that carbon capture is moving forward in the US and South Korea.",
+     "link": "https://carbonherald.com/north-dakota-supreme-court-hears-constitutional-challenge-to-co2-storage-law/?utm_source=rss&utm_medium=rss&utm_campaign=north-dakota-supreme-court-hears-constitutional-challenge-to-co2-storage-law",
      "source": "Carbon Herald",
      "paywalled": false,
      "also": [
-      "Carbon Herald"
+      "Guardian Culture"
      ]
-    },
-    {
-     "headline": "Tech giants agree 10 AI rules after King meeting",
-     "summary": "Tech companies agreed to 10 rules for AI development, called the Dumfries House Principles, after meeting with the King. The principles focus on responsibility and human-centred AI.",
-     "link": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Tech",
-     "paywalled": false,
-     "also": []
     }
    ]
   },
@@ -765,20 +741,25 @@
    "emoji": "🎬",
    "stories": [
     {
-     "headline": "John Bolton sentenced to six months in prison",
-     "summary": "Former Trump national security adviser John Bolton was sentenced to six months in prison for mishandling classified material, after sharing diary entries about high-level briefings with his family. Prosecutors had sought a five-year term.",
+     "headline": "John Bolton jailed",
+     "summary": "Former Trump national security adviser John Bolton was sentenced to six months in prison for mishandling classified material, after sharing diary entries covering high-level briefings and meetings with his family.",
      "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
      "paywalled": false,
-     "also": [
-      "CNBC",
-      "FT"
-     ]
+     "also": []
     },
     {
-     "headline": "Trump posthumously pardons Billie Holiday",
-     "summary": "Donald Trump granted a posthumous pardon to jazz singer Billie Holiday for a 1947 federal drugs conviction. The pardon comes nearly 80 years after her conviction.",
-     "link": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
+     "headline": "Luigi Mangione sentencing request",
+     "summary": "Luigi Mangione's lawyers have asked for a maximum prison sentence of 25 years. Mangione, 28, pleaded guilty in August to federal charges over the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
+     "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "paywalled": false,
+     "also": []
+    },
+    {
+     "headline": "BBC licence fee and Netflix tax debate",
+     "summary": "Conservative leader Kemi Badenoch called the idea of a 'Netflix tax' to fund the BBC wrong and unfair, and urged ministers to go back to the drawing board. BBC director-general warned the funding question is 'a moment of genuine jeopardy' for the broadcaster.",
+     "link": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss",
      "source": "BBC Entertainment",
      "paywalled": false,
      "also": [
@@ -786,20 +767,14 @@
      ]
     },
     {
-     "headline": "Celine Dion announces first UK concerts in eight years",
-     "summary": "Celine Dion has announced her first UK concerts in eight years. The Canadian singer recently made an acclaimed comeback after health problems.",
-     "link": "https://www.bbc.co.uk/news/articles/cm702lg869j1o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Entertainment",
-     "paywalled": false,
-     "also": []
-    },
-    {
-     "headline": "Cliff Richard becomes oldest male UK No 1 album artist",
-     "summary": "Cliff Richard, aged 86, reached No 1 on the UK album chart with Only Number Ones, his 48th studio album. He is the oldest male artist to top the chart, and says he is \"definitely not stopping here\".",
-     "link": "https://www.theguardian.com/music/2026/dec/04/cliff-richard-becomes-oldest-man-to-have-a-uk-no-1-album-im-definitely-not-stopping-here",
+     "headline": "Michael Caine tribute and Billie Holiday pardon",
+     "summary": "Fans paid tribute to Michael Caine at a screening of The Muppet Christmas Carol after the actor's death this week. Donald Trump posthumously pardoned jazz singer Billie Holiday, who pleaded guilty to drug charges in 1947.",
+     "link": "https://www.theguardian.com/film/2026/dec/05/michael-caine-muppets-christmas-carol-fans-tribute",
      "source": "Guardian Culture",
      "paywalled": false,
-     "also": []
+     "also": [
+      "Guardian Culture"
+     ]
     }
    ]
   },
@@ -809,40 +784,38 @@
    "emoji": "🌱",
    "stories": [
     {
-     "headline": "France returns remains of six Indigenous people",
-     "summary": "France returned the remains of six Indigenous people who died while on display at a \"human zoo\" in 19th-century Paris. Emmanuel Macron called the handover an \"act of truth\".",
-     "link": "https://www.theguardian.com/world/2026/dec/04/france-returns-remains-indigenous-people-human-zoo-paris",
-     "source": "Guardian World",
+     "headline": "British businessman freed in Dubai",
+     "summary": "Ryan Cornelius, 72, has been released after 18 years of what was described as 'arbitrary' detention in Dubai, where he was held on suspicion of fraud since 2008. His release followed pressure from the UK government and a UN group.",
+     "link": "https://www.theguardian.com/world/2026/dec/05/british-businessman-released-18-years-imprisonment-dubai-ryan-cornelius-uae-dib",
+     "source": "Guardian Business",
      "paywalled": false,
      "also": []
     },
     {
-     "headline": "Barbados honours enslaved people at new memorial",
-     "summary": "Barbados opened an ancestral memorial at Newton, with Rihanna and the Ghanaian president attending. The prime minister described it as part of the country's process of \"self-repair\".",
-     "link": "https://www.theguardian.com/news/2026/dec/04/barbados-ancestral-memorial-enslaved-newton-colonial-plantation",
-     "source": "Guardian World",
+     "headline": "Sydney Sixers win WBBL title",
+     "summary": "Sydney Sixers became the first WBBL franchise to win three titles, with Ashleigh Gardner's record-breaking season ending in a final win. Australia's Sam Short won his second gold of the world short course swimming championships in Beijing.",
+     "link": "https://www.theguardian.com/sport/2026/dec/05/wbbl-sydney-sixers-perth-scorchers-final-match-report",
+     "source": "Guardian AU Sport",
+     "paywalled": false,
+     "also": [
+      "Guardian AU Sport"
+     ]
+    },
+    {
+     "headline": "Teen sprinter breaks 58-year-old record",
+     "summary": "Charlotte Ehioghae, aged 15, broke Raelene Boyle's 58-year-old U20 200m record at the Australian All Schools Athletics Championships, running 22.53s. It was the seventh-fastest U18 time in history.",
+     "link": "https://www.theguardian.com/sport/2026/dec/05/australia-sprint-teenager-charlotte-ehioghae-breaks-national-junior-200m-record",
+     "source": "Guardian AU Sport",
      "paywalled": false,
      "also": []
     },
     {
-     "headline": "Thousands of former miners to receive higher pensions",
-     "summary": "The chancellor agreed to release £1.2bn to the miners' pension scheme, which will increase pensions for more than 100,000 former miners. The move ends what has been called a \"historic injustice\" after decades of campaigning.",
-     "link": "https://www.bbc.co.uk/news/articles/cm4gnvnw4890o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Business",
+     "headline": "Scottish cashmere goats",
+     "summary": "A herd of goats on an Angus farm is helping bring Scottish-grown cashmere back to life. The goats are soft-launching the product.",
+     "link": "https://www.bbc.co.uk/news/articles/cr4g1gx9d477o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Science",
      "paywalled": false,
-     "also": [
-      "Guardian Business"
-     ]
-    },
-    {
-     "headline": "Edmundo González returns to Venezuela",
-     "summary": "Edmundo González, widely recognised as the winner of Venezuela's 2024 presidential election, returned from exile in Spain. He had left the country more than two years ago to avoid arrest.",
-     "link": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela",
-     "source": "Guardian World",
-     "paywalled": false,
-     "also": [
-      "NPR World"
-     ]
+     "also": []
     }
    ]
   },
@@ -852,10 +825,10 @@
    "emoji": "📖",
    "stories": [
     {
-     "headline": "Bitcoin and the quantum threat",
-     "summary": "Bitcoin faces a race against time to prepare for the quantum threat, according to CNBC. The challenge is not just cracking the quantum problem, but getting its decentralised community to agree on a solution and put it into action.",
-     "link": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
-     "source": "CNBC",
+     "headline": "Goats and Scottish cashmere",
+     "summary": "A herd of goats on an Angus farm is helping revive Scottish-grown cashmere, with the product being soft-launched.",
+     "link": "https://www.bbc.co.uk/news/articles/cr4g1gx9d477o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Science",
      "paywalled": false,
      "also": []
     }
@@ -864,7 +837,7 @@
  ],
  "feed_failures": [],
  "usage": {
-  "input_tokens": 20463,
-  "output_tokens": 3962
+  "input_tokens": 17408,
+  "output_tokens": 3686
  }
 }
