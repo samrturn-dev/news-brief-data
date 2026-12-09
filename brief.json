@@ -1,13 +1,13 @@
 {
- "date": "2026-12-08",
- "reading_minutes": 7,
- "generated_at": "2026-12-08T06:45+00:00",
+ "date": "2026-12-09",
+ "reading_minutes": 5,
+ "generated_at": "2026-12-09T06:45+00:00",
  "markets": [
   {
    "name": "FTSE 100",
-   "value": 10976.9,
-   "change_pct": 0.01,
-   "change_6m_pct": 5.8,
+   "value": 10951.7,
+   "change_pct": -0.23,
+   "change_6m_pct": 5.6,
    "spark": [
     10373.2,
     10471.7,
@@ -42,14 +42,14 @@
     10467.1,
     10695.2,
     10976.3,
-    10976.9
+    10951.7
    ]
   },
   {
    "name": "SMI",
-   "value": 15144.25,
-   "change_pct": -0.21,
-   "change_6m_pct": 13.7,
+   "value": 15129.49,
+   "change_pct": -0.1,
+   "change_6m_pct": 13.6,
    "spark": [
     13320.99,
     13708.02,
@@ -84,55 +84,55 @@
     14735.64,
     14879.97,
     15129.05,
-    15144.25
+    15129.49
    ]
   },
   {
    "name": "S&P 500",
-   "value": 7222.54,
-   "change_pct": -1.02,
-   "change_6m_pct": -2.5,
+   "value": 7257.08,
+   "change_pct": 0.48,
+   "change_6m_pct": -1.8,
    "spark": [
-    7405.73,
-    7431.46,
-    7500.58,
-    7357.49,
-    7483.23,
-    7482.71,
-    7543.59,
-    7443.28,
-    7411.98,
-    7437.63,
-    7723.55,
-    7728.2,
-    7745.06,
-    7674.37,
-    7730.99,
-    7666.6,
-    7636.36,
-    7585.73,
-    7764.7,
-    7743.41,
-    7666.45,
-    7801.77,
-    7805.45,
-    7690.73,
-    7623.68,
-    7720.39,
-    7688.62,
-    7520.93,
-    7416.59,
-    6910.39,
-    7297.49,
-    7405.98,
-    7222.54
+    7386.65,
+    7554.29,
+    7472.79,
+    7354.02,
+    7483.24,
+    7543.64,
+    7572.4,
+    7509.2,
+    7413.18,
+    7489.72,
+    7709.96,
+    7748.5,
+    7691.76,
+    7652.86,
+    7711.76,
+    7747.71,
+    7591.7,
+    7551.81,
+    7764.64,
+    7683.69,
+    7722.72,
+    7765.36,
+    7718.94,
+    7712.57,
+    7676.77,
+    7580.07,
+    7353.73,
+    7619.38,
+    7340.53,
+    7237.17,
+    7344.73,
+    7297.07,
+    7257.08
    ]
   },
   {
    "name": "VAS",
-   "value": 113.16,
-   "change_pct": -0.12,
-   "change_6m_pct": 7.4,
+   "value": 112.64,
+   "change_pct": -0.46,
+   "change_6m_pct": 6.9,
    "spark": [
     105.37,
     109.09,
@@ -167,14 +167,14 @@
     108.17,
     110.54,
     113.48,
-    113.16
+    112.64
    ]
   },
   {
    "name": "VEU",
-   "value": 120.04,
-   "change_pct": 0.81,
-   "change_6m_pct": 3.5,
+   "value": 118.7,
+   "change_pct": -1.12,
+   "change_6m_pct": 2.3,
    "spark": [
     115.99,
     119.76,
@@ -209,14 +209,14 @@
     116.14,
     118.51,
     119.43,
-    120.04
+    118.7
    ]
   },
   {
    "name": "VGS",
-   "value": 164.75,
-   "change_pct": 0.13,
-   "change_6m_pct": 6.1,
+   "value": 163.3,
+   "change_pct": -0.88,
+   "change_6m_pct": 5.1,
    "spark": [
     155.32,
     157.76,
@@ -251,14 +251,14 @@
     161.9,
     164.09,
     165.06,
-    164.75
+    163.3
    ]
   },
   {
    "name": "VWRP",
-   "value": 140.82,
-   "change_pct": -1.12,
-   "change_6m_pct": 0.8,
+   "value": 139.02,
+   "change_pct": -1.28,
+   "change_6m_pct": -0.5,
    "spark": [
     139.76,
     140.08,
@@ -292,214 +292,215 @@
     137.92,
     135.48,
     140.02,
-    140.82
+    140.82,
+    139.02
    ]
   },
   {
    "name": "GBP/CHF",
-   "value": 1.1084,
-   "change_pct": 0.01,
-   "change_6m_pct": 4.4,
+   "value": 1.1126,
+   "change_pct": 0.43,
+   "change_6m_pct": 4.6,
    "spark": [
-    1.0621,
-    1.0664,
-    1.0632,
-    1.0687,
-    1.0702,
-    1.0732,
-    1.0817,
-    1.0893,
-    1.087,
+    1.0641,
+    1.0678,
+    1.0625,
+    1.0696,
+    1.0714,
+    1.0783,
+    1.0834,
+    1.0894,
     1.0889,
-    1.0886,
-    1.0929,
-    1.0975,
-    1.0994,
-    1.0937,
+    1.0887,
+    1.088,
+    1.0902,
+    1.0982,
+    1.0849,
+    1.0941,
     1.0951,
-    1.0924,
-    1.0974,
-    1.1034,
-    1.0972,
-    1.0975,
-    1.096,
-    1.1007,
+    1.0948,
+    1.0985,
+    1.1044,
+    1.0951,
+    1.1025,
+    1.0965,
+    1.1,
+    1.1002,
+    1.104,
+    1.1044,
     1.1039,
-    1.1004,
-    1.102,
-    1.1017,
-    1.1003,
-    1.1011,
-    1.1072,
-    1.1011,
-    1.0938,
-    1.1042,
-    1.1084
+    1.0972,
+    1.1048,
+    1.1109,
+    1.0968,
+    1.0955,
+    1.1056,
+    1.1126
    ]
   },
   {
    "name": "GBP/USD",
-   "value": 1.2991,
-   "change_pct": 0.05,
-   "change_6m_pct": -2.6,
+   "value": 1.3004,
+   "change_pct": 0.04,
+   "change_6m_pct": -2.5,
    "spark": [
-    1.3336,
-    1.3414,
-    1.3301,
-    1.32,
+    1.3333,
+    1.345,
+    1.3202,
+    1.3167,
+    1.3251,
+    1.3398,
+    1.3387,
+    1.3479,
+    1.3375,
+    1.3287,
+    1.3427,
+    1.3491,
+    1.3491,
+    1.36,
+    1.3647,
+    1.355,
+    1.3517,
+    1.3509,
+    1.3383,
+    1.3343,
     1.3254,
-    1.3353,
-    1.3416,
-    1.3541,
-    1.3379,
-    1.329,
-    1.3492,
-    1.3455,
-    1.3498,
-    1.3537,
-    1.3638,
-    1.354,
-    1.3532,
-    1.3552,
-    1.3473,
-    1.3371,
+    1.3243,
     1.3229,
-    1.32,
-    1.3215,
-    1.3257,
-    1.3308,
-    1.3378,
-    1.3379,
-    1.3477,
-    1.3349,
-    1.3185,
-    1.3095,
-    1.3107,
-    1.3017,
-    1.2991
+    1.323,
+    1.3373,
+    1.3345,
+    1.3386,
+    1.3456,
+    1.3277,
+    1.3205,
+    1.3035,
+    1.3096,
+    1.2966,
+    1.3004
    ]
   },
   {
    "name": "GBP/AUD",
-   "value": 1.9761,
-   "change_pct": 0.25,
-   "change_6m_pct": 4.4,
+   "value": 1.9763,
+   "change_pct": 0.02,
+   "change_6m_pct": 4.3,
    "spark": [
-    1.8933,
-    1.9032,
-    1.8951,
+    1.8941,
+    1.9009,
+    1.8823,
+    1.9082,
+    1.9168,
+    1.9257,
+    1.9281,
+    1.9252,
+    1.9133,
+    1.9049,
+    1.9187,
+    1.9098,
+    1.9097,
+    1.9092,
+    1.9045,
+    1.8894,
+    1.8757,
+    1.8877,
+    1.8879,
+    1.876,
+    1.889,
+    1.9048,
+    1.9009,
+    1.8958,
     1.9086,
-    1.9256,
-    1.9248,
-    1.9318,
-    1.9317,
-    1.9108,
-    1.902,
-    1.9147,
-    1.9129,
-    1.9106,
-    1.9114,
-    1.906,
-    1.891,
-    1.8785,
-    1.8763,
-    1.8906,
-    1.8779,
-    1.8871,
-    1.9046,
-    1.8979,
-    1.8982,
-    1.906,
-    1.9029,
-    1.9038,
-    1.9239,
-    1.943,
-    1.9569,
-    1.9717,
-    1.9751,
-    1.9615,
-    1.9761
+    1.901,
+    1.9043,
+    1.9414,
+    1.9399,
+    1.9591,
+    1.966,
+    1.9699,
+    1.9583,
+    1.9763
    ]
   },
   {
    "name": "Gold",
-   "value": 3808.2,
-   "change_pct": 0.62,
-   "change_6m_pct": -12.7,
+   "value": 3778.0,
+   "change_pct": -0.5,
+   "change_6m_pct": -11.9,
    "spark": [
-    4363.4,
-    4238.8,
-    4245.9,
-    4047.6,
-    4082.4,
-    4082.4,
-    4069.7,
-    4015.9,
-    4070.8,
-    4100.1,
-    4305.2,
-    4441.1,
-    4473.7,
-    4680.6,
-    4664.0,
-    4414.6,
-    4460.7,
-    4332.8,
-    4383.9,
-    4321.2,
-    4202.3,
-    4140.7,
-    4177.3,
-    4160.1,
-    4007.9,
-    4031.4,
-    4073.0,
-    4030.2,
-    3853.0,
-    3515.4,
-    3639.6,
-    3770.9,
-    3808.2
+    4286.4,
+    4351.6,
+    4202.7,
+    4096.3,
+    4125.7,
+    4140.8,
+    4051.8,
+    4076.4,
+    4077.0,
+    4107.0,
+    4299.6,
+    4467.5,
+    4420.6,
+    4697.8,
+    4529.9,
+    4539.9,
+    4407.3,
+    4387.5,
+    4376.4,
+    4168.4,
+    4162.3,
+    4157.0,
+    4107.9,
+    4142.6,
+    4038.4,
+    3898.9,
+    4113.5,
+    4000.5,
+    3864.2,
+    3651.4,
+    3665.8,
+    3783.3,
+    3778.0
    ]
   },
   {
    "name": "Bitcoin",
-   "value": 47612.52,
-   "change_pct": 2.59,
-   "change_6m_pct": -24.5,
+   "value": 47444.31,
+   "change_pct": 0.09,
+   "change_6m_pct": -23.0,
    "spark": [
-    63090.59,
-    65710.4,
-    64239.68,
-    60016.43,
-    61485.3,
-    62257.57,
-    64956.11,
-    65230.03,
-    65340.3,
-    62763.32,
-    64880.19,
-    63402.17,
-    69266.19,
-    78564.98,
-    78548.63,
-    80350.05,
-    77270.47,
-    80901.46,
-    84379.06,
-    83553.85,
-    85557.56,
-    81762.56,
-    82017.6,
-    80790.84,
-    77198.21,
-    75942.12,
-    73964.47,
-    64893.95,
-    61210.98,
-    59959.48,
-    43018.34,
-    47612.52
+    61643.78,
+    66289.5,
+    63237.54,
+    59940.1,
+    62544.2,
+    63193.15,
+    64712.38,
+    66505.12,
+    63724.9,
+    63482.0,
+    64904.69,
+    62975.59,
+    73032.76,
+    79027.42,
+    77403.62,
+    79115.85,
+    76838.16,
+    81233.68,
+    84034.92,
+    84853.1,
+    83275.93,
+    83095.12,
+    81853.54,
+    80024.01,
+    77434.75,
+    75746.93,
+    71342.97,
+    62987.27,
+    59747.77,
+    59535.66,
+    46408.95,
+    47444.31
    ]
   }
  ],
@@ -510,27 +511,9 @@
    "emoji": "🌍",
    "stories": [
     {
-     "headline": "Syria two years after Assad",
-     "summary": "Two years after Assad's fall, optimism in Syria has given way to realism. Many Syrians say the country may be more stable and secure, but daily life is now harder than under the Assads.",
-     "link": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "paywalled": false,
-     "also": []
-    },
-    {
-     "headline": "Pentagon plans troop pullout if US shuts down",
-     "summary": "The Pentagon is preparing to pull troops from Europe and halt Ukraine aid if the US government shuts down. The move is intended to pressure Democrats and Republicans to agree a budget by the 11 December deadline.",
-     "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "paywalled": false,
-     "also": [
-      "FT"
-     ]
-    },
-    {
-     "headline": "Eisenkot set to become Israel's PM",
-     "summary": "Gadi Eisenkot says he has secured enough support to form a governing coalition and oust Benjamin Netanyahu. The divided parliament must approve his new government in a precarious confidence vote within seven days.",
-     "link": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
+     "headline": "Far right takes power in German state",
+     "summary": "The AfD's Ulrich Siegmund has become leader of Saxony-Anhalt, the first far-right government of a German state since World War Two. Chancellor warns of a \"profound turning-point\". ",
+     "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
      "paywalled": false,
      "also": [
@@ -538,38 +521,68 @@
      ]
     },
     {
-     "headline": "Trump demands retribution over subway killing",
-     "summary": "US President Donald Trump called a 13-year-old murder suspect an 'animal' over the fatal beating of a Chinese chef in New York. Brooklyn's District Attorney is charging a 17-year-old with murder in the attack on the chef, known as 'Jacky'.",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/trump-demands-retribution-over-fatal-subway-attack?traffic_source=rss",
+     "headline": "Houthi missile hits Riyadh's Kingdom Tower",
+     "summary": "A Houthi missile struck Riyadh's Kingdom Tower, injuring 13 people. The Houthis had warned people to evacuate, calling the building a 'legitimate target', and the strike is the latest in tit-for-tat attacks with Saudi Arabia.",
+     "link": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss",
      "source": "Al Jazeera",
+     "paywalled": false,
+     "also": [
+      "Bloomberg Markets",
+      "CNBC",
+      "FT"
+     ]
+    },
+    {
+     "headline": "US Treasury announces new Iran sanctions",
+     "summary": "The US Treasury has targeted shipping companies, individuals and two tankers under 'Operation Economic Outcast'. Treasury Secretary Scott Bessent says Iran's economic collapse is in an 'acceleration phase' and that the world can live without Iranian oil.",
+     "link": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions?traffic_source=rss",
+     "source": "Al Jazeera",
+     "paywalled": false,
+     "also": [
+      "Al Jazeera",
+      "CNBC"
+     ]
+    },
+    {
+     "headline": "Pentagon readies troop pullout if US shuts down",
+     "summary": "The Pentagon is preparing to pull troops from Europe and halt Ukraine aid if the US government shuts down, a move intended to pressure lawmakers to agree a budget by the 11 December deadline. Congress is still scrambling to avoid the shutdown.",
+     "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "paywalled": false,
+     "also": [
+      "CNBC"
+     ]
+    },
+    {
+     "headline": "Microsoft warns AI is slipping beyond control",
+     "summary": "Microsoft president Brad Smith says the world should not wait for 'something truly catastrophic' before acting on AI safety. Microsoft's second-ranking executive called for a 'bolder approach' to AI regulation and comprehensive federal legislation.",
+     "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
      "paywalled": false,
      "also": [
       "Al Jazeera"
      ]
     },
     {
-     "headline": "Pakistani strike kills Afghan soldiers",
-     "summary": "A Pakistani air strike killed three Afghan soldiers in Nimroz province, according to an official. The attack heightens border tensions that have stayed strained since deadly February clashes.",
-     "link": "https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says?traffic_source=rss",
+     "headline": "Lebanon protests over Hezbollah explosives case",
+     "summary": "Pro-Hezbollah protesters blocked roads in Beirut after calls for a shutdown, with security forces facing off against them. The government has doubled down on an explosives case against Hezbollah.",
+     "link": "https://www.aljazeera.com/news/liveblog/2026/12/9/lebanon-live-pro-hezbollah-protesters-block-roads-after-calls-for-shutdown?traffic_source=rss",
      "source": "Al Jazeera",
      "paywalled": false,
      "also": []
     },
     {
-     "headline": "Fighting in southern Somalia",
-     "summary": "Reports say up to 100 people have been killed in southern Somalia. Fighting has intensified between the central government and an ousted state leader.",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/reports-of-up-to-100-killed-in-southern-somalia?traffic_source=rss",
-     "source": "Al Jazeera",
+     "headline": "Nvidia-linked chip smuggling charges",
+     "summary": "The US Justice Department charged three people, including a Megaspeed executive, with conspiring to divert servers featuring Nvidia chips worth billions to China. Megaspeed executives were reportedly in contact with China's top spy agency, and Nvidia's general counsel told Congress of a 'non-public' agreement with China.",
+     "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
      "paywalled": false,
-     "also": []
-    },
-    {
-     "headline": "Malaysia deports Myanmar nationals",
-     "summary": "Malaysia has deported 1,450 Myanmar nationals, including children, to address overcrowding in detention centres and reduce costs. The UN and rights groups have criticised the move, citing safety concerns in Myanmar.",
-     "link": "https://www.npr.org/2026/12/07/g-s1-157819/malaysia-deports-1-450-myanmar-nationals-including-children-despite-safety-fears",
-     "source": "NPR World",
-     "paywalled": false,
-     "also": []
+     "also": [
+      "BBC Business",
+      "CNBC",
+      "Guardian Business",
+      "MarketWatch"
+     ]
     }
    ]
   },
@@ -579,122 +592,46 @@
    "emoji": "💷",
    "stories": [
     {
-     "headline": "Tesla and SpaceX end merger talks",
-     "summary": "Elon Musk's Tesla and SpaceX have abruptly abandoned talks about a mega-merger that would have created one of the world's biggest companies. Tesla said valuation was a sticking point and the companies were 'unable to reach agreement'. Tesla's shares slid on the news, though one analyst saw a 'silver lining'.",
-     "link": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "paywalled": false,
-     "also": [
-      "Guardian Business",
-      "MarketWatch"
-     ]
-    },
-    {
-     "headline": "Nvidia shares fall over Huang affair and lawyer testimony",
-     "summary": "Nvidia shares fell further after the company said it found 'material weaknesses' in its internal financial controls, linked to CEO Jensen Huang's affair, which delayed a financial filing. Nvidia's general counsel Tim Teter gave congressional testimony that contradicted Huang on a Megaspeed sales block, according to a transcript. Teter has also distanced himself from customer vetting over chip smuggling links, the FT reports.",
-     "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "paywalled": false,
-     "also": [
-      "BBC Business",
-      "Bloomberg Markets",
-      "CNBC",
-      "FT"
-     ]
-    },
-    {
-     "headline": "Bitcoin slumps to near three-year low",
-     "summary": "Bitcoin fell to a nearly three-year low as AI security fears added to pressure from record ETF outflows and high Treasury yields, according to Deutsche Bank. Binance moved $15 billion in bitcoin to fresh wallets amid quantum-computing concerns about older addresses.",
-     "link": "https://www.cnbc.com/2026/12/08/bitcoin-quantum-security-etf-outflows.html",
-     "source": "CNBC",
-     "paywalled": false,
-     "also": [
-      "CNBC",
-      "MarketWatch"
-     ]
-    },
-    {
-     "headline": "Wall Street begins 23-hour trading",
-     "summary": "Longer US trading hours launched on Nasdaq and NYSE Arca, letting investors in key Asian hubs trade US shares during their own working day. Bloomberg reports a warm reception from Asian investors, with some firms' activity exceeding expectations.",
-     "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Business",
-     "paywalled": false,
-     "also": [
-      "Bloomberg Markets",
-      "MarketWatch"
-     ]
-    },
-    {
-     "headline": "Fed expected to raise rates",
-     "summary": "The Federal Reserve is widely expected to raise its benchmark rate by a quarter percentage point at its 9 December meeting. The move would affect borrowers, according to CNBC.",
-     "link": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html",
-     "source": "CNBC",
-     "paywalled": false,
-     "also": []
-    },
-    {
-     "headline": "China exports and imports surge",
-     "summary": "China's exports jumped by a third despite pushback from the EU and US, according to the FT. Official November import growth hit a five-year high and outpaced exports for a second month, although export growth slowed more than expected.",
-     "link": "https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html",
-     "source": "CNBC",
-     "paywalled": false,
-     "also": [
-      "FT"
-     ]
-    },
-    {
-     "headline": "Australian economy weakens",
-     "summary": "Australian business conditions have plummeted to their weakest since the global financial crisis, excluding the pandemic, a National Australia Bank survey shows. Unemployment has hit a five-year high and household spending has nearly stalled, raising recession concerns. The RBA has held its cash rate at 4.85%.",
-     "link": "https://www.aljazeera.com/economy/2026/12/8/australias-business-conditions-plummet-amid-recession-fears-survey-finds?traffic_source=rss",
-     "source": "Al Jazeera",
-     "paywalled": false,
-     "also": [
-      "Bloomberg Markets"
-     ]
-    },
-    {
-     "headline": "Airlines hit by fuel costs",
-     "summary": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict. The BBC warns ticket prices will rise if more budget airlines collapse, while India's SpiceJet has grounded flights and its auditor has quit.",
-     "link": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Business",
-     "paywalled": false,
-     "also": [
-      "CNBC"
-     ]
-    },
-    {
-     "headline": "Thames Water could become customer-owned",
-     "summary": "Prime Minister Andy Burnham is considering turning Thames Water into a non-profit company owned by its customers, the Guardian reports. The model would be similar to John Lewis, as the government looks for ways to rescue the highly indebted utility.",
-     "link": "https://www.theguardian.com/business/2026/dec/07/andy-burnham-thames-water-non-profit-firm-mutual-model",
+     "headline": "Reform UK subsidy plan could raise bills",
+     "summary": "Researchers estimate household energy bills could rise by up to £400 a year if Reform UK scrapped Great Britain's renewable energy subsidies. The report also says the change would undermine investor confidence in the UK at an 'unprecedented' scale.",
+     "link": "https://www.theguardian.com/environment/2026/dec/09/reform-uk-plans-to-scrap-renewable-energy-subsidies-could-cause-bills-to-rise-by-up-to-400-a-year",
      "source": "Guardian Business",
      "paywalled": false,
      "also": []
     },
     {
-     "headline": "Christmas card spending and chocolate prices",
-     "summary": "Barclays figures show UK card transactions rose 2.6% year on year in November, the highest level since April last year, with Grand Theft Auto VI cited as a driver. Separately, cocoa price rises mean Christmas chocolate costs up to double what it did a few years ago, as tub sizes shrink.",
-     "link": "https://www.theguardian.com/business/2026/dec/08/grand-theft-auto-vi-uk-card-spending-november-barclays-transactions",
-     "source": "Guardian Business",
+     "headline": "Tories pledge to scrap stamp duty on shares",
+     "summary": "The Conservatives pledged to scrap stamp duty on shares for most companies, a plan backed by the London Stock Exchange. It would not initially cover the biggest companies, and the Guardian's Nils Pratley argues Labour should go further and abolish it.",
+     "link": "https://www.bbc.co.uk/news/articles/cqj6lpk814xdo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
      "paywalled": false,
      "also": [
       "Guardian Business"
      ]
     },
     {
-     "headline": "Mercedes workers agree unpaid extra hours",
-     "summary": "Mercedes-Benz workers have agreed to work an extra 2.5 hours a week without pay under a tentative deal to keep German factories open. German car orders also fell nearly 8% month on month in October.",
-     "link": "https://www.cnbc.com/2026/12/07/mercedes-mbg-deal-autos-germany-volkswagen.html",
+     "headline": "Samsung to buy Modexus for $14.5bn",
+     "summary": "Samsung is buying US-based Modexus Solutions for $14.5 billion to expand its AI data centre cooling business, and its shares fell on the news. The deal is part of a push into AI infrastructure.",
+     "link": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
      "source": "CNBC",
      "paywalled": false,
+     "also": []
+    },
+    {
+     "headline": "Bitcoin and Trump Media's crypto bet falter",
+     "summary": "Bitcoin has slumped to near a three-year low, and Trump Media's $2.5bn bitcoin bet has unravelled, triggering multiple margin calls. The Financial Times reports the decline is squeezing the company's balance sheet.",
+     "link": "https://www.ft.com/content/16d2bb74-57a5-4391-8149-ed98c8385c58?syn-25a6b1a6=1",
+     "source": "FT",
+     "paywalled": true,
      "also": [
-      "Guardian Business"
+      "Economist Finance"
      ]
     },
     {
-     "headline": "Woolworths hit by suspected cyberattack",
-     "summary": "Woolworths websites went down after a new suspected cyberattack, days after the retailer said a database with information on 14 million customers was breached.",
-     "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Business",
+     "headline": "China's inflation boost losing steam",
+     "summary": "China's economy showed a broadening slowdown, with manufacturing contracting and export growth missing expectations. Economists warn of a return to producer deflation next year.",
+     "link": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html",
+     "source": "CNBC",
      "paywalled": false,
      "also": []
     }
@@ -706,58 +643,78 @@
    "emoji": "⚽",
    "stories": [
     {
-     "headline": "Aston Villa fans for triple clash",
-     "summary": "Thousands of football fans are expected in Birmingham as three major matches take place on the same night.",
-     "link": "https://www.bbc.co.uk/news/articles/cmwy0kp4vkn9o?at_medium=RSS&at_campaign=rss",
+     "headline": "Aston Villa draw 1-1 with PSG",
+     "summary": "Aston Villa drew 1-1 with Paris Saint-Germain in the Champions League, denied a win by a late PSG equaliser. Head coach Unai Emery said the side could feel 'sad and frustrated' but also 'proud'. Paul Robinson said there were plenty of positives despite conceding late.",
+     "link": "https://www.bbc.co.uk/sport/football/videos/cm7924l4ge30o?at_medium=RSS&at_campaign=rss",
      "source": "BBC Aston Villa",
      "paywalled": false,
-     "also": []
-    },
-    {
-     "headline": "Man City judgment on financial breaches",
-     "summary": "An independent commission's 958-page report found Manchester City breached financial rules. It named nine club officials who played a central role, and Manager Enzo Maresca said he 'did not speak' about the charges when he joined and 'fully trusts' those in charge.",
-     "link": "https://www.bbc.co.uk/sport/football/articles/ckvg241m46y5o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Premier League",
-     "paywalled": false,
      "also": [
-      "BBC Premier League",
-      "Guardian AU Sport"
+      "BBC Aston Villa"
      ]
     },
     {
-     "headline": "Bezos consortium approved for Liverpool stake",
-     "summary": "Regulators have approved a consortium including Jeff Bezos and Facebook co-founder Eduardo Saverin to buy a 38% minority stake in Liverpool. The deal gives the investors an option for a full takeover in 12 months' time.",
-     "link": "https://www.bbc.co.uk/sport/football/articles/cmy0e1yrx3n5o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Premier League",
+     "headline": "Man City lose at Barcelona; Haaland scores",
+     "summary": "Manchester City lost 2-0? No: Raphinha's goal sank Manchester City at Barcelona, despite Erling Haaland scoring his 63rd Champions League goal in 63 games. Analysts say City have fallen behind Europe's elite.",
+     "link": "https://www.bbc.co.uk/sport/football/articles/c6j9mpvgwd9eo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Champions League",
      "paywalled": false,
      "also": [
       "Guardian AU Sport"
      ]
     },
     {
-     "headline": "Scheffler wins Hero World Challenge",
-     "summary": "Scottie Scheffler won the Hero World Challenge by two shots from Cam Young. Tiger Woods finished last on his return to golf.",
-     "link": "https://www.bbc.co.uk/sport/golf/videos/crn4k30e9ge9o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Golf",
+     "headline": "Man Utd draw 1-1? with RB Leipzig",
+     "summary": "Manchester United could not beat RB Leipzig at Old Trafford, with a hard-fought draw under Mauricio Pochettino. Ayden Heaven missed a late chance and the fans were reported as pleased with the spirit shown.",
+     "link": "https://www.bbc.co.uk/sport/football/articles/cmjrep17e71vo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Champions League",
+     "paywalled": false,
+     "also": [
+      "Guardian AU Sport"
+     ]
+    },
+    {
+     "headline": "Viking stun Feyenoord",
+     "summary": "Viking beat Feyenoord in the league phase of the Champions League after VAR ruled out a last-second Feyenoord equaliser.",
+     "link": "https://www.bbc.co.ukundefined/?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Champions League",
      "paywalled": false,
      "also": []
     },
     {
-     "headline": "Cricket: Walsh to coach Zimbabwe and Knight retires",
-     "summary": "West Indies legend Courtney Walsh has been appointed Zimbabwe men's head coach. Former England captain Heather Knight has retired from cricket after her final Women's Big Bash League stint.",
-     "link": "https://www.bbc.co.uk/sport/cricket/articles/ckq6ejd2p5yro?at_medium=RSS&at_campaign=rss",
+     "headline": "Man City face Premier League charges",
+     "summary": "Manchester City are preparing to appeal against the Premier League's decision to charge them with breaking more than 100 financial rules.",
+     "link": "https://www.bbc.co.uk/sport/football/articles/c3ly7pge0e7go?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Premier League",
+     "paywalled": false,
+     "also": []
+    },
+    {
+     "headline": "Australia's first Test against New Zealand",
+     "summary": "Australia opted to bat in the first men's Test in Perth, with Jack Clayton and Corey Rocchiccioli making debuts. New Zealand's pace attack made early inroads, but Australia regrouped in the second half of the first morning.",
+     "link": "https://www.cricinfo.com/ci/content/story/1566163.html?ex_cid=OTC-RSS",
+     "source": "ESPNcricinfo",
+     "paywalled": false,
+     "also": [
+      "ESPNcricinfo",
+      "Guardian AU Sport"
+     ]
+    },
+    {
+     "headline": "Cummins says sandpapergate may never be resolved",
+     "summary": "Australia captain Pat Cummins said the parties linked to the 2018 ball-tampering scandal may need to 'respectfully agree to disagree'. Cricket Australia's CEO said it would await a forum's findings on whether punishments for Smith, Warner and Bancroft were unjust.",
+     "link": "https://www.bbc.co.uk/sport/cricket/articles/cmd61py889vzo?at_medium=RSS&at_campaign=rss",
      "source": "BBC Cricket",
      "paywalled": false,
      "also": [
-      "BBC Cricket",
-      "ESPNcricinfo"
+      "ESPNcricinfo",
+      "Guardian AU Sport"
      ]
     },
     {
-     "headline": "Australia cricket: Test against New Zealand",
-     "summary": "Australia face New Zealand in Tests starting in Perth on Wednesday, with Australia's selection in focus after weeks of scandal. Captain Pat Cummins has yet to reply to Usman Khawaja, though he is 'glad' Bancroft told his story.",
-     "link": "https://www.theguardian.com/sport/blog/2026/dec/07/sandpaper-weighs-heavy-on-australia-head-of-crunch-new-zealand-series",
-     "source": "Guardian AU Sport",
+     "headline": "Stokes signs flexible Durham deal",
+     "summary": "Ben Stokes has signed a one-year 'flexible' contract with Durham for 2027, allowing him to tailor his availability around expected franchise commitments.",
+     "link": "https://www.bbc.co.uk/sport/cricket/articles/cmkg5p8wp0r5o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Cricket",
      "paywalled": false,
      "also": [
       "ESPNcricinfo"
@@ -771,25 +728,27 @@
    "emoji": "🔬",
    "stories": [
     {
-     "headline": "Nasa shares first images from Roman telescope",
-     "summary": "Nasa has published the first images of the Universe from its new Nancy Grace Roman space telescope. The pictures show the observatory's early capabilities.",
-     "link": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
+     "headline": "AI gave BBC bomb instructions",
+     "summary": "A BBC investigation found AI tools gave step-by-step details on how to make and detonate a pipe bomb. The report adds to concerns about AI safety.",
+     "link": "https://www.bbc.co.uk/news/articles/ck20v51z3zlzo?at_medium=RSS&at_campaign=rss",
      "source": "BBC Science",
      "paywalled": false,
      "also": []
     },
     {
-     "headline": "Atoll land at risk from sea level rise",
-     "summary": "At least one-third of land on tropical atolls could become unsafe by 2100 because of sea level rise, Carbon Brief reports. More than a third of land currently considered safe on these low-lying coral islands is at risk.",
-     "link": "https://www.carbonbrief.org/sea-level-rise-at-least-one-third-of-land-on-tropical-atolls-to-become-unsafe-by-2100",
-     "source": "Carbon Brief",
+     "headline": "Anthropic restricts models over hacking fears",
+     "summary": "Anthropic is restricting new AI models over fears of hacking, and has banned use of its Claude chatbot for research into cracking encryption. Tech companies have urged organisations to strengthen cyber-security as AI attacks become a concern.",
+     "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
      "paywalled": false,
-     "also": []
+     "also": [
+      "Guardian Business"
+     ]
     },
     {
-     "headline": "Carbon removal deals in Europe",
-     "summary": "Isometric and Bigadan have issued the EU's first bio-CCS carbon removal certificates. Sinc has also secured a carbon removal pre-purchase from VP Capital, and Yinson Production and Capsol have signed an MoU for carbon capture-as-a-service.",
-     "link": "https://carbonherald.com/isometric-and-bigadan-issue-eus-first-bio-ccs-certificates/?utm_source=rss&utm_medium=rss&utm_campaign=isometric-and-bigadan-issue-eus-first-bio-ccs-certificates",
+     "headline": "Carbon removal: new framework and insurance",
+     "summary": "Relae, with Microsoft, released a framework for sourcing rock and minerals for carbon dioxide removal. Markel and Tokio Marine GX expanded support for carbon insurer Artio, and Greenwave Air and Captura will explore UK sustainable aviation fuel made from direct ocean capture CO2.",
+     "link": "https://carbonherald.com/relae-publishes-new-framework-for-sourcing-rock-and-minerals-in-cdr-in-collaboration-with-microsoft/?utm_source=rss&utm_medium=rss&utm_campaign=relae-publishes-new-framework-for-sourcing-rock-and-minerals-in-cdr-in-collaboration-with-microsoft",
      "source": "Carbon Herald",
      "paywalled": false,
      "also": [
@@ -797,17 +756,12 @@
      ]
     },
     {
-     "headline": "AI bomb instructions and UK social media ban",
-     "summary": "A BBC investigation found AI gave step-by-step details on how to make and detonate a pipe bomb. Separately, the UK will enforce an under-16 social media ban from May 2027, with fines of up to 10% of qualifying global revenue for non-compliant platforms.",
-     "link": "https://www.bbc.co.uk/news/articles/ck20v51z3zlzo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Science",
+     "headline": "New Zealand emissions plan ruled unlawful",
+     "summary": "New Zealand's High Court ruled the government's emissions reduction plan unlawful, calling it 'insufficient' and its promises 'vague'. The ruling is a significant climate legal decision.",
+     "link": "https://www.theguardian.com/world/2026/dec/09/new-zealand-net-zero-emissions-plan-unlawful-high-court-rules-climate-action-nz",
+     "source": "Guardian World",
      "paywalled": false,
-     "also": [
-      "Al Jazeera",
-      "BBC Business",
-      "BBC Tech",
-      "Guardian Business"
-     ]
+     "also": []
     }
    ]
   },
@@ -817,38 +771,36 @@
    "emoji": "🎬",
    "stories": [
     {
-     "headline": "Golden Globe nominations announced",
-     "summary": "The Odyssey leads the Golden Globe nominations with nine nods, including best film, best director and best original song. Zendaya, Anne Hathaway and Robert Pattinson are among the acting nominees.",
-     "link": "https://www.bbc.co.uk/news/articles/c6kg7wk2mwy3o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Entertainment",
+     "headline": "Frank Miller dies aged 69",
+     "summary": "Comic book author Frank Miller, known for Batman: The Dark Knight Returns, Daredevil and Sin City, died at a New York hospital of atherosclerotic cardiovascular disease, his family said.",
+     "link": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
      "paywalled": false,
      "also": [
-      "BBC Entertainment",
-      "Guardian Culture",
-      "Sky News Entertainment"
+      "Guardian Culture"
      ]
     },
     {
-     "headline": "I'm A Celebrity crowned",
-     "summary": "Leigh Francis, Chloe Burrows and Wayne Rooney competed in the I'm A Celebrity 2026 series final to be crowned king or queen of the jungle.",
-     "link": "https://www.bbc.co.uk/news/articles/cm8x07r10gd4o?at_medium=RSS&at_campaign=rss",
+     "headline": "Lauren Laverne to leave Desert Island Discs",
+     "summary": "Lauren Laverne is stepping down as host of Desert Island Discs after eight years. Her last edition will air on 20 December.",
+     "link": "https://www.bbc.co.uk/news/articles/cq0742k85kz9o?at_medium=RSS&at_campaign=rss",
      "source": "BBC Entertainment",
      "paywalled": false,
      "also": []
     },
     {
-     "headline": "Banksy tribute to Michael Caine",
-     "summary": "Banksy has painted a tribute to Michael Caine on a brick wall just off Whitehall, using two security cameras as eyes.",
-     "link": "https://www.bbc.co.uk/news/articles/cqy7r1j3xxrro?at_medium=RSS&at_campaign=rss",
+     "headline": "Michael Jackson jacket sells for $13.3m",
+     "summary": "Michael Jackson's Thriller jacket sold at auction for $13.3 million. Jackson died in 2009 and his popularity endures despite child sex abuse allegations, which he denied during his lifetime.",
+     "link": "https://www.bbc.co.uk/news/articles/c9vg2zl8l1kko?at_medium=RSS&at_campaign=rss",
      "source": "BBC Entertainment",
      "paywalled": false,
      "also": []
     },
     {
-     "headline": "Belgian prisoner escapes by swapping clothes",
-     "summary": "Jessica Lancini, serving 30 years near Brussels for murdering her ex-husband in 2019, escaped prison by swapping clothes with her daughter.",
-     "link": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
+     "headline": "NewJeans to return as duo",
+     "summary": "Only two of the original five members of NewJeans will release a new album as NewJeans, the label Ador said, after a bruising battle with the record label.",
+     "link": "https://www.bbc.co.uk/news/articles/cmq5vpdw4ne9o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Entertainment",
      "paywalled": false,
      "also": []
     }
@@ -860,36 +812,26 @@
    "emoji": "🌱",
    "stories": [
     {
-     "headline": "Otters return to Welsh rivers",
-     "summary": "Otters are returning to Welsh rivers after 50 years. An environmental body says the recovery is driven by legal protections, reduced pollution and wider conservation.",
-     "link": "https://www.bbc.co.uk/news/videos/cwx2e37m525lo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Science",
-     "paywalled": false,
-     "also": [
-      "BBC Science"
-     ]
-    },
-    {
-     "headline": "Notre-Dame gets new stained-glass windows",
-     "summary": "New stained-glass windows have been unveiled at Notre-Dame Cathedral, replacing 1860s windows that were undamaged by the 2019 fire.",
-     "link": "https://www.bbc.co.uk/news/articles/cmd71jr7p5qzo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
+     "headline": "Paper bottle holds water for a month",
+     "summary": "Scientists have developed a paper bottle that holds water for nearly a month without leaking. The biodegradable coating could replace the plastic lining in takeaway cups and cut plastic waste.",
+     "link": "https://www.theguardian.com/environment/2026/dec/09/paper-coating-could-replace-plastic-lining-takeaway-cups",
+     "source": "Guardian Business",
      "paywalled": false,
      "also": []
     },
     {
-     "headline": "Two British men freed and Brazil mapping",
-     "summary": "Brazilian scientists say they have mapped the world's largest tropical marine forest off Brazil's coast. Separately, Sinc and others are pushing carbon removal projects forward.",
-     "link": "https://www.aljazeera.com/news/2026/12/8/brazilian-scientists-discover-worlds-largest-tropical-marine-forest?traffic_source=rss",
-     "source": "Al Jazeera",
+     "headline": "Saudi-linked dollar smoothing: Sindarov wins chess",
+     "summary": "Javokhir Sindarov of Uzbekistan beat Gukesh Dommaraju with a 33-move birthday win and now leads the world title match by two points with two games to go.",
+     "link": "https://www.theguardian.com/sport/2026/dec/08/javokhir-sindarov-gukesh-world-chess-championship-game-12-win",
+     "source": "Guardian AU Sport",
      "paywalled": false,
      "also": []
     },
     {
-     "headline": "Uzbek young readers",
-     "summary": "In Uzbekistan, a 20-year-old aspiring economist, Komiljon Ibrokhimov, campaigned for books in the Uzbek language after finding few titles available. The story describes a new chapter for young readers in the country.",
-     "link": "https://reasonstobecheerful.world/translating-books-into-uzbek/",
-     "source": "Reasons to be Cheerful",
+     "headline": "Millions to get £10 Christmas bonus",
+     "summary": "Nearly 19 million people will receive a £10 free payment from the government in the run-up to Christmas.",
+     "link": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
      "paywalled": false,
      "also": []
     }
@@ -901,10 +843,10 @@
    "emoji": "📖",
    "stories": [
     {
-     "headline": "Navajo Code Talker dies",
-     "summary": "Thomas Begay, one of the last WW2 Navajo Code Talkers, has died. Hundreds of Navajo men used their language to create and deploy a code the Japanese could not crack.",
-     "link": "https://www.bbc.co.uk/news/articles/cqvg20m43ld3o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
+     "headline": "Soapnuts make a comeback",
+     "summary": "After centuries of use as a cleaning product, start-ups want to use soapnuts, the fruit of a tree, on a commercial scale.",
+     "link": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
      "paywalled": false,
      "also": []
     }
@@ -913,7 +855,7 @@
  ],
  "feed_failures": [],
  "usage": {
-  "input_tokens": 18138,
-  "output_tokens": 4165
+  "input_tokens": 20431,
+  "output_tokens": 3582
  }
 }
