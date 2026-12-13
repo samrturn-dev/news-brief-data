@@ -1,7 +1,7 @@
 {
- "date": "2026-12-12",
- "reading_minutes": 6,
- "generated_at": "2026-12-12T06:45+00:00",
+ "date": "2026-12-13",
+ "reading_minutes": 5,
+ "generated_at": "2026-12-13T06:45+00:00",
  "markets": [
   {
    "name": "FTSE 100",
@@ -256,9 +256,9 @@
   },
   {
    "name": "VWRP",
-   "value": 137.86,
-   "change_pct": -1.1,
-   "change_6m_pct": 0.0,
+   "value": 137.76,
+   "change_pct": -0.07,
+   "change_6m_pct": -0.0,
    "spark": [
     137.8,
     142.44,
@@ -293,14 +293,14 @@
     138.2,
     142.42,
     139.4,
-    137.86
+    137.76
    ]
   },
   {
    "name": "GBP/CHF",
-   "value": 1.1147,
-   "change_pct": -0.16,
-   "change_6m_pct": 4.5,
+   "value": 1.115,
+   "change_pct": -0.14,
+   "change_6m_pct": 4.6,
    "spark": [
     1.0664,
     1.0632,
@@ -335,14 +335,14 @@
     1.0938,
     1.1042,
     1.1138,
-    1.1147
+    1.115
    ]
   },
   {
    "name": "GBP/USD",
-   "value": 1.2908,
-   "change_pct": -1.09,
-   "change_6m_pct": -3.8,
+   "value": 1.2918,
+   "change_pct": 0.08,
+   "change_6m_pct": -3.7,
    "spark": [
     1.3414,
     1.3301,
@@ -377,7 +377,7 @@
     1.3107,
     1.3017,
     1.3016,
-    1.2908
+    1.2918
    ]
   },
   {
@@ -426,81 +426,81 @@
    "name": "Gold",
    "value": 3743.7,
    "change_pct": -0.06,
-   "change_6m_pct": -11.7,
+   "change_6m_pct": -14.0,
    "spark": [
-    4238.8,
-    4245.9,
-    4047.6,
-    4082.4,
-    4082.4,
-    4069.7,
-    4015.9,
-    4070.8,
-    4100.1,
-    4305.2,
-    4441.1,
-    4473.7,
-    4680.6,
-    4664.0,
-    4414.6,
-    4460.7,
-    4332.8,
-    4383.9,
-    4321.2,
-    4202.3,
-    4140.7,
-    4177.3,
-    4160.1,
-    4007.9,
-    4031.4,
-    4073.0,
-    4030.2,
-    3853.0,
-    3515.4,
-    3639.6,
-    3770.9,
-    3801.8,
+    4351.6,
+    4202.7,
+    4096.3,
+    4125.7,
+    4140.8,
+    4051.8,
+    4076.4,
+    4077.0,
+    4107.0,
+    4299.6,
+    4467.5,
+    4420.6,
+    4697.8,
+    4529.9,
+    4539.9,
+    4407.3,
+    4387.5,
+    4376.4,
+    4168.4,
+    4162.3,
+    4157.0,
+    4107.9,
+    4142.6,
+    4038.4,
+    3898.9,
+    4113.5,
+    4000.5,
+    3864.2,
+    3651.4,
+    3665.8,
+    3783.3,
+    3745.8,
     3743.7
    ]
   },
   {
    "name": "Bitcoin",
-   "value": 47527.5,
-   "change_pct": 1.39,
-   "change_6m_pct": -25.2,
+   "value": 48505.1,
+   "change_pct": 3.36,
+   "change_6m_pct": -24.7,
    "spark": [
-    63543.2,
-    62896.47,
-    60995.13,
-    58558.86,
-    63995.02,
-    63758.22,
-    64796.6,
-    64098.5,
-    64725.31,
-    64597.5,
-    63551.88,
-    64506.25,
-    77755.27,
-    78245.81,
-    79671.97,
-    76568.12,
-    76150.32,
-    86172.28,
-    83502.61,
-    86480.3,
-    82912.23,
-    81500.8,
-    81311.89,
-    81267.59,
-    77345.05,
-    75223.15,
-    65305.06,
-    60094.09,
-    59866.37,
-    52760.89,
-    50420.13,
-    47527.5
+    64421.32,
+    63540.84,
+    59721.68,
+    60003.76,
+    63297.39,
+    62239.12,
+    64690.8,
+    64311.81,
+    62813.75,
+    64262.11,
+    63402.43,
+    64680.71,
+    78964.48,
+    77667.57,
+    79823.87,
+    77173.8,
+    76403.77,
+    84383.01,
+    83622.43,
+    85786.59,
+    83679.47,
+    81382.15,
+    81074.19,
+    77775.11,
+    80405.29,
+    73720.12,
+    64855.84,
+    61161.91,
+    59321.42,
+    45358.29,
+    46876.63,
+    48505.1
    ]
   }
  ],
@@ -511,29 +511,46 @@
    "emoji": "🌍",
    "stories": [
     {
-     "headline": "Russia and Ukraine agree to holiday ceasefires",
-     "summary": "Trump says Russia has agreed to two holiday ceasefires, and Ukraine has backed the proposals. Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and the ceasefire proposals. The FT describes Trump saying Putin will pause fighting after a 'productive' call.",
-     "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+     "headline": "Deadly explosion at Serbian explosives plant",
+     "summary": "An overnight blast at an explosives factory in Barič, near Belgrade, has killed at least 11 people and injured more than 1,700, according to NPR and Bloomberg. Three days of national mourning have been declared, and Serbia is investigating the cause, including possible sabotage. Thousands were evacuated, and residents were asked to stay away from their homes due to the risk of further explosions.",
+     "link": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
      "paywalled": false,
      "also": [
-      "Al Jazeera",
-      "FT"
+      "BBC World",
+      "Bloomberg Markets",
+      "NPR World"
      ]
     },
     {
-     "headline": "Deadly strikes in Ukraine and Kyiv car bombing",
-     "summary": "Zelensky condemned an 'insane' Russian strike on a bus, with at least 25 killed in strikes on buses in one city, and 29 killed in attacks across Ukraine overall. Separately, a car bomb in Kyiv killed three senior Ukrainian military officers, and Ukraine blames Russia for the explosion.",
-     "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+     "headline": "Russia escalates strikes on central Kyiv",
+     "summary": "Russia's missile and jet-powered drone strikes on central Kyiv have made life dangerously unpredictable for residents, NPR reports. Diplomats whose embassies were damaged are among those affected, and Russia says diplomats remain there at their own peril.",
+     "link": "https://www.npr.org/2026/12/12/nx-s1-6070527/as-attacks-ramp-up-on-kyiv-russia-says-diplomats-remain-at-their-own-peril",
+     "source": "NPR World",
+     "paywalled": false,
+     "also": []
+    },
+    {
+     "headline": "Belgium's prime minister resigns",
+     "summary": "Bart De Wever has resigned after months of failed negotiations over the country's budget. The BBC reports the resignation without further detail on what comes next.",
+     "link": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "paywalled": false,
+     "also": []
+    },
+    {
+     "headline": "Carles Puigdemont returns to Spain",
+     "summary": "Former Catalan president Carles Puigdemont, 63, has returned to Spain after nine years in self-imposed exile in Belgium, where he fled in 2017 to avoid arrest. He has renewed his call for Catalan independence. He had been a fugitive from Spanish justice until recently.",
+     "link": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
      "paywalled": false,
      "also": [
-      "FT"
+      "NPR World"
      ]
     },
     {
-     "headline": "Milwaukee mosque shooting kills one",
-     "summary": "One person was killed in what police describe as a targeted attack on the Muslim community at a mosque in Milwaukee. The 19-year-old suspect, Kaiden Fitterer, was fatally shot by an armed individual, and he wore body armour with a swastika on it. The reported victim was a 21-year-old volunteer at the Islamic Dawah Center.",
+     "headline": "Milwaukee mosque attack",
+     "summary": "One person was killed in a targeted attack on the Muslim community at a Milwaukee mosque. The 19-year-old suspect was fatally shot by an armed individual and wore body armour with a swastika on it. Trump called the shooting a 'terrible thing', and a clash occurred outside the Islamic Dawah Center when a far-right influencer drove past protesters.",
      "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
      "paywalled": false,
@@ -542,41 +559,22 @@
      ]
     },
     {
-     "headline": "Eisenkot becomes Israeli prime minister",
-     "summary": "Gadi Eisenkot has taken office as Israel's prime minister after ousting Benjamin Netanyahu, and Trump has congratulated him and invited him to the White House. Netanyahu has vowed to fight on and to take the new government down.",
-     "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "paywalled": false,
-     "also": [
-      "NPR World"
-     ]
-    },
-    {
-     "headline": "US Senate passes bill to avert shutdown",
-     "summary": "The Senate passed spending legislation already approved by the House, averting a government shutdown with hours to spare. The bill extends funding at current levels through March 2027 and now goes to President Trump.",
-     "link": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "paywalled": false,
-     "also": [
-      "CNBC",
-      "FT"
-     ]
-    },
-    {
-     "headline": "Cyclone Kaani threatens Maldives",
-     "summary": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani. The cyclone has already triggered floods in Sri Lanka.",
-     "link": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
+     "headline": "Gaza baby saved after mother killed",
+     "summary": "Doctors in Gaza saved a baby delivered from a mother killed in an Israeli air strike. The BBC reports the attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister, Gadi Eisenkot.",
+     "link": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
      "paywalled": false,
      "also": []
     },
     {
-     "headline": "Indonesia names new vice president amid plot probe",
-     "summary": "Indonesia has elected a new vice president while authorities investigate an alleged plot. Several senior allies of former president Widodo are being investigated for allegedly spying on Prabowo's calls, as Prabowo seeks to consolidate power.",
-     "link": "https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot",
-     "source": "NPR World",
+     "headline": "Tanker struck in Strait of Hormuz",
+     "summary": "A Marshall Islands-flagged oil and chemical tanker with 19 Indian sailors aboard was struck by an unidentified projectile while sailing through the Strait of Hormuz on 11 December, India's Shipping Minister said. The incident comes amid the wider Iran war and US-Iran peace hopes that moved oil prices.",
+     "link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+     "source": "MarketWatch",
      "paywalled": false,
-     "also": []
+     "also": [
+      "Bloomberg Markets"
+     ]
     }
    ]
   },
@@ -586,85 +584,59 @@
    "emoji": "💷",
    "stories": [
     {
-     "headline": "UK economy stalls in October",
-     "summary": "The UK economy failed to grow in October, weaker than analysts expected, though overall growth was described as robust. ONS figures show GDP stayed flat after a modest rise the previous month, as households faced higher energy costs from the Middle East war.",
-     "link": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
+     "headline": "Lego owner to take full control of Merlin",
+     "summary": "Lego parent company Kirkbi is set to acquire the 52.5% of Merlin shares it does not already own, giving it control of the UK theme park giant. The deal is reported by the BBC.",
+     "link": "https://www.bbc.co.uk/news/articles/cmn50nrwykewo?at_medium=RSS&at_campaign=rss",
      "source": "BBC Business",
+     "paywalled": false,
+     "also": []
+    },
+    {
+     "headline": "Ryanair and Jet2 data breaches",
+     "summary": "Ryanair said a data breach affected about 500,000 passengers, while Jet2 said 75,000 customers had their limited personal data impacted. The Guardian reports Wizz Air, Premier Inn and Gumtree have also reported cyber-attacks.",
+     "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
      "paywalled": false,
      "also": [
       "Guardian Business"
      ]
     },
     {
-     "headline": "Oil falls on US-Iran peace hopes",
-     "summary": "Oil prices fell to their lowest since August as events in the US and Israel raised hopes of an easing of hostilities in the Middle East. However, CNBC reports that a US naval blockade of Iran could trigger escalation as Tehran runs out of oil revenue.",
-     "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Business",
-     "paywalled": false,
-     "also": [
-      "CNBC"
-     ]
-    },
-    {
-     "headline": "Nvidia's Huang faces lawmaker anger over chip sales",
-     "summary": "Jensen Huang's testimony to US lawmakers angered them despite his vow to overhaul Nvidia's chip sales. He had admitted days earlier that the firm's AI chips were smuggled into China. CNBC reports that a delayed Nvidia quarterly filing has renewed scrutiny of Trump's role in Huang's return as CEO.",
-     "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Business",
-     "paywalled": false,
-     "also": [
-      "BBC Business",
-      "CNBC"
-     ]
-    },
-    {
-     "headline": "Petrol retailers ordered to cut prices",
-     "summary": "Chancellor John Healey has ordered petrol retailers making extra profits from the Iran war to drop their prices, warning them 'we are watching you like a hawk'. A competition regulator found drivers were charged up to 12p more per litre in 'blackspots' with fewer competing retailers.",
-     "link": "https://www.theguardian.com/business/2026/dec/11/john-healey-orders-petrol-retailers-making-extra-profits-due-to-iran-war-to-drop-prices",
-     "source": "Guardian Business",
-     "paywalled": false,
-     "also": [
-      "BBC Business"
-     ]
-    },
-    {
-     "headline": "Data breaches hit Ryanair, Jet2 and Wizz Air",
-     "summary": "Ryanair confirmed a data breach affecting around 500,000 customers, and says no payment details were exposed. The FT reports at least 575,000 customers affected across Ryanair, Jet2 and Wizz Air, and UK platform Gumtree also reported a cyber-security incident.",
-     "link": "https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers?traffic_source=rss",
-     "source": "Al Jazeera",
-     "paywalled": false,
-     "also": [
-      "BBC Business",
-      "FT"
-     ]
-    },
-    {
-     "headline": "Principal Financial 401(k) outage continues",
-     "summary": "Principal Financial Group took systems offline after finding 'suspicious activity' on December 2, locking customers out of their 401(k) accounts. MarketWatch reports the outage has lasted nine days, disrupting access at American Express and other companies, and Principal's stock tumbled.",
-     "link": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
+     "headline": "Trump and Xi at G20 in Florida",
+     "summary": "Trump is expected to sign a trade deal with Vietnam on Monday at the G20 summit in Florida, and Xi Jinping has left Beijing for the summit at Trump's invitation, state broadcaster CCTV reported. Bloomberg reports Putin will take part virtually, while Ukraine's leader has been sidelined.",
+     "link": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
      "source": "CNBC",
      "paywalled": false,
      "also": [
-      "CNBC",
-      "MarketWatch"
+      "Bloomberg Markets"
      ]
     },
     {
-     "headline": "BAE Systems wins £3.9bn RAF contract",
-     "summary": "BAE Systems has been awarded a £3.9bn, 10-year MoD contract to support RAF fighter jet maintenance. It comes weeks after the company announced job cut plans. Wes Streeting said the contract helps to make 'war less likely'.",
-     "link": "https://www.theguardian.com/business/2026/dec/11/bae-systems-wins-deal-with-raf-weeks-after-revealing-job-cut-plans",
-     "source": "Guardian Business",
+     "headline": "Trump signs funding bill",
+     "summary": "Trump signed a stopgap measure funding many government agencies through mid-March, averting a government shutdown. The Senate had passed the bill earlier.",
+     "link": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
+     "source": "CNBC",
      "paywalled": false,
+     "also": [
+      "Bloomberg Markets"
+     ]
+    },
+    {
+     "headline": "Australian auctions remain weak",
+     "summary": "Most Australian homes put up for auction went unsold for a fifth straight week, Bloomberg reports. The housing market is heading toward its deepest downturn in at least 40 years.",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-13/most-australian-homes-go-unsold-at-auction-for-fifth-week-in-row",
+     "source": "Bloomberg Markets",
+     "paywalled": true,
      "also": []
     },
     {
-     "headline": "Netflix wins US World Cup rights",
-     "summary": "Netflix has won US broadcast rights for the 2030 and 2034 World Cups, with a bid of about $3.8 billion for both. MarketWatch notes analysts question whether the payoff justifies the price.",
-     "link": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html",
+     "headline": "Defence deals hit record",
+     "summary": "Arms groups are deploying cash from booming order books into mergers and acquisitions as the race for modern battlefield technology heats up, the FT reports. Germany's auto slump is also helping defence firms recruit skilled workers, CEO of RENK told CNBC.",
+     "link": "https://www.cnbc.com/2026/12/13/auto-slump-defense-renk.html",
      "source": "CNBC",
      "paywalled": false,
      "also": [
-      "Bloomberg Markets",
-      "MarketWatch"
+      "FT"
      ]
     }
    ]
@@ -675,19 +647,41 @@
    "emoji": "⚽",
    "stories": [
     {
-     "headline": "Joshua beats Fury on points",
-     "summary": "Anthony Joshua beat Tyson Fury by decision in Cardiff, winning the vacant WBA belt and becoming a three-time world champion. Scorecards were 114-114, 116-112 and 116-112. The Guardian described the heavyweight fight as falling flat.",
-     "link": "https://www.aljazeera.com/sports/2026/12/12/anthony-joshua-defeats-tyson-fury-by-decision-in-a-heavyweight-boxing-fight?traffic_source=rss",
-     "source": "Al Jazeera",
+     "headline": "Man City and Chelsea draw 3-3",
+     "summary": "Manchester City and Chelsea drew 3-3 in a dramatic Premier League match at the Etihad, with an own goal from Levi Colwill six minutes from time securing the point for City. Enzo Maresca's side's chaotic season was the theme of the BBC's match report.",
+     "link": "https://www.bbc.co.uk/sport/football/videos/ck1ewq93n71zo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Premier League",
      "paywalled": false,
      "also": [
+      "BBC Premier League",
       "Guardian AU Sport"
      ]
     },
     {
-     "headline": "Australia and New Zealand first Test in Perth",
-     "summary": "New Zealand took a first-innings lead of 101 after Henry Nicholls and Blundell centuries, despite a spectacular catch by Pat Cummins to dismiss Nicholls. Australia dropped several chances on the fourth day, and New Zealand reached 399-7 in the 148th over.",
-     "link": "https://www.bbc.co.uk/sport/cricket/articles/c8wy50zxv9veo?at_medium=RSS&at_campaign=rss",
+     "headline": "Premier League results",
+     "summary": "Newcastle beat Ipswich 3-0 at Portman Road, sending Ipswich into the relegation zone. Brentford won 2-0 at Fulham to move into the top four. Liverpool drew 0-0 with Leeds at Anfield, failing to score there for the fourth time this season.",
+     "link": "https://www.bbc.co.uk/sport/football/videos/cvx2x6drwgd4o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Premier League",
+     "paywalled": false,
+     "also": [
+      "BBC Premier League",
+      "Guardian AU Sport"
+     ]
+    },
+    {
+     "headline": "Champions Cup and Challenge Cup rugby",
+     "summary": "Sale stunned Leinster 1-0 in Dublin... Bath edged Cardiff, La Rochelle beat Saracens, and Munster won at Bristol after playing part of the match with 12 men. Leicester beat Clermont with a Orlando Bailey double, Ulster beat Bayonne, and Newcastle beat Castres.",
+     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cr9304v4vqzjo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Rugby Union",
+     "paywalled": false,
+     "also": [
+      "BBC Rugby Union"
+     ]
+    },
+    {
+     "headline": "Australia face Test struggle in Perth",
+     "summary": "Australia slipped to 185-4 on day four of the first Test against New Zealand in Perth, having conceded a 101-run first-innings lead. New Zealand's O'Rourke took five wickets in the final morning, keeping their victory hopes alive, though Australia were left to cling on.",
+     "link": "https://www.bbc.co.uk/sport/cricket/articles/crq8l97dgvkpo?at_medium=RSS&at_campaign=rss",
      "source": "BBC Cricket",
      "paywalled": false,
      "also": [
@@ -696,33 +690,13 @@
      ]
     },
     {
-     "headline": "Northampton and Glasgow win Champions Cup games",
-     "summary": "Northampton beat Stade Francais away in Paris, closing in on the Champions Cup knockout stages. Glasgow beat Pau with a bonus-point win, as Gregor Hiddleston scored a hat-trick of tries.",
-     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cry495gz4ldgo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Rugby Union",
+     "headline": "Joshua beats Fury",
+     "summary": "Anthony Joshua beat Tyson Fury on points by a 12-round majority decision in Cardiff. The BBC and Guardian both covered the fight.",
+     "link": "https://www.theguardian.com/sport/2026/dec/12/anthony-joshua-tyson-fury-boxing-fight-rock-n-roll-glory-karaoke-king",
+     "source": "Guardian AU Sport",
      "paywalled": false,
      "also": [
-      "BBC Rugby Union"
-     ]
-    },
-    {
-     "headline": "Premier League clubs winless in Champions League",
-     "summary": "Premier League sides were winless in the Champions League for the first time since 2014. Separately, Wirtz was named Premier League player of the month, and Fulham lost Josh King and Ryan Sessegnon for several weeks after a 2-2 draw with Everton.",
-     "link": "https://www.bbc.co.uk/sport/videos/ck8dv2z1ng4qo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Aston Villa",
-     "paywalled": false,
-     "also": [
-      "BBC Premier League"
-     ]
-    },
-    {
-     "headline": "Rugby concussion claims thrown out",
-     "summary": "Over 500 claims against rugby authorities for head-injury compensation have been thrown out of a landmark case. The high court judges struck out the cases for not disclosing medical records, and the 378 union and 152 league players' only recourse is appeal.",
-     "link": "https://www.bbc.co.uk/sport/articles/c699e2zm99ryo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Rugby Union",
-     "paywalled": false,
-     "also": [
-      "Guardian AU Sport"
+      "BBC Entertainment"
      ]
     }
    ]
@@ -733,42 +707,18 @@
    "emoji": "🔬",
    "stories": [
     {
-     "headline": "Dario Amodei named Time Person of the Year",
-     "summary": "Time has named Anthropic's Dario Amodei Person of the Year, as AI advances trigger rising concerns about the technology. Separately, Bill Gates warned cyberattacks will be 'happening every week' as AI proliferates.",
-     "link": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Tech",
+     "headline": "Europe plans Starlink rival",
+     "summary": "Brussels is planning a sovereign rival to Elon Musk's Starlink to deliver mobile services and military communications. The Guardian reports the plan faces numerous obstacles.",
+     "link": "https://www.theguardian.com/business/2026/dec/13/can-europe-create-satellite-rival-to-elon-musk-starlink",
+     "source": "Guardian Business",
      "paywalled": false,
-     "also": [
-      "CNBC"
-     ]
+     "also": []
     },
     {
-     "headline": "UK carbon capture plant contract awarded",
-     "summary": "ABB has secured a technology contract for the UK's first full-scale waste-to-energy carbon capture plant. Separately, ADM's carbon capture expansion in Decatur, Illinois, has entered EPA public review.",
-     "link": "https://carbonherald.com/abb-wins-key-contract-for-uks-first-full-scale-waste-to-energy-carbon-capture-plant/?utm_source=rss&utm_medium=rss&utm_campaign=abb-wins-key-contract-for-uks-first-full-scale-waste-to-energy-carbon-capture-plant",
-     "source": "Carbon Herald",
-     "paywalled": false,
-     "also": [
-      "Carbon Herald"
-     ]
-    },
-    {
-     "headline": "Passport data exposed in security flaws",
-     "summary": "Security researcher Eaton Zveare says he exposed flaws in six countries' immigration systems, allowing access to millions of passports and visas. Records reportedly belonging to Prince Harry, Meghan, Sam Altman and Bill Gates were exposed, and the UK has been reported to have been affected.",
-     "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "paywalled": false,
-     "also": [
-      "Al Jazeera",
-      "BBC Tech",
-      "CNBC"
-     ]
-    },
-    {
-     "headline": "Chris Curry, BBC Micro co-founder, dies",
-     "summary": "Acorn Computers co-founder Chris Curry has died aged 80. He developed the BBC Micro, which introduced a generation of British schoolchildren to IT.",
-     "link": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Tech",
+     "headline": "Autorickshaws win Earthshot Prize",
+     "summary": "An electric autorickshaw maker, whose women drivers are among early adopters, was one of the 2026 Earthshot Prize winners. The vehicle does not pollute like gas-powered versions and saves drivers money on fuel.",
+     "link": "https://www.npr.org/2026/12/12/g-s1-158133/earthshot-prize-prince-william-india-rickshaws",
+     "source": "NPR World",
      "paywalled": false,
      "also": []
     }
@@ -780,44 +730,30 @@
    "emoji": "🎬",
    "stories": [
     {
-     "headline": "Don McLean dies aged 81",
-     "summary": "Folk singer Don McLean, known for the 1971 hit American Pie, has died aged 81. The BBC notes McLean did reveal the song's lyric meanings several years ago.",
-     "link": "https://www.bbc.co.uk/news/articles/cmregl3w379wo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Entertainment",
-     "paywalled": false,
-     "also": [
-      "BBC Entertainment",
-      "Guardian Culture"
-     ]
-    },
-    {
-     "headline": "Eamonn Holmes dies aged 67",
-     "summary": "Broadcaster Eamonn Holmes died on Thursday, aged 67, while recovering from a stroke he suffered in April 2026. Ruth Langsford's friend Hunniford said his death felt like losing a member of her family.",
-     "link": "https://www.bbc.co.uk/news/articles/cmn0d778rdxro?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Entertainment",
+     "headline": "Gotye sues Doechii",
+     "summary": "Gotye has sued Doechii, claiming his song Somebody That I Used To Know was never properly licensed for use in her hit Anxiety, the BBC reports. No response from Doechii is given in the items.",
+     "link": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
      "paywalled": false,
      "also": []
     },
     {
-     "headline": "GTA VI sweeps Game Awards",
-     "summary": "Rockstar's GTA VI won eight categories at the Game Awards 2026, including overall game of the year. Lady Gaga made a surprise appearance at the LA ceremony.",
-     "link": "https://www.bbc.co.uk/news/articles/cwz0k2rrz3g3o?at_medium=RSS&at_campaign=rss",
+     "headline": "Lacey Turner withdraws from Strictly",
+     "summary": "EastEnders star Lacey Turner was forced to withdraw from Strictly Come Dancing after an injury, and will not appear in Saturday's semi-final with partner Vito Coppola. Separately, a 38-year-old man from Gravesend has been arrested over lewd noises during the show, Lancashire Police said.",
+     "link": "https://www.bbc.co.uk/news/articles/cm62p9gw82kyo?at_medium=RSS&at_campaign=rss",
      "source": "BBC Entertainment",
      "paywalled": false,
      "also": [
-      "Guardian Culture"
+      "BBC Entertainment"
      ]
     },
     {
-     "headline": "Simeon Barclay wins Turner Prize",
-     "summary": "Yorkshire artist Simeon Barclay has won the Turner Prize, after a route that included a machinery apprenticeship. Guardian coverage also covers Anna Isaac being named British journalist of the year.",
-     "link": "https://www.theguardian.com/artanddesign/2026/dec/11/turner-prize-winner-simeon-barclay",
+     "headline": "Nick Frost on becoming Hagrid",
+     "summary": "Nick Frost says he lost 90kg and overcame addiction and mental illness before taking on the role of Hagrid in HBO's Harry Potter reboot. The Guardian profile describes it as his biggest role to date.",
+     "link": "https://www.theguardian.com/culture/2026/dec/12/nick-frost-interview-harry-potter-hbo-hagrid",
      "source": "Guardian Culture",
      "paywalled": false,
-     "also": [
-      "Guardian Business",
-      "Guardian Culture"
-     ]
+     "also": []
     }
    ]
   },
@@ -827,38 +763,38 @@
    "emoji": "🌱",
    "stories": [
     {
-     "headline": "Ryanair data breach has no payment details",
-     "summary": "Ryanair said no payment details were exposed in its breach of around 500,000 customers, which is a relief point for affected passengers. Duplicate coverage appears in the money section.",
-     "link": "https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers?traffic_source=rss",
-     "source": "Al Jazeera",
+     "headline": "Volunteers help Serbian blast displaced",
+     "summary": "Volunteers are giving mattresses and food to people displaced by the Serbian blast. The response is continuing as evacuated residents wait to return home.",
+     "link": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
      "paywalled": false,
      "also": []
     },
     {
-     "headline": "Guggenheim Abu Dhabi opens",
-     "summary": "The Guggenheim Abu Dhabi museum has opened to the public, 20 years after its inception. It combines regional pieces with works by giants of modern art.",
-     "link": "https://www.npr.org/2026/12/11/g-s1-158936/abu-dhabi-guggenheim-uae-art",
-     "source": "NPR World",
+     "headline": "Tiger recaptured alive in India",
+     "summary": "An escaped tiger has been recaptured alive in India after a week on the loose. The search used elephants, armed commandos, thermal drones and live goats.",
+     "link": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
      "paywalled": false,
      "also": []
     },
     {
-     "headline": "Himalayan homes stay warm without heaters",
-     "summary": "Reasons to be Cheerful reports on Ladakh homes designed to stay warm through the long Himalayan winter without heaters, reducing the time and smoke caused by firewood fires.",
-     "link": "https://reasonstobecheerful.world/passive-solar-heating-ladakh/",
-     "source": "Reasons to be Cheerful",
-     "paywalled": false,
-     "also": []
-    },
-    {
-     "headline": "Two Irish-linked sports wins: Gay fifty and Hiddleston hat-trick",
-     "summary": "England's Gay scored a fifty to ease finger fears after a van Schalkwyk century, and Glasgow's Hiddleston scored a hat-trick. These are positive sporting moments of the day.",
-     "link": "https://www.cricinfo.com/ci/content/story/1566613.html?ex_cid=OTC-RSS",
-     "source": "ESPNcricinfo",
+     "headline": "Australian women's winter success",
+     "summary": "Australia's Josie Baff won World Cup snowboard cross gold in Italy, the Guardian reports, following wins by Hana Bath and Indra Brown in China. Chelsea also thrashed London City 5-1 to pull clear at the top of the WSL.",
+     "link": "https://www.theguardian.com/sport/2026/dec/13/josie-baff-races-to-historic-snowboard-win-amid-australian-womens-winter-gold-rush",
+     "source": "Guardian AU Sport",
      "paywalled": false,
      "also": [
-      "BBC Rugby Union"
+      "Guardian AU Sport"
      ]
+    },
+    {
+     "headline": "Rare bats get home renovation",
+     "summary": "A stone building and an old cottage are being renovated at a cost of £260,000 to create better homes for rare bats.",
+     "link": "https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Science",
+     "paywalled": false,
+     "also": []
     }
    ]
   },
@@ -868,21 +804,19 @@
    "emoji": "📖",
    "stories": [
     {
-     "headline": "Don McLean's American Pie remembered",
-     "summary": "Critics note that American Pie, widely understood to be about early rock'n'roll, has lyrics that sparked decades of speculation. McLean revealed their meanings several years ago.",
-     "link": "https://www.bbc.co.uk/news/articles/cm8792v3zn8lo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Entertainment",
+     "headline": "Pyramid-shaped JP Morgan tower",
+     "summary": "JP Morgan plans to build what would be the biggest pyramid on Earth in London, to be designed by Foster + Partners. The Guardian's architecture critic compares it with ancient pyramids built by the Egyptians and Aztecs.",
+     "link": "https://www.theguardian.com/artanddesign/2026/dec/12/jp-morgan-pyramid-canary-wharf-london-norman-foster-partners",
+     "source": "Guardian Business",
      "paywalled": false,
-     "also": [
-      "Guardian Culture"
-     ]
+     "also": []
     }
    ]
   }
  ],
  "feed_failures": [],
  "usage": {
-  "input_tokens": 19134,
-  "output_tokens": 3972
+  "input_tokens": 16034,
+  "output_tokens": 3398
  }
 }
