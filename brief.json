@@ -1,7 +1,7 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "reading_minutes": 6,
- "generated_at": "2026-12-19T06:45+00:00",
+ "generated_at": "2026-12-20T06:45+00:00",
  "markets": [
   {
    "name": "FTSE 100",
@@ -465,42 +465,42 @@
   },
   {
    "name": "Bitcoin",
-   "value": 47024.92,
-   "change_pct": 5.03,
-   "change_6m_pct": -26.0,
+   "value": 46585.24,
+   "change_pct": 1.93,
+   "change_6m_pct": -27.5,
    "spark": [
-    63540.84,
-    59721.68,
-    60003.76,
-    63297.39,
-    62239.12,
-    64690.8,
-    64311.81,
-    62813.75,
-    64262.11,
-    63402.43,
-    64680.71,
-    78964.48,
-    77667.57,
-    79823.87,
-    77173.8,
-    76403.77,
-    84383.01,
-    83622.43,
-    85786.59,
-    83679.47,
-    81382.15,
-    81074.19,
-    77775.11,
-    80405.29,
-    73720.12,
-    64855.84,
-    61161.91,
-    59321.42,
-    45358.29,
-    46876.63,
-    43988.54,
-    47024.92
+    64239.68,
+    60016.43,
+    61485.3,
+    62257.57,
+    64956.11,
+    65230.03,
+    65340.3,
+    62763.32,
+    64880.19,
+    63402.17,
+    69266.19,
+    78564.98,
+    78548.63,
+    80350.05,
+    77270.47,
+    80901.46,
+    84379.06,
+    83553.85,
+    85557.56,
+    81762.56,
+    82017.6,
+    80790.84,
+    77198.21,
+    75942.12,
+    73964.47,
+    64893.95,
+    61210.98,
+    59959.48,
+    43018.34,
+    46930.45,
+    44772.54,
+    46585.24
    ]
   }
  ],
@@ -511,66 +511,63 @@
    "emoji": "🌍",
    "stories": [
     {
-     "headline": "Mangione sentenced to 35 years",
-     "summary": "Luigi Mangione was sentenced to more than 35 years in prison for killing UnitedHealthcare CEO Brian Thompson. Thompson's family gave tearful testimony, and Mangione gave a detailed apology before the sentence. The judge called the killing an \"ideological assassination\" meant to send a message about the healthcare system.",
-     "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+     "headline": "Violent protests at Israeli anti-government rally",
+     "summary": "Thousands joined anti-government protests in Tel Aviv after calls from former prime minister Benjamin Netanyahu, and dozens were injured as demonstrations turned violent. Police said 29 officers were injured and more than 20 people arrested as protesters lit bonfires and blocked a highway. It was the largest rally yet since Gadi Eisenkot took office as prime minister earlier this month.",
+     "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
      "paywalled": false,
      "also": [
-      "Bloomberg Markets",
-      "FT"
+      "Al Jazeera",
+      "NPR World"
      ]
     },
     {
+     "headline": "Serbia seeks international help on factory blast",
+     "summary": "Serbia has asked for international help to investigate an explosion at a factory that killed 16 people. Officials say no possible cause is being ruled out. Separately, it is alleged that US officials blame Russian spies.",
+     "link": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "paywalled": false,
+     "also": []
+    },
+    {
+     "headline": "Romania accuses Russia of attacking cargo ships",
+     "summary": "Romania says Russia attacked three cargo ships in its waters, a Nato member country. Concern is growing across Europe over Russian moves against countries that back Ukraine.",
+     "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "paywalled": false,
+     "also": []
+    },
+    {
+     "headline": "Ukraine names suspect in Kyiv car bomb",
+     "summary": "Ukraine says it has identified a suspect in the car bomb in Kyiv that killed a senior general. Officials have not released the man's name, but want to charge him in absentia with terrorism offences.",
+     "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "paywalled": false,
+     "also": []
+    },
+    {
      "headline": "Ukraine strikes bridge to Crimea",
-     "summary": "Russia says Ukraine struck the Russian bridge to Crimea, and train services were temporarily suspended, according to Russia's transport ministry. The extent of the damage is unclear.",
+     "summary": "Ukraine struck the bridge linking Russia to Crimea, according to Russia. Train services were temporarily suspended by Russia's transport ministry, though the extent of the damage is unclear.",
      "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
      "paywalled": false,
      "also": []
     },
     {
-     "headline": "Japan approves record defence spending boost",
-     "summary": "Japan approved a major increase in defence spending, citing a \"strong sense of crisis.\" The plan calls China Japan's \"greatest strategic challenge\", and Beijing accused Tokyo of threatening regional peace.",
-     "link": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
+     "headline": "US plans $7.8bn arms sales to four allies",
+     "summary": "The US State Department says it will sell $7.8bn (£6.1bn) in weapons to four allies, including a plan to ship about $6bn to Israel. A top Democrat has said he is outraged by the plan.",
+     "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
-     "paywalled": false,
-     "also": []
-    },
-    {
-     "headline": "UN peacekeepers to phase out Lebanon withdrawal",
-     "summary": "The UN Security Council adopted a resolution to phase out its peacekeeping mission in Lebanon over the next year. The mission can continue some activities after its mandate ends.",
-     "link": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "paywalled": false,
-     "also": []
-    },
-    {
-     "headline": "Guterres leaves UN; caretaker chief planned",
-     "summary": "Outgoing Secretary-General António Guterres said he leaves office with an \"abiding faith in the power of multilateralism\" despite deep concerns about the world. Diplomats say Catherine Pollard has been put forward as interim chief after the UN failed to pick a successor, as Guterres's term ends on December 31.",
-     "link": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general?traffic_source=rss",
-     "source": "Al Jazeera",
      "paywalled": false,
      "also": [
-      "NPR World"
+      "Al Jazeera"
      ]
     },
     {
-     "headline": "El Niño floods and landslides across Latin America",
-     "summary": "A landslide in Peru killed at least 21 people, and separate flooding killed 11 in Ecuador. In Paraguay, more than 30,000 households were forced from their homes. Fiji has extended its state of disaster as El Niño fuels severe drought, with over 65% of monitored water sources at critical levels.",
-     "link": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
-     "source": "Guardian World",
-     "paywalled": false,
-     "also": [
-      "BBC Science",
-      "BBC World"
-     ]
-    },
-    {
-     "headline": "Trump threatens to pull troops from South Korea",
-     "summary": "Trump told South Korean President Lee Jae Myung that US troops would be pulled unless Seoul reduces the US trade deficit and takes on more burden. At their Mar-a-Lago meeting, Trump also said he planned to meet North Korea's Kim Jong-un sometime next year.",
-     "link": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
-     "source": "Guardian World",
+     "headline": "US to deport thousands of Somali refugees",
+     "summary": "The US State Department says thousands of Somali refugees could be deported. It claims they present a \"persistent terrorist threat\" to the US.",
+     "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
      "paywalled": false,
      "also": []
     }
@@ -582,74 +579,46 @@
    "emoji": "💷",
    "stories": [
     {
-     "headline": "Anthropic valued above $2 trillion",
-     "summary": "Anthropic shares rose 12% to close above a $2 trillion market cap for the first time. The company carried out a record IPO in November, though trading got off to a rocky start after its Nasdaq debut. Only seven other US companies have ever cleared that threshold.",
-     "link": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
-     "source": "CNBC",
-     "paywalled": false,
-     "also": [
-      "MarketWatch"
-     ]
-    },
-    {
-     "headline": "Japan raises interest rates again",
-     "summary": "The Bank of Japan lifted borrowing costs for the third time this year, the most hikes in a year since 1989. The move is part of its effort to control inflation.",
-     "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Business",
-     "paywalled": false,
-     "also": []
-    },
-    {
-     "headline": "Soldier convicted over Maduro Polymarket bets",
-     "summary": "US soldier Gannon Ken Van Dyke was found guilty of wire fraud over bets of more than $400,000 on Polymarket tied to the capture of Nicolás Maduro. He was acquitted of four other charges. It is the first criminal trial over alleged insider trading on a prediction market.",
-     "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+     "headline": "Anglo American ordered to halt Chilean copper mine",
+     "summary": "Chile's environmental watchdog has ordered Anglo American's Los Bronces copper mine, east of Santiago, to stop work for 10 days. The order follows a string of spills into sources of drinking water for the capital.",
+     "link": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
-     "paywalled": false,
-     "also": [
-      "Bloomberg Markets",
-      "CNBC",
-      "FT"
-     ]
-    },
-    {
-     "headline": "Construction cartel overcharged public projects",
-     "summary": "The Competition and Markets Authority has provisionally found that a cartel of more than a dozen construction firms rigged bids on more than 1,100 public tenders, including schools and hospitals. Employees reportedly took Ibiza holidays and golf trips together. The findings are provisional.",
-     "link": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Business",
-     "paywalled": false,
-     "also": [
-      "Guardian Business"
-     ]
-    },
-    {
-     "headline": "Crypto thefts hit record $9bn",
-     "summary": "Crypto thefts soared past $9bn to a new high, according to researchers. A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
-     "link": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Business",
      "paywalled": false,
      "also": [
       "Bloomberg Markets"
      ]
     },
     {
-     "headline": "Britain hit by 100+ cyber-attacks a week",
-     "summary": "A UK watchdog says Britain is hit by more than 100 cyber-attacks a week that affect personal information. It warned that the wave of AI-supercharged hacks almost certainly makes 2026 the worst hacking year on record.",
-     "link": "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week",
-     "source": "Guardian Business",
-     "paywalled": false,
-     "also": [
-      "BBC Business"
-     ]
+     "headline": "Essar Ports wins $867m India logistics hub bid",
+     "summary": "Essar Ports won the contract to build an integrated infrastructure hub at Dadri in northern India. The investment is about 80 billion rupees ($867 million) and extends the company beyond seaports into inland freight and logistics.",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-20/essar-ports-wins-bid-for-867-million-india-logistics-hub",
+     "source": "Bloomberg Markets",
+     "paywalled": true,
+     "also": []
     },
     {
-     "headline": "Christmas 'panic weekend' spending record",
-     "summary": "Britons are expected to spend a record £3.6bn over the final weekend before Christmas, 4% more than the same weekend last year. Fashion retailers are cutting prices. Heavy road traffic is also forecast for Friday.",
-     "link": "https://www.theguardian.com/business/2026/dec/18/christmas-panic-weekend-shopping-sales-uk",
-     "source": "Guardian Business",
-     "paywalled": false,
-     "also": [
-      "Guardian Business"
-     ]
+     "headline": "Hong Kong IPO boom loses steam",
+     "summary": "Hong Kong's biggest fundraising boom in years is slowing, with around 600 deals in waiting. Questions are being raised over whether the city can sustain its revival as a global listing hub, as the AI trade falters and regulatory scrutiny grows.",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-20/hong-kong-s-ipo-boom-loses-steam-with-600-deals-in-waiting",
+     "source": "Bloomberg Markets",
+     "paywalled": true,
+     "also": []
+    },
+    {
+     "headline": "Hedge funds take bigger role in AI debt",
+     "summary": "Hedge funds are buying more high-grade corporate bonds as Wall Street leans on fast-money buyers to absorb an unprecedented wave of AI debt. The shift is noted in Bloomberg's Credit Weekly.",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-19/in-an-ai-debt-deluge-hedge-funds-gain-more-sway-credit-weekly",
+     "source": "Bloomberg Markets",
+     "paywalled": true,
+     "also": []
+    },
+    {
+     "headline": "Sovereign funds review UK property after new tax",
+     "summary": "Major sovereign wealth funds, including Norway's Norges Investment Bank and Singapore's GIC, are reviewing their UK property investments ahead of a new tax. They are weighing the impact on future projects.",
+     "link": "https://www.ft.com/content/2ba074c7-1482-4c4f-a9a8-9b54684b099a?syn-25a6b1a6=1",
+     "source": "FT",
+     "paywalled": true,
+     "also": []
     }
    ]
   },
@@ -659,17 +628,19 @@
    "emoji": "⚽",
    "stories": [
     {
-     "headline": "Villa and Premier League: Jackson in FPL focus",
-     "summary": "An FPL expert gave his view on whether to keep Nicolas Jackson in fantasy teams ahead of Gameweek 16. No further Aston Villa match details were included in the items.",
-     "link": "https://www.bbc.co.uk/sport/football/videos/ck3rgrd1yvgxo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Aston Villa",
+     "headline": "Premier League results: Liverpool, City, Newcastle, Leeds, Coventry",
+     "summary": "Cody Gakpo scored twice as Liverpool beat Tottenham 2-1 to move third. Erling Haaland scored twice as Manchester City beat Hull 2-1 to move within three points of Arsenal at the top. Harvey Barnes scored twice in Newcastle's 4-1 comeback win at Brentford, and Dominic Calvert-Lewin scored twice as Leeds beat 10-man Fulham 3-0 to move up to fifth. Coventry drew 1-1 at Bournemouth, with Tatsuhiro Sakamoto equalising in the 89th minute.",
+     "link": "https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Premier League",
      "paywalled": false,
-     "also": []
+     "also": [
+      "BBC Premier League"
+     ]
     },
     {
-     "headline": "England take control of first Test in South Africa",
-     "summary": "England's bowlers, led by Sonny Baker and Ollie Robinson, dominated the first Test at the Wanderers. South Africa conceded a 222-run first-innings deficit, and England built a 310-run lead on day two. Joe Root and Asa Tribe steered the tourists' batting.",
-     "link": "https://www.bbc.co.uk/sport/cricket/articles/cj75225vg269o?at_medium=RSS&at_campaign=rss",
+     "headline": "England on top in first Test in South Africa",
+     "summary": "Joe Root scored an emotional century that pushed England closer to a significant win over South Africa in the first Test in Johannesburg. Marques Ackerman replied with a century of his own, and South Africa were left needing a world-record chase of 551 on the fourth day. Harry Brook's dismissal drew criticism, which was defended by Emilio Gay.",
+     "link": "https://www.bbc.co.uk/sport/cricket/articles/cwe85846nl2ro?at_medium=RSS&at_campaign=rss",
      "source": "BBC Cricket",
      "paywalled": false,
      "also": [
@@ -679,10 +650,10 @@
      ]
     },
     {
-     "headline": "Australia lead Adelaide Test against New Zealand",
-     "summary": "Travis Head and Nathan Smith kept the Adelaide Test evenly poised, with Australia two down at stumps on day three and trailing by 276 runs. Rain later spoiled play, limiting the game to 33 overs on one day. Head was batting on 65 at stumps.",
-     "link": "https://www.cricinfo.com/ci/content/story/1567502.html?ex_cid=OTC-RSS",
-     "source": "ESPNcricinfo",
+     "headline": "Australia v New Zealand second Test in Adelaide",
+     "summary": "New Zealand lead by 222 with five wickets in hand, with Conway making his third straight half-century. Travis Head hit another hundred, equalling a record for centuries in five successive Tests at one venue. Australia's Carey and Starc both headed for scans after injury scares.",
+     "link": "https://www.bbc.co.uk/sport/cricket/articles/cwrkgkjkr12ko?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Cricket",
      "paywalled": false,
      "also": [
       "ESPNcricinfo",
@@ -690,9 +661,9 @@
      ]
     },
     {
-     "headline": "Russell and Bath win big at Newcastle",
-     "summary": "Finn Russell scored two tries and kicked with a 100% success rate as Bath won a record away win at Newcastle Red Bulls. Ulster beat Ospreys 8 tries to win in Belfast, their third straight win.",
-     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cv36gly600e8o?at_medium=RSS&at_campaign=rss",
+     "headline": "Ford's Sale upset Leicester; Russell scores 32 for Bath",
+     "summary": "George Ford scored 16 points as Sale beat Premiership leaders Leicester 31-24. Finn Russell scored 32 points in Bath's 77-17 win at Newcastle Red Bulls. Leinster beat Glasgow with a hat-trick from Dan Sheehan in a seven-try win.",
+     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmj4r7neknr9o?at_medium=RSS&at_campaign=rss",
      "source": "BBC Rugby Union",
      "paywalled": false,
      "also": [
@@ -700,19 +671,17 @@
      ]
     },
     {
-     "headline": "Munster beat Scarlets 10-0",
-     "summary": "Munster extended their winning streak over Scarlets to nine matches with a 10-0 win in difficult Cork conditions. Harlequins are without England full-back George Furbank due to a second head injury this season.",
-     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c6qx5x8229jdo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Rugby Union",
+     "headline": "Haney unifies welterweight titles",
+     "summary": "Devin Haney won a 12-round unanimous decision over Australia's Liam Paro, with scores of 119-108, 118-109 and 117-110. The American unified the WBO and IBF welterweight titles after knocking Paro down in the fifth round.",
+     "link": "https://www.theguardian.com/sport/2026/dec/20/devin-haney-liam-paro-fight-report-welterweight-unification-ryan-garcia",
+     "source": "Guardian AU Sport",
      "paywalled": false,
-     "also": [
-      "BBC Rugby Union"
-     ]
+     "also": []
     },
     {
-     "headline": "Lazio and Bayern win in Europe",
-     "summary": "Lazio moved closer to the top of Serie A with a 6-2 win at Frosinone, with Nicolò Rovella scoring twice. Bayern halted a losing run with a win over Werder Bremen.",
-     "link": "https://www.theguardian.com/football/2026/dec/18/europe-lazio-serie-a-frosinone-bundesliga-bayern-munich-werder-bremen",
+     "headline": "Milwaukee Bucks fined $15m over salary cap breach",
+     "summary": "The Milwaukee Bucks were fined $15m and will forfeit two first-round picks for breaching NBA salary cap circumvention rules. Gary Trent Jr's $64m contract will be voided after the season, and general manager Jon Horst is banned until August.",
+     "link": "https://www.theguardian.com/sport/2026/dec/19/milwaukee-bucks-nba-salary-cap-violation-gary-trent-jr-klutch",
      "source": "Guardian AU Sport",
      "paywalled": false,
      "also": []
@@ -725,38 +694,38 @@
    "emoji": "🔬",
    "stories": [
     {
-     "headline": "Peru mudslide kills at least 21",
-     "summary": "A mudslide in the Peruvian Andes buried houses in a three-storey torrent of mud and rock, killing at least 21 people. Excess rain linked to El Niño caused the landslip.",
-     "link": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
+     "headline": "Dogs and birdsong: science of comfort",
+     "summary": "BBC Science's Victoria Gill writes about the science behind how birdsong can provide human comfort. Her reflection comes from a painful year of her own.",
+     "link": "https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&at_campaign=rss",
      "source": "BBC Science",
      "paywalled": false,
      "also": []
     },
     {
-     "headline": "UK redirects carbon capture funds to housing",
-     "summary": "Prime Minister Andy Burnham's 10-year economic plan moves £20bn (about $26bn) away from carbon capture to housing, according to Carbon Herald. The report says new CCS projects are now at risk. Separately, Eni Netherlands CCUS received a permanent CO2 storage permit.",
-     "link": "https://carbonherald.com/uk-diverts-26-billion-from-carbon-capture-to-housing-putting-new-ccs-projects-at-risk/?utm_source=rss&utm_medium=rss&utm_campaign=uk-diverts-26-billion-from-carbon-capture-to-housing-putting-new-ccs-projects-at-risk",
-     "source": "Carbon Herald",
+     "headline": "Wales' longest drought in 20 years ends",
+     "summary": "Wales' longest drought in 20 years has come to an end. Parts of the country were under drought status for a total of 148 days.",
+     "link": "https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Science",
+     "paywalled": false,
+     "also": []
+    },
+    {
+     "headline": "AI bots making phone calls for people",
+     "summary": "AI bots are now making phone calls on behalf of humans in their millions, according to a BBC Tech report. The piece carries a warning about the practice.",
+     "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Tech",
+     "paywalled": false,
+     "also": []
+    },
+    {
+     "headline": "El Niño drives floods and drought across regions",
+     "summary": "A powerful El Niño is causing deadly rain and flooding in Ecuador, where at least 12 people have died. In Peru a landslide killed 21, and Paraguay has had more than 30,000 households forced from their homes. Fiji has extended its state of disaster as drought threatens water supplies, with over 65% of monitored sources at critical levels.",
+     "link": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
      "paywalled": false,
      "also": [
-      "Carbon Herald"
+      "Guardian World"
      ]
-    },
-    {
-     "headline": "Anthropic reveals possible biological AI discoveries",
-     "summary": "Anthropic unveiled hundreds of potential biological AI discoveries and is offering scientists up to $100m in grants to investigate them. The company's findings are at an early stage.",
-     "link": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Tech",
-     "paywalled": false,
-     "also": []
-    },
-    {
-     "headline": "Meta loses challenge to Ofcom online safety fines",
-     "summary": "Meta lost a legal challenge against Ofcom's Online Safety Act fines. Meta had argued that fining companies based on global revenue was disproportionate.",
-     "link": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Tech",
-     "paywalled": false,
-     "also": []
     }
    ]
   },
@@ -766,36 +735,39 @@
    "emoji": "🎬",
    "stories": [
     {
-     "headline": "Rihanna testimony in LA home shooting case",
-     "summary": "Newly unsealed court records include Rihanna's testimony describing crawling on the floor as gunfire hit her LA home. The records also detail the suspect's possible motive and allege she used ChatGPT to plan the attack.",
-     "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "paywalled": false,
-     "also": []
-    },
-    {
-     "headline": "Justin Timberlake says he was abused as a toddler",
-     "summary": "In a TV documentary series, Justin Timberlake says he was abused as a toddler at a Baptist day care centre. The series is about the pop star and actor.",
-     "link": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "paywalled": false,
-     "also": []
-    },
-    {
-     "headline": "Dune: Part Three China screenings reportedly cancelled",
-     "summary": "Early screenings of Dune: Part Three in China have reportedly been cancelled after the costume designer cited the Dalai Lama as an inspiration for an outfit worn by Timothée Chalamet. Avengers: Doomsday and Dune: Part Three also opened on the same day in the US.",
-     "link": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment",
-     "source": "Guardian World",
+     "headline": "Dune: Part Three pulled from Chinese cinemas",
+     "summary": "Chinese premieres of Dune: Part Three have been cancelled, and several Chinese cities have pulled advance screenings. The cancellations are linked to an interview with the costume designer, who said outfits were inspired by the Dalai Lama's robes.",
+     "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Entertainment",
      "paywalled": false,
      "also": [
-      "BBC Entertainment"
+      "FT"
      ]
     },
     {
-     "headline": "Kanye West settles Donda 2 sample lawsuit",
-     "summary": "Kanye West, now known as Ye, has settled a lawsuit over a 1980s house track he was accused of using without permission on Donda 2. The terms were not given in the items.",
-     "link": "https://www.bbc.co.uk/news/articles/ck62ppp9w4evo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Entertainment",
+     "headline": "Russell Brand and David Walliams allegations spark comedy debate",
+     "summary": "A Guardian feature gathers women in comedy who have spoken out about the Russell Brand and David Walliams allegations and about abuse of power in the industry. Brand and Walliams's responses are not included in the items.",
+     "link": "https://www.theguardian.com/culture/2026/dec/19/women-in-comedy-changing-industry-crisis",
+     "source": "Guardian Culture",
+     "paywalled": false,
+     "also": []
+    },
+    {
+     "headline": "Vance booed at conservative conference",
+     "summary": "JD Vance was booed and heckled at the AmericaFest conference run by Turning Point USA, where some young men chanted 'Never Vance'. The reception is seen as a challenge as Vance and Marco Rubio weigh up 2028 presidential runs.",
+     "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "paywalled": false,
+     "also": [
+      "Al Jazeera",
+      "FT"
+     ]
+    },
+    {
+     "headline": "Melania Trump rejects Epstein claims",
+     "summary": "First Lady Melania Trump has called Republican Thomas Massie's Epstein allegations 'lies'. Massie had accused Donald Trump of resisting making Epstein files public because they contained embarrassing information about his wife.",
+     "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
      "paywalled": false,
      "also": []
     }
@@ -807,34 +779,18 @@
    "emoji": "🌱",
    "stories": [
     {
-     "headline": "Colombia releases 19 Orinoco crocodiles",
-     "summary": "Colombian authorities released 19 adult Orinoco crocodiles into the Orinoco river, the first-ever reintroduction of large, sexually mature individuals of this critically endangered reptile. The project has been called the \"Miracle on the Orinoco\".",
-     "link": "https://www.goodnewsnetwork.org/critically-endangered-crocodile-reintroduction-celebrated-as-miracle-on-the-orinoco/",
+     "headline": "Hearing test may flag diseases early",
+     "summary": "A new hearing test may help detect serious diseases, including cancer and brain tumours, before other symptoms show. The American engineer behind it says noise sensitivity can be an early indicator of several health conditions.",
+     "link": "https://www.goodnewsnetwork.org/hearing-test-may-detect-deadly-diseases-like-cancer/",
      "source": "Good News Network",
      "paywalled": false,
      "also": []
     },
     {
-     "headline": "Vancouver Whitecaps win first MLS Cup",
-     "summary": "Mathias Laborda scored in the second half as the Vancouver Whitecaps beat New England 1-0 to win their first MLS Cup, the 31st edition of the competition.",
-     "link": "https://www.aljazeera.com/sports/2026/12/19/mls-cup-final-vancouver-whitecaps-new-england-revolution-laborda-soccer?traffic_source=rss",
-     "source": "Al Jazeera",
-     "paywalled": false,
-     "also": []
-    },
-    {
-     "headline": "Pest control firm uses Christmas lights to keep staff employed",
-     "summary": "A New Jersey pest control owner has swapped bug lights for Christmas lights so his team can keep earning through the winter off-season. The business usually closes from November to March.",
-     "link": "https://www.goodnewsnetwork.org/christmas-lights-were-this-pest-control-boss-chance-to-keep-his-team-employed-in-winter/",
-     "source": "Good News Network",
-     "paywalled": false,
-     "also": []
-    },
-    {
-     "headline": "Chauvet cave paintings anniversary",
-     "summary": "Good News in History marked 31 years since the Chauvet-Pont-d'Arc Caves were discovered in southern France. The cave paintings are roughly 32,000 years old and are the earliest-known and best-preserved cave art in the world.",
-     "link": "https://www.goodnewsnetwork.org/events061218/",
-     "source": "Good News Network",
+     "headline": "Molly Picklum retains world surfing title",
+     "summary": "Australia's Molly Picklum won back-to-back world surfing titles, beating Carissa Moore in the final of the Pipe Masters. Brazil's Gabriel Medina also won his fourth title.",
+     "link": "https://www.theguardian.com/sport/2026/dec/20/molly-picklum-wins-back-to-back-world-surfing-titles-as-medina-claims-his-fourth",
+     "source": "Guardian AU Sport",
      "paywalled": false,
      "also": []
     }
@@ -846,10 +802,10 @@
    "emoji": "📖",
    "stories": [
     {
-     "headline": "Dead ball experts: a pitch in a cemetery park",
-     "summary": "In a Guardian column, Barney Ronay writes about Honor Oak park in London, where the deceased are running out of space while the living need somewhere to play. The park is at the centre of a shortage of room for both burials and football.",
-     "link": "https://www.theguardian.com/football/2026/dec/18/story-life-death-football-pitch-london-honor-oak-park",
-     "source": "Guardian AU Sport",
+     "headline": "Good News in History: Common Sense",
+     "summary": "On 19 December, 250 years ago, Thomas Paine published his first essay under the pseudonym 'Common Sense'. He wrote in plain language so that ordinary colonists could understand the case for the American Revolutionary War.",
+     "link": "https://www.goodnewsnetwork.org/events061219/",
+     "source": "Good News Network",
      "paywalled": false,
      "also": []
     }
@@ -858,7 +814,7 @@
  ],
  "feed_failures": [],
  "usage": {
-  "input_tokens": 19528,
-  "output_tokens": 3824
+  "input_tokens": 15687,
+  "output_tokens": 3737
  }
 }
