@@ -1,7 +1,7 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "reading_minutes": 6,
- "generated_at": "2026-12-26T06:45+00:00",
+ "generated_at": "2026-12-27T06:45+00:00",
  "markets": [
   {
    "name": "FTSE 100",
@@ -339,9 +339,9 @@
   },
   {
    "name": "GBP/USD",
-   "value": 1.275,
-   "change_pct": -0.37,
-   "change_6m_pct": -3.3,
+   "value": 1.2796,
+   "change_pct": 0.36,
+   "change_6m_pct": -3.0,
    "spark": [
     1.3188,
     1.3279,
@@ -376,7 +376,7 @@
     1.2908,
     1.276,
     1.2798,
-    1.275
+    1.2796
    ]
   },
   {
@@ -423,83 +423,83 @@
   },
   {
    "name": "Gold",
-   "value": 3646.7,
-   "change_pct": 0.78,
-   "change_6m_pct": -9.9,
+   "value": 3651.5,
+   "change_pct": 0.91,
+   "change_6m_pct": -9.6,
    "spark": [
-    4047.6,
-    4082.4,
-    4082.4,
-    4069.7,
-    4015.9,
-    4070.8,
-    4100.1,
-    4305.2,
-    4441.1,
-    4473.7,
-    4680.6,
-    4664.0,
-    4414.6,
-    4460.7,
-    4332.8,
-    4383.9,
-    4321.2,
-    4202.3,
-    4140.7,
-    4177.3,
-    4160.1,
-    4007.9,
-    4031.4,
-    4073.0,
-    4030.2,
-    3853.0,
-    3515.4,
-    3639.6,
-    3770.9,
-    3801.8,
-    3738.1,
-    3635.9,
-    3646.7
+    4038.9,
+    4167.5,
+    4113.7,
+    3992.1,
+    4151.9,
+    4038.7,
+    4090.5,
+    4399.7,
+    4420.4,
+    4545.3,
+    4694.5,
+    4481.5,
+    4476.6,
+    4408.9,
+    4399.7,
+    4318.4,
+    4179.7,
+    4156.8,
+    4216.3,
+    4170.1,
+    4150.0,
+    4074.6,
+    3969.6,
+    4074.9,
+    3885.3,
+    3741.9,
+    3561.9,
+    3627.7,
+    3784.8,
+    3743.7,
+    3734.6,
+    3618.6,
+    3651.5
    ]
   },
   {
    "name": "Bitcoin",
-   "value": 48923.25,
-   "change_pct": -0.54,
-   "change_6m_pct": -18.5,
+   "value": 49302.93,
+   "change_pct": -1.11,
+   "change_6m_pct": -17.7,
    "spark": [
-    60016.43,
-    61485.3,
-    62257.57,
-    64956.11,
-    65230.03,
-    65340.3,
-    62763.32,
-    64880.19,
-    63402.17,
-    69266.19,
-    78564.98,
-    78548.63,
-    80350.05,
-    77270.47,
-    80901.46,
-    84379.06,
-    83553.85,
-    85557.56,
-    81762.56,
-    82017.6,
-    80790.84,
-    77198.21,
-    75942.12,
-    73964.47,
-    64893.95,
-    61210.98,
-    59959.48,
-    43018.34,
-    46930.45,
-    44772.54,
-    46998.79,
-    48923.25
+    59940.1,
+    62544.2,
+    63193.15,
+    64712.38,
+    66505.12,
+    63724.9,
+    63482.0,
+    64904.69,
+    62975.59,
+    73032.76,
+    79027.42,
+    77403.62,
+    79115.85,
+    76838.16,
+    81233.68,
+    84034.92,
+    84853.1,
+    83275.93,
+    83095.12,
+    81853.54,
+    80024.01,
+    77434.75,
+    75746.93,
+    71342.97,
+    62987.27,
+    59747.77,
+    59535.66,
+    46408.95,
+    47602.06,
+    45702.83,
+    49187.5,
+    49302.93
    ]
   }
  ],
@@ -510,60 +510,29 @@
    "emoji": "🌍",
    "stories": [
     {
-     "headline": "Russian strikes hit Kyiv after Christmas truce",
-     "summary": "Russian missile strikes on Kyiv came hours after a two-day Christmas ceasefire brokered by US President Donald Trump ended, injuring at least 11 people. The city mayor said water supply was cut to the entire eastern part of the capital. Finland said an object that entered its airspace was probably a Russian cruise missile.",
-     "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+     "headline": "Hezbollah military chief killed in Israeli strike",
+     "summary": "An Israeli air strike killed Hezbollah's chief of staff, Bilal Abu Issa, near Beirut, with Israel's military saying the attack was 'to remove an immediate threat'. Reports say it is the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month. The strike threatens to break Lebanon's fragile truce.",
+     "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
-     "paywalled": false,
-     "also": [
-      "Bloomberg Markets",
-      "FT"
-     ]
-    },
-    {
-     "headline": "China warns of global chaos over US chip law",
-     "summary": "China warned of global economic chaos over the US chip legislation. Trump has said he will sign the bill, which restricts China's access to advanced computing chips, but will use presidential discretion over which chips to sell. Trump himself acknowledged the law would 'likely cause a large-scale trade war, and worse'.",
-     "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "paywalled": false,
-     "also": [
-      "NPR World"
-     ]
-    },
-    {
-     "headline": "Deadly fire at Brazilian retirement home",
-     "summary": "At least 14 people were killed and eight injured in a fire at a retirement home in Santa Catarina state, southern Brazil, on Christmas Day. Local authorities are investigating the blaze. Other residents were rescued from the building.",
-     "link": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "paywalled": false,
-     "also": [
-      "Guardian World"
-     ]
-    },
-    {
-     "headline": "Ecuador floods and landslides kill 17",
-     "summary": "At least 17 people have died in landslides and floods in Esmeraldas province in northern Ecuador. The country is in a national emergency linked to El Nino.",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/17-people-killed-in-landslides-and-floods-in-ecuador?traffic_source=rss",
-     "source": "Al Jazeera",
      "paywalled": false,
      "also": [
       "Al Jazeera"
      ]
     },
     {
-     "headline": "US storms disrupt Christmas travel",
-     "summary": "Storms left thousands without power across the US, with the northeast hardest hit on Christmas Day. More than 2,700 flights were delayed and 400 cancelled. Flood warnings were also in place for coastal areas.",
-     "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+     "headline": "Beirut airport halts flights as Hezbollah protests block roads",
+     "summary": "Lebanon's national carrier cancelled 36 flights as Hezbollah supporters blocked access to Beirut airport and roads after the Christmas pause. Travellers were forced to drag luggage on foot in what is described as the worst showdown between Hezbollah and the government in years. Beirut has suspended all flights.",
+     "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
      "paywalled": false,
      "also": [
-      "BBC Science"
+      "Al Jazeera"
      ]
     },
     {
-     "headline": "Pope Leo decries suffering of children",
-     "summary": "In his traditional Christmas Day message, Pope Leo XIV called for an awakening of the world's conscience. He lamented 'the darkness and cold' suffered by children in Ukraine, Gaza and Sudan.",
-     "link": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+     "headline": "Russian strikes on Kyiv after ceasefire; Zelensky warns of more",
+     "summary": "Russia struck Kyiv with missiles soon after a Christmas truce ended, taking out the water supply in large parts of the city. One person was killed and 13 injured in Kyiv, with attacks also reported in Zaporizhzhia and Odesa. Zelensky warned of potential 'massive' Russian strikes ahead of the next ceasefire.",
+     "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
      "paywalled": false,
      "also": [
@@ -571,12 +540,44 @@
      ]
     },
     {
-     "headline": "Wildfire in New Zealand destroys 16 homes",
-     "summary": "A wildfire in New Zealand destroyed 16 homes and forced more than 600 people to evacuate on Christmas Day. Almost 100 firefighters were deployed to contain the blaze.",
-     "link": "https://www.aljazeera.com/news/2026/12/26/new-zealand-wildfire-destroys-16-homes-forces-hundreds-to-evacuate?traffic_source=rss",
-     "source": "Al Jazeera",
+     "headline": "Finland reports new Russian airspace violation",
+     "summary": "Finland's defence minister said it took the 'suspected territorial violation' seriously and an investigation has been launched. It follows days after Finland shot down a suspected missile.",
+     "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
      "paywalled": false,
      "also": []
+    },
+    {
+     "headline": "Israeli protests turn violent in Tel Aviv",
+     "summary": "Hundreds of pro-Netanyahu protesters broke through barricades onto Tel Aviv's main highway, and scores were injured as riot police used stun grenades. Eisenkot warned against incitement, and the demonstrations have included strong anti-Arab sentiment, according to NPR.",
+     "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "paywalled": false,
+     "also": [
+      "Al Jazeera",
+      "NPR World"
+     ]
+    },
+    {
+     "headline": "Crowd crushes kill dozens in Africa",
+     "summary": "A crowd crush at a stadium before a concert in Yaoundé, Cameroon, killed a number of people. In Nigeria, 21 people died in a crowd crush while waiting for food and Christmas gifts, a day after at least 19 died in similar incidents in the south.",
+     "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "paywalled": false,
+     "also": [
+      "BBC World"
+     ]
+    },
+    {
+     "headline": "Boko Haram kills 56 Chadian soldiers",
+     "summary": "Boko Haram militants attacked a Chadian military patrol in the Lake Chad region, killing 56 soldiers and wounding 145, the army said. The army said it killed more than 200 jihadist fighters in the clash. The attack comes amid a resurgence of jihadist violence across West Africa.",
+     "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "paywalled": false,
+     "also": [
+      "Guardian World",
+      "NPR World"
+     ]
     }
    ]
   },
@@ -586,59 +587,43 @@
    "emoji": "💷",
    "stories": [
     {
-     "headline": "HMRC owed £27bn in overdue tax",
-     "summary": "HMRC was owed £27bn in overdue payments this autumn, including corporation tax, VAT and PAYE. An expert said the figures show the UK is 'running on very thin margins'. The FT's reporting also notes China is on course for a $300bn tax record after a crackdown on the wealthy.",
-     "link": "https://www.theguardian.com/politics/2026/dec/25/hmrc-overdue-tax-vat-paye",
+     "headline": "Ford to end car production in Cologne",
+     "summary": "Ford is closing its Cologne plant, ending 100 years of car making in Germany. The German car industry is struggling amid fierce Chinese competition. The closure is described as shattering for the city by its lord mayor.",
+     "link": "https://www.theguardian.com/business/2026/dec/26/factory-closure-ford-cologne-niehl-germany",
      "source": "Guardian Business",
-     "paywalled": false,
-     "also": [
-      "FT"
-     ]
-    },
-    {
-     "headline": "China moves to regulate solar and battery output",
-     "summary": "China plans to regulate production capacity in its solar and lithium-battery industries next year. The aim is to tackle what it calls 'disorderly and irrational competition'. Separately, China's central bank flagged bond-market risks after a rally pushed yields to a record low.",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-26/china-plans-controls-for-solar-battery-output-capacity-in-2027",
-     "source": "Bloomberg Markets",
-     "paywalled": true,
-     "also": [
-      "Bloomberg Markets"
-     ]
-    },
-    {
-     "headline": "Cash-strapped Britons shop Boxing Day sales for essentials",
-     "summary": "Britons are using post-Christmas sales to stock up on everyday essentials rather than pricey items, Bloomberg reports. The shift reflects the cost-of-living squeeze. It comes as UK property prices diverge, with northern England and Scotland forecast to keep rising while southern England stalls.",
-     "link": "https://www.theguardian.com/business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027",
-     "source": "Guardian Business",
-     "paywalled": false,
-     "also": [
-      "Bloomberg Markets"
-     ]
-    },
-    {
-     "headline": "Amazon opens door to AI shopping assistants",
-     "summary": "Amazon is partnering with AI agent Instinct to recommend Amazon products and is discussing tie-ins with Meta and OpenAI. The FT reports the move comes despite a threat to its advertising revenue. Amazon also falls further behind Starlink in the satellite internet race.",
-     "link": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1",
-     "source": "FT",
-     "paywalled": true,
-     "also": [
-      "FT"
-     ]
-    },
-    {
-     "headline": "Copper faces $332bn mining investment gap",
-     "summary": "Copper hit a one-year low in mid-December even as a projected supply gap looms. An estimated $332bn in new mine investment is needed to close the gap by 2050, CNBC reports.",
-     "link": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
-     "source": "CNBC",
      "paywalled": false,
      "also": []
     },
     {
-     "headline": "Italy considers exit tax on wealthy",
-     "summary": "Giorgia Meloni's government is preparing an exit tax on wealthy individuals, which could end Italy's position as a haven for the super-rich. The levy has faced a backlash, and Meloni faces an election in 2027.",
-     "link": "https://www.theguardian.com/world/2026/dec/25/italy-exit-tax-super-rich-giorgia-meloni",
-     "source": "Guardian Business",
+     "headline": "Boxing Day footfall falls 11%",
+     "summary": "Footfall across all UK retail destinations was 11% below last year's level on Boxing Day, according to MRI Software figures. Shoppers were reported to be buying essentials amid cash-strapped conditions.",
+     "link": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
      "paywalled": false,
+     "also": []
+    },
+    {
+     "headline": "Value stocks beat growth by widest margin in decades",
+     "summary": "Value stocks have outperformed growth shares by the widest margin in decades, as the AI rally has unwound. Stocks seen as protection against downturns have soared.",
+     "link": "https://www.ft.com/content/688da54d-66e7-4abe-8309-915ecbc58cbc?syn-25a6b1a6=1",
+     "source": "FT",
+     "paywalled": true,
+     "also": []
+    },
+    {
+     "headline": "New ECB president faces tough start",
+     "summary": "Pablo Hernández de Cos takes over as ECB president in February. Economists polled by the FT cite a potential sovereign debt crisis and inflation among his biggest challenges.",
+     "link": "https://www.ft.com/content/b309b210-a415-445e-aaf2-13923d47ec46?syn-25a6b1a6=1",
+     "source": "FT",
+     "paywalled": true,
+     "also": []
+    },
+    {
+     "headline": "Colombia targets 40% cut in government spending",
+     "summary": "Colombian President Abelardo de la Espriella told ministers he intends to cut bureaucratic costs by 40%, following approval of his economic rescue package earlier this month.",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-26/colombia-s-de-la-espriella-targets-40-government-spending-cut",
+     "source": "Bloomberg Markets",
+     "paywalled": true,
      "also": []
     }
    ]
@@ -649,49 +634,77 @@
    "emoji": "⚽",
    "stories": [
     {
-     "headline": "Boxing Day Test starts with rain in Melbourne",
-     "summary": "Only 29 overs were possible on the opening day of the Australia v New Zealand third Test at the MCG. Jamieson and Henry returned for New Zealand, who chose to bowl, while Cummins and Hazlewood came back for Australia. Jamieson reached 100 Test wickets, matching Richard Hadlee.",
-     "link": "https://www.cricinfo.com/ci/content/story/1568334.html?ex_cid=OTC-RSS",
-     "source": "ESPNcricinfo",
+     "headline": "Aston Villa beat Leeds 2-0",
+     "summary": "Aston Villa won 2-0 at home to Leeds, with Ilia Gruev scoring a calamitous own goal. Unai Emery's side moved above Leeds into fifth in the Premier League table. Alejandro Garnacho wants to leave in January, Emery said, though the manager was frosty when asked for an update.",
+     "link": "https://www.bbc.co.uk/sport/football/videos/c65y1wwpkdyno?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Premier League",
      "paywalled": false,
      "also": [
+      "BBC Aston Villa",
+      "Guardian AU Sport"
+     ]
+    },
+    {
+     "headline": "Man City beat Newcastle 2-1",
+     "summary": "Jeremy Doku's curling effort gave Manchester City a 2-1 win over Newcastle, cancelling out another error by Gianluigi Donnarumma. It is City's back-to-back league wins for the first time since October.",
+     "link": "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Premier League",
+     "paywalled": false,
+     "also": [
+      "BBC Premier League",
+      "Guardian AU Sport"
+     ]
+    },
+    {
+     "headline": "Brighton thrash Fulham 4-0",
+     "summary": "Jack Hinshelwood scored twice as Brighton beat Fulham 4-0 at Craven Cottage to move up to second in the Premier League.",
+     "link": "https://www.bbc.co.uk/sport/football/videos/cq0l3ee763rdo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Premier League",
+     "paywalled": false,
+     "also": []
+    },
+    {
+     "headline": "Hull and Liverpool draw 1-1",
+     "summary": "Hull equalised through John Egan in a contentious goal, with play stopped for a foul on Joe Gomez while Liverpool were briefly down to ten men. The 1-1 draw left Liverpool still without a Premier League win at Hull, and Iraola criticised the referee.",
+     "link": "https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Premier League",
+     "paywalled": false,
+     "also": [
+      "BBC Premier League",
+      "Guardian AU Sport"
+     ]
+    },
+    {
+     "headline": "England take control against South Africa in Centurion Test",
+     "summary": "South Africa were dismissed for 247 on the first day of the second Test, with captain Temba Bavuma making 84. Ollie Robinson set the tone with the ball, and Joe Root was struck by a boundary peg but a scan showed no damage.",
+     "link": "https://www.bbc.co.uk/sport/cricket/articles/cqkgg1wm9ry3o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Cricket",
+     "paywalled": false,
+     "also": [
+      "BBC Cricket",
       "ESPNcricinfo",
       "Guardian AU Sport"
      ]
     },
     {
-     "headline": "Asa Tribe ruled out of England tour",
-     "summary": "Asa Tribe is out of the Boxing Day Test and the rest of England's tour of South Africa after eye surgery on Christmas Eve. Jamie Smith is likely to return to the XI at No. 3, while Jordon Cox will keep wicketkeeping duties.",
-     "link": "https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Cricket",
+     "headline": "Bristol and Gloucester win in Premiership Rugby",
+     "summary": "Bristol beat Newcastle 36-14 with six tries to go top of the Premiership. Gloucester won at Sale, their first league win over the Sharks at home since October 2019, moving to third.",
+     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cwzr5d5gy838o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Rugby Union",
      "paywalled": false,
      "also": [
-      "ESPNcricinfo"
+      "BBC Rugby Union"
      ]
     },
     {
-     "headline": "Jake Paul vows to fight on after knockout loss",
-     "summary": "Jake Paul was knocked out by Cedric Doumbe, his second straight knockout loss. Paul said he is in concussion protocol, and he vowed to keep fighting despite earlier promising to retire if he lost.",
+     "headline": "Golf and other sport briefs",
+     "summary": "Jake Paul vowed to fight on after a knockout loss to Doumbé, saying he is in concussion protocol. Exeter's England winger Immanuel Feyi-Waboso returns from an ankle injury on the bench.",
      "link": "https://www.theguardian.com/sport/2026/dec/25/jake-paul-retirement-cedric-doumbe-knockout-ksi-boxing",
      "source": "Guardian AU Sport",
      "paywalled": false,
-     "also": []
-    },
-    {
-     "headline": "LeBron and Bronny James face off in NBA",
-     "summary": "LeBron and Bronny James became the first father and son to face each other in the NBA. LeBron scored 24 points as the Sixers routed the Lakers 126-104 on Christmas Day.",
-     "link": "https://www.theguardian.com/sport/2026/dec/25/lebron-james-bronny-father-son-nba-christmas-lakers-sixers",
-     "source": "Guardian AU Sport",
-     "paywalled": false,
-     "also": []
-    },
-    {
-     "headline": "De Zerbi wants Tottenham to spend in January",
-     "summary": "Roberto De Zerbi said Tottenham must spend in the January transfer window to keep up with rivals, noting Arsenal and Liverpool have won and spent money. The club's net outlay was £156m over the summer. He also backed Dominic Solanke to find his goalscoring form.",
-     "link": "https://www.theguardian.com/football/2026/dec/25/de-zerbi-says-tottenham-must-spend-in-january-to-keep-up-with-competition",
-     "source": "Guardian AU Sport",
-     "paywalled": false,
-     "also": []
+     "also": [
+      "BBC Rugby Union"
+     ]
     }
    ]
   },
@@ -701,30 +714,32 @@
    "emoji": "🔬",
    "stories": [
     {
-     "headline": "Scientist studies red crab migration on Christmas Island",
-     "summary": "A Scotland-based scientist is spending Christmas Day on Christmas Island to study the annual migration of red crabs, which number around 100 million. The work focuses on the animals' yearly movement.",
-     "link": "https://www.bbc.co.uk/news/videos/cmrlln9283p4o?at_medium=RSS&at_campaign=rss",
+     "headline": "Ecuador and Peru hit by El Niño floods and landslides",
+     "summary": "Ecuador landslides killed at least 17 people, while the mudslide death toll in Peru linked to El Niño has climbed to 73. Petroecuador halted output at its largest refinery after floods. The climate phenomenon warms the eastern Pacific.",
+     "link": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
+     "source": "Guardian World",
+     "paywalled": false,
+     "also": [
+      "Bloomberg Markets"
+     ]
+    },
+    {
+     "headline": "Europe's gas storage recovers to 2021 levels",
+     "summary": "Depletion of Europe's gas buffers slowed this month, with inventories that started winter at a historic low inching back to 2021 levels. Russian LNG tankers are rushing to reach the EU before its seaborne import ban takes effect.",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-26/eu-s-gas-buffer-depletion-slows-with-stocks-back-at-2021-levels",
+     "source": "Bloomberg Markets",
+     "paywalled": true,
+     "also": [
+      "Bloomberg Markets"
+     ]
+    },
+    {
+     "headline": "US storm disrupts holiday travel",
+     "summary": "A US storm continued to disrupt holiday travel, with the northeast hardest hit on Christmas. Flight delays and cancellations continued into Saturday morning.",
+     "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
      "source": "BBC Science",
      "paywalled": false,
      "also": []
-    },
-    {
-     "headline": "AI threatens dubbing actors in Germany",
-     "summary": "Hundreds of German dubbing actors have objected for months to a contract they fear could eventually see them replaced by AI. The dispute highlights how AI is reshaping creative work.",
-     "link": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Tech",
-     "paywalled": false,
-     "also": []
-    },
-    {
-     "headline": "AI accelerates cyberattacks",
-     "summary": "CNBC reports AI is changing the game for cybersecurity experts, though hackers still use familiar break-in tactics. MarketWatch reports the NSA warned AI's ability to improve itself could overwhelm current security defenses.",
-     "link": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
-     "source": "CNBC",
-     "paywalled": false,
-     "also": [
-      "MarketWatch"
-     ]
     }
    ]
   },
@@ -734,32 +749,28 @@
    "emoji": "🎬",
    "stories": [
     {
-     "headline": "Harry Potter TV series premieres to mixed reviews",
-     "summary": "The first two episodes of the new Harry Potter TV series have aired after years of waiting. The Guardian's review called it bigger and more fun than the films, while it reportedly cost £20m an episode.",
-     "link": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "paywalled": false,
-     "also": [
-      "Guardian Culture"
-     ]
-    },
-    {
-     "headline": "South African influencer found dead",
-     "summary": "Police in Johannesburg say fitness influencer and reality TV star Sbahle Mpisane, 33, was found dead and had been stabbed.",
-     "link": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
+     "headline": "Protests against Shah Rukh Khan film King",
+     "summary": "Protesters tore down posters of Shah Rukh Khan's latest film 'King' over a controversial fight scene. No further details were given in the reports.",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/protesters-tear-down-posters-of-shah-rukh-khans-latest-film?traffic_source=rss",
+     "source": "Al Jazeera",
      "paywalled": false,
      "also": []
     },
     {
-     "headline": "Wham's Last Christmas is Christmas number one",
-     "summary": "Wham's Last Christmas became the 75th Christmas number one, on the 10th anniversary of George Michael's death. Strictly Come Dancing also crowned its Christmas champions.",
-     "link": "https://www.bbc.co.uk/news/articles/cqy778zkn448o?at_medium=RSS&at_campaign=rss",
+     "headline": "Harry Potter HBO show reaches 2.7m UK viewers",
+     "summary": "The HBO Harry Potter series was streamed by 2.7 million fans in the UK on Christmas Day. The King's Christmas message was watched by at least 5 million across several channels.",
+     "link": "https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o?at_medium=RSS&at_campaign=rss",
      "source": "BBC Entertainment",
      "paywalled": false,
-     "also": [
-      "BBC Entertainment"
-     ]
+     "also": []
+    },
+    {
+     "headline": "AJ Odudu on I'm a Celebrity experience",
+     "summary": "AJ Odudu described her I'm a Celebrity jungle experience as psychological warfare. She had been called 'aggressive' by Mariella Frostrup on the show, which sparked a national conversation about prejudice faced by black women.",
+     "link": "https://www.theguardian.com/tv-and-radio/2026/dec/26/aj-odudu-on-her-im-a-celebrity-jungle-nightmare-mariella-frostrup",
+     "source": "Guardian Culture",
+     "paywalled": false,
+     "also": []
     }
    ]
   },
@@ -769,34 +780,34 @@
    "emoji": "🌱",
    "stories": [
     {
-     "headline": "Bhutan certified malaria-free",
-     "summary": "The WHO has certified Bhutan as malaria-free, the 48th nation to eradicate the disease. The milestone follows six decades of work in the Himalayan kingdom.",
-     "link": "https://www.goodnewsnetwork.org/buddhist-kingdom-becomes-48th-nation-to-eradicate-malaria/",
+     "headline": "Wisconsin expands free tuition for families earning $100k or less",
+     "summary": "The University of Wisconsin expanded Bucky's Tuition Promise to cover any students whose families earn $100,000 or less a year. The programme has already covered tuition and fees for 8,462 Wisconsin students.",
+     "link": "https://www.goodnewsnetwork.org/wisc-families-earning-100k-can-send-students-to-university-in-madison-tuition-free/",
      "source": "Good News Network",
      "paywalled": false,
      "also": []
     },
     {
-     "headline": "Man who collected 20,000 winter items retires as Sock Kid",
-     "summary": "Aiden Silverton, known as 'The Sock Kid', is wrapping up his final clothing drive after more than 10 years and 20,000 winter items donated. He began at age 7 after noticing a hole in a stranger's sock.",
-     "link": "https://www.goodnewsnetwork.org/sock-kid-aiden-silverton-20836-winter-items/",
+     "headline": "Lottery winner becomes world champion",
+     "summary": "Neil Jones, 62, who bought a pool table with his lottery winnings, won the WPA Blackball World Finals in South Africa on October 28. He and his partner won the event after arriving with less than $20 in his pocket.",
+     "link": "https://www.goodnewsnetwork.org/he-bought-a-pool-table-after-winning-the-lottery-now-hes-a-world-champion/",
      "source": "Good News Network",
      "paywalled": false,
      "also": []
     },
     {
-     "headline": "Viral video helps 81-year-old retire",
-     "summary": "81-year-old Paul McCarthy is spending Christmas as a retiree for the first time after a viral video from a Melbourne content creator. He had been mowing lawns seven days a week to support himself and his wife.",
-     "link": "https://www.goodnewsnetwork.org/christmas-miracle-81-year-old-retire/",
-     "source": "Good News Network",
+     "headline": "Bhutan certified malaria-free and UNESCO adds sesame bread",
+     "summary": "Bhutan has been certified malaria-free. UNESCO added Jerusalem's sesame bread, ka'ak al-Quds, to the world heritage list.",
+     "link": "https://www.npr.org/2026/12/26/nx-s1-6078171/unesco-adds-jerusalems-iconic-sesame-bread-kaak-al-quds-to-world-heritage-list",
+     "source": "NPR World",
      "paywalled": false,
      "also": []
     },
     {
-     "headline": "Rare all-white panda survives into adulthood",
-     "summary": "A rare all-white giant panda in China has survived into adulthood. It is estimated to be nine years old, after first being sighted in 2019.",
-     "link": "https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood",
-     "source": "Guardian World",
+     "headline": "Hard cheese linked to heart health in new review",
+     "summary": "A review of dozens of previous studies found that moderate amounts of hard cheese are not bad for the heart and can be part of a healthy diet.",
+     "link": "https://www.goodnewsnetwork.org/eating-hard-cheeses-can-be-good-for-your-heart-new-study-says/",
+     "source": "Good News Network",
      "paywalled": false,
      "also": []
     }
@@ -808,11 +819,11 @@
    "emoji": "📖",
    "stories": [
     {
-     "headline": "Crimea Bridge reopens to cars",
-     "summary": "Russia has resumed road traffic across the Crimea Bridge under temporary arrangements after damage from Ukrainian attacks. The reopening comes as the bridge's repairs continue.",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-25/russia-reopens-crimea-bridge-to-passenger-cars-on-temporary-plan",
-     "source": "Bloomberg Markets",
-     "paywalled": true,
+     "headline": "Can putting away screens make for a happier life?",
+     "summary": "Many UK adults spend more than four hours online a day, prompting the question of what else they could do with that time. The piece asks whether stepping away from digital screens can make for a happier life.",
+     "link": "https://www.bbc.co.uk/news/articles/cvlyjy0g99jxo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Science",
+     "paywalled": false,
      "also": []
     }
    ]
@@ -820,7 +831,7 @@
  ],
  "feed_failures": [],
  "usage": {
-  "input_tokens": 12427,
-  "output_tokens": 3317
+  "input_tokens": 16298,
+  "output_tokens": 3480
  }
 }
