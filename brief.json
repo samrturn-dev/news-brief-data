@@ -1,7 +1,7 @@
 {
- "date": "2026-12-28",
- "reading_minutes": 7,
- "generated_at": "2026-12-28T06:45+00:00",
+ "date": "2026-12-29",
+ "reading_minutes": 6,
+ "generated_at": "2026-12-29T06:45+00:00",
  "markets": [
   {
    "name": "FTSE 100",
@@ -47,11 +47,10 @@
   },
   {
    "name": "SMI",
-   "value": 15090.84,
-   "change_pct": 1.07,
-   "change_6m_pct": 8.5,
+   "value": 15166.98,
+   "change_pct": 0.5,
+   "change_6m_pct": 6.6,
    "spark": [
-    13910.7,
     14223.9,
     14424.24,
     14215.3,
@@ -84,174 +83,174 @@
     15129.49,
     14834.26,
     14810.32,
-    15090.84
+    15166.98
    ]
   },
   {
    "name": "S&P 500",
-   "value": 7430.93,
-   "change_pct": 0.71,
-   "change_6m_pct": 1.0,
+   "value": 7418.97,
+   "change_pct": -0.16,
+   "change_6m_pct": -0.3,
    "spark": [
-    7357.49,
-    7483.23,
-    7482.71,
-    7543.59,
-    7443.28,
-    7411.98,
-    7437.63,
-    7723.55,
-    7728.2,
-    7745.06,
-    7674.37,
-    7730.99,
-    7666.6,
-    7636.36,
-    7585.73,
-    7764.7,
-    7743.41,
-    7666.45,
-    7801.77,
-    7805.45,
-    7690.73,
-    7623.68,
-    7720.39,
-    7688.62,
-    7520.93,
-    7416.59,
-    6910.39,
-    7297.49,
-    7405.98,
-    7258.07,
-    6893.46,
-    7349.16,
-    7430.93
+    7440.43,
+    7537.43,
+    7575.39,
+    7533.77,
+    7498.96,
+    7428.78,
+    7600.5,
+    7757.64,
+    7798.99,
+    7707.98,
+    7677.28,
+    7686.14,
+    7718.6,
+    7656.98,
+    7637.76,
+    7706.03,
+    7670.84,
+    7773.95,
+    7811.54,
+    7744.06,
+    7757.17,
+    7722.6,
+    7541.4,
+    7376.86,
+    7592.4,
+    7323.63,
+    7201.09,
+    7404.2,
+    7222.54,
+    7066.17,
+    7196.6,
+    7378.44,
+    7418.97
    ]
   },
   {
    "name": "VAS",
-   "value": 112.12,
-   "change_pct": 0.72,
-   "change_6m_pct": 4.1,
+   "value": 112.66,
+   "change_pct": 0.48,
+   "change_6m_pct": 4.3,
    "spark": [
-    107.74,
-    107.53,
-    108.08,
-    107.82,
-    108.22,
-    107.88,
-    109.49,
-    110.29,
-    113.36,
-    112.58,
-    111.2,
-    112.6,
-    111.61,
-    111.33,
-    109.06,
-    107.69,
-    108.49,
-    107.57,
-    107.52,
-    107.22,
-    107.77,
-    108.87,
-    108.83,
-    110.03,
-    112.11,
-    113.39,
-    110.13,
-    106.19,
-    109.5,
-    113.08,
-    112.64,
-    109.57,
+    108.03,
+    108.36,
+    107.19,
+    108.12,
+    107.55,
+    108.8,
+    109.78,
+    113.4,
+    112.73,
+    111.22,
+    111.82,
+    111.92,
+    111.44,
     110.23,
-    112.12
+    107.39,
+    108.1,
+    107.4,
+    106.7,
+    108.05,
+    108.67,
+    109.27,
+    108.57,
+    109.88,
+    109.05,
+    113.12,
+    112.16,
+    106.53,
+    108.61,
+    112.3,
+    113.16,
+    109.96,
+    109.08,
+    112.12,
+    112.66
    ]
   },
   {
    "name": "VEU",
-   "value": 117.74,
-   "change_pct": 0.76,
+   "value": 117.83,
+   "change_pct": 0.08,
    "change_6m_pct": 0.1,
    "spark": [
-    117.62,
-    119.0,
-    119.0,
-    117.43,
-    116.16,
-    115.44,
-    114.02,
-    116.4,
-    117.83,
-    119.06,
-    116.67,
-    117.29,
-    117.11,
-    117.01,
-    116.26,
-    115.43,
-    117.12,
-    117.31,
-    117.27,
-    116.66,
+    117.71,
+    118.95,
+    116.77,
+    117.02,
+    115.03,
+    115.8,
+    116.61,
+    117.57,
+    118.32,
+    117.58,
+    116.8,
+    117.16,
+    116.63,
+    117.03,
+    115.14,
+    116.32,
+    117.55,
+    117.6,
+    117.74,
+    115.91,
     115.82,
-    114.13,
-    112.91,
-    113.14,
-    114.38,
-    116.82,
-    116.44,
-    111.35,
-    114.14,
-    118.16,
-    116.54,
-    115.13,
-    117.0,
-    117.74
+    113.27,
+    113.39,
+    112.67,
+    115.6,
+    116.28,
+    111.19,
+    113.57,
+    116.59,
+    117.85,
+    115.46,
+    115.78,
+    117.74,
+    117.83
    ]
   },
   {
    "name": "VGS",
-   "value": 168.0,
-   "change_pct": 0.65,
-   "change_6m_pct": 6.1,
+   "value": 168.84,
+   "change_pct": 0.5,
+   "change_6m_pct": 6.2,
    "spark": [
-    158.36,
-    160.67,
-    160.98,
-    160.44,
-    160.48,
     158.98,
-    157.77,
-    159.55,
-    162.82,
-    163.92,
-    161.35,
-    160.04,
-    159.99,
-    160.02,
-    157.94,
-    158.46,
-    161.53,
-    162.4,
-    163.31,
-    164.29,
-    163.97,
-    162.23,
-    160.38,
-    160.57,
-    162.2,
-    163.29,
-    163.07,
-    157.97,
-    162.42,
-    166.05,
-    163.3,
-    162.5,
-    167.72,
-    168.0
+    160.87,
+    160.31,
+    160.49,
+    158.28,
+    158.82,
+    158.71,
+    162.95,
+    163.08,
+    161.72,
+    159.44,
+    159.85,
+    159.28,
+    158.37,
+    158.64,
+    159.75,
+    162.44,
+    163.56,
+    164.9,
+    164.36,
+    163.34,
+    161.11,
+    161.34,
+    159.2,
+    162.24,
+    165.19,
+    158.63,
+    161.38,
+    164.71,
+    164.75,
+    162.28,
+    164.44,
+    168.0,
+    168.84
    ]
   },
   {
@@ -292,14 +291,15 @@
     140.82,
     137.86,
     135.56,
+    142.64,
     143.42
    ]
   },
   {
    "name": "GBP/CHF",
-   "value": 1.1039,
-   "change_pct": 0.06,
-   "change_6m_pct": 3.3,
+   "value": 1.106,
+   "change_pct": 0.3,
+   "change_6m_pct": 3.5,
    "spark": [
     1.0689,
     1.0728,
@@ -334,13 +334,13 @@
     1.1141,
     1.1087,
     1.1032,
-    1.1039
+    1.106
    ]
   },
   {
    "name": "GBP/USD",
-   "value": 1.2778,
-   "change_pct": 0.22,
+   "value": 1.2775,
+   "change_pct": -0.08,
    "change_6m_pct": -3.2,
    "spark": [
     1.3197,
@@ -376,14 +376,14 @@
     1.2917,
     1.2792,
     1.275,
-    1.2778
+    1.2775
    ]
   },
   {
    "name": "GBP/AUD",
-   "value": 1.9666,
-   "change_pct": 0.31,
-   "change_6m_pct": 2.8,
+   "value": 1.9611,
+   "change_pct": -0.15,
+   "change_6m_pct": 2.5,
    "spark": [
     1.9135,
     1.9285,
@@ -418,14 +418,14 @@
     1.98,
     1.9844,
     1.9605,
-    1.9666
+    1.9611
    ]
   },
   {
    "name": "Gold",
-   "value": 3618.2,
-   "change_pct": -0.78,
-   "change_6m_pct": -10.4,
+   "value": 3630.0,
+   "change_pct": 0.75,
+   "change_6m_pct": -10.1,
    "spark": [
     4038.9,
     4167.5,
@@ -459,47 +459,47 @@
     3743.7,
     3734.6,
     3618.6,
-    3618.2
+    3630.0
    ]
   },
   {
    "name": "Bitcoin",
-   "value": 48224.17,
-   "change_pct": -2.18,
-   "change_6m_pct": -19.0,
+   "value": 48945.32,
+   "change_pct": -0.59,
+   "change_6m_pct": -18.6,
    "spark": [
-    59532.34,
-    63088.3,
-    64127.14,
-    63789.28,
-    66100.8,
-    63871.36,
-    63460.9,
-    64844.89,
-    63024.32,
-    78335.19,
-    80257.54,
-    77300.48,
-    78438.58,
-    78163.38,
-    81142.61,
-    84406.45,
-    84497.21,
-    81676.34,
-    81562.49,
-    82941.0,
-    80006.66,
-    78248.45,
-    75747.58,
-    68249.27,
-    61901.82,
-    60378.2,
-    59621.58,
-    47403.43,
-    47585.77,
-    47046.84,
-    49856.13,
-    48224.17
+    60138.38,
+    63547.88,
+    63802.03,
+    63899.46,
+    65044.81,
+    63908.17,
+    64055.95,
+    63910.59,
+    62818.65,
+    77083.41,
+    77830.29,
+    81271.74,
+    78259.52,
+    75612.51,
+    86602.91,
+    84458.09,
+    84763.58,
+    82546.32,
+    82141.46,
+    84011.97,
+    80805.08,
+    76677.3,
+    74584.65,
+    64128.05,
+    58798.98,
+    60494.71,
+    58867.99,
+    47297.52,
+    45696.64,
+    46406.33,
+    49297.64,
+    48945.32
    ]
   }
  ],
@@ -510,38 +510,13 @@
    "emoji": "🌍",
    "stories": [
     {
-     "headline": "Singapore charges Megaspeed over Nvidia chips",
-     "summary": "Singapore has charged Megaspeed International with allegedly fraudulently buying and transferring servers containing Nvidia chips, making it the first jurisdiction to bring charges against the firm at the centre of a US investigation. Prosecutors allege the company conspired to transfer 576 Nvidia-powered servers worth $161.84 million that were proceeds of crime. The company has been granted an eight-week extension before its next court hearing, which is due in February.",
-     "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
+     "headline": "US strikes Cuba; Trump refuses to rule out more",
+     "summary": "The US struck a Cuban navy shipyard and a drone facility in Havana, which Trump called 'precision strikes' destroying Cuba's offensive capability. Trump said the US 'may go all the way' and that Cuba posed a 'direct threat', while Cuba's leader vowed the country will not surrender. China, the EU, Mexico, Brazil and France were among those condemning the strikes, and Democrats plan a war powers measure in Congress.",
+     "link": "https://www.theguardian.com/world/2026/dec/29/cuba-leader-no-surrender-us-trump-threatens-more-strikes",
+     "source": "Guardian World",
      "paywalled": false,
      "also": [
-      "Al Jazeera",
-      "Bloomberg Markets",
-      "CNBC",
-      "FT",
-      "NPR World"
-     ]
-    },
-    {
-     "headline": "Trump lets China chip export bill become law without signature",
-     "summary": "Trump said he will not sign a bill that places tight limits on AI chip exports to China, calling it bad and dangerous for the US relationship with China, but will let it move forward. If he neither signs nor vetoes it within 10 days of receiving it, it becomes law automatically. Bloomberg reports he called the bill 'hostile and insulting' to China.",
-     "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "paywalled": false,
-     "also": [
-      "Bloomberg Markets",
-      "CNBC",
-      "FT"
-     ]
-    },
-    {
-     "headline": "Cuba tensions rise as US military activity grows",
-     "summary": "US Ambassador to the UN Mike Waltz called Cuba's regime 'shaky' as the US builds up military presence near the island, which the administration says is for training. Trump reportedly cast Cuba's drones and missiles as a direct threat and said 'we have a chance to free Cuba'. Democratic lawmakers, who take power in Congress next week, have pushed back against any new military conflict, and Cuban President Miguel Díaz-Canel says the country will not surrender.",
-     "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "paywalled": false,
-     "also": [
+      "BBC World",
       "CNBC",
       "FT",
       "Guardian World",
@@ -549,20 +524,30 @@
      ]
     },
     {
-     "headline": "Cameroon concert crush kills at least 21",
-     "summary": "At least 21 people died and 31 were injured in a crush at the Ngoa-Ekelle military stadium in Yaoundé as fans queued for a concert by French-Congolese rapper Tiakola. A government minister says far more concertgoers arrived than the venue could hold, and organisers have been detained. Witnesses said people pushed at the entrance, causing some to fall and be trampled.",
-     "link": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
+     "headline": "Russian missile strayed into Finnish airspace",
+     "summary": "Putin admitted a Russian cruise missile entered Finnish airspace, blaming a 'technical malfunction' after a phone call with Finnish President Alexander Stubb. The missile was reportedly bound for Ukraine and entered deep into Finland and Nato territory on December 23. It is a rare admission from the Russian leader.",
+     "link": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
      "paywalled": false,
      "also": [
-      "BBC Entertainment",
-      "Guardian World"
+      "FT",
+      "NPR World"
      ]
     },
     {
-     "headline": "Israel strikes senior Hezbollah military figure near Beirut",
-     "summary": "The Israeli military hit a senior member of Hezbollah's military wing in the Mount Lebanon area near Beirut, the closest attack to the Lebanese capital in several months. A funeral was held for the commander, and the strike is the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month. Three blasts were later reported in Beirut's southern suburbs, which a Lebanese lawmaker attributed to an accident at a shoe factory with no deaths or injuries.",
-     "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+     "headline": "Iran war: Hormuz shipping attacks continue",
+     "summary": "Iran's foreign minister Abbas Araghchi called the US a 'significant and urgent threat' to global peace, while ships were hit in the Strait of Hormuz. Trump said the US has 'total control' of Hormuz, but Iran questioned Washington's commitment to talks, saying direct talks hinge on US demands. Dozens of vessels have been attacked in and around Hormuz since December 14.",
+     "link": "https://www.aljazeera.com/news/liveblog/2026/12/29/iran-war-live-araghchi-calls-us-a-threat-to-peace-ships-hit-in-hormuz?traffic_source=rss",
+     "source": "Al Jazeera",
+     "paywalled": false,
+     "also": [
+      "CNBC"
+     ]
+    },
+    {
+     "headline": "Sudan accuses Ethiopia of involvement in war",
+     "summary": "Thousands of people are fleeing fighting near the Ethiopia border, and the UN humanitarian chief described reports as 'alarming'. Sudan accused neighbouring Ethiopia of involvement in its civil war, raising fears of a wider regional conflict in the Horn of Africa. The UN chief warned of 'devastating consequences' if the parties fail to end hostilities.",
+     "link": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
      "paywalled": false,
      "also": [
@@ -571,19 +556,17 @@
      ]
     },
     {
-     "headline": "Ebola cases in Congo top 14,000",
-     "summary": "Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths. The figures were given on Sunday. The outbreak was described as a major global health setback this year.",
-     "link": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
-     "source": "NPR World",
+     "headline": "Japan executes man for care home stabbings",
+     "summary": "Japan executed a man who stabbed 19 people to death in a care home, one of the country's deadliest mass killings. Japan has executed two men in total.",
+     "link": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
      "paywalled": false,
-     "also": [
-      "NPR World"
-     ]
+     "also": []
     },
     {
-     "headline": "Two women killed by Houthi missile debris in Riyadh",
-     "summary": "Two women were killed by debris from an intercepted Houthi missile in the Saudi capital, Riyadh, officials said. They are the first deaths in the city as a consequence of fighting with the Iran-backed rebel group since October.",
-     "link": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+     "headline": "Serbia opposition candidate wins presidential vote",
+     "summary": "Student List candidate Radomir Saičić won 83.7% of the vote in Serbia's presidential election, according to preliminary data from pollster CRTA. The student-led movement declared victory.",
+     "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
      "paywalled": false,
      "also": []
@@ -596,52 +579,53 @@
    "emoji": "💷",
    "stories": [
     {
-     "headline": "Trump calls Federal Reserve biggest US enemy",
-     "summary": "Trump said the Federal Reserve, 'not China, Russia, or anyone else', is the country's biggest and most dangerous enemy, resuming his attacks on the central bank and calling for lower interest rates. The remarks were reported by Al Jazeera, CNBC and others.",
-     "link": "https://www.aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia?traffic_source=rss",
+     "headline": "Asian stocks rise despite Cuba strikes",
+     "summary": "Stocks rose in Japan, South Korea, Taiwan and Hong Kong as investors brushed off the fallout from the US attacks on Cuba. Bloomberg reported Asian equities rising alongside Nasdaq futures, while Treasuries and the dollar slipped.",
+     "link": "https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba?traffic_source=rss",
      "source": "Al Jazeera",
      "paywalled": false,
-     "also": [
-      "CNBC"
-     ]
-    },
-    {
-     "headline": "Markets slip on chip concerns; gold falls",
-     "summary": "Asian shares slipped alongside US equity futures as concerns over chip-export restrictions weighed on sentiment at the start of the final trading week of the year, while Treasuries gained on haven demand. Gold also fell with equities, tracking worries about a possible new round of US-China trade hostilities. India's Nifty has shed more than 3% in December, putting its 11th straight year of gains at risk.",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap",
-     "source": "Bloomberg Markets",
-     "paywalled": true,
      "also": [
       "Bloomberg Markets"
      ]
     },
     {
-     "headline": "China's infrastructure spending slows",
-     "summary": "The FT reports China has put the brakes on its infrastructure spending splurge, leaving the world's second-largest economy more dependent on exports for growth. Al Jazeera adds that consumers are unwilling to spend, leaving the economy exposed to rising protectionism as it enters 2027.",
-     "link": "https://www.aljazeera.com/economy/2026/12/28/chinas-economy-is-entering-2027-burdened-by-consumers-who-wont-spend?traffic_source=rss",
-     "source": "Al Jazeera",
+     "headline": "Trump signals he will let chip export bill pass unsigned",
+     "summary": "Trump said a bill restricting AI chip exports would damage US relations with China, but he will let it move forward without his signature. Analysts quoted by MarketWatch say the curbs could spark Chinese retaliation, with optical stocks falling and rare earth stocks rallying.",
+     "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "paywalled": false,
+     "also": [
+      "CNBC",
+      "MarketWatch"
+     ]
+    },
+    {
+     "headline": "Poundstretcher nears administration",
+     "summary": "The budget retailer Poundstretcher is considering calling in administrators, a move that would threaten more than 3,000 jobs. A notice to start the process was reportedly expected as early as Tuesday, after efforts to find a viable offer failed.",
+     "link": "https://www.theguardian.com/business/2026/dec/28/poundstretcher-nears-administration-thousands-of-jobs-at-risk",
+     "source": "Guardian Business",
+     "paywalled": false,
+     "also": []
+    },
+    {
+     "headline": "Bitcoin lost almost half its value in 2026",
+     "summary": "Bitcoin lost almost half its value in dollar terms this year, despite conditions that might have been favourable for it, according to a Guardian column. Chinese stock markets, meanwhile, are on track for their biggest annual slide since the pandemic in the CSI 300 index after a 'brutal' tech sell-off.",
+     "link": "https://www.theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype",
+     "source": "Guardian Business",
      "paywalled": false,
      "also": [
       "FT"
      ]
     },
     {
-     "headline": "Boxing Day footfall down in UK",
-     "summary": "Almost 10% fewer people shopped on Boxing Day than last year, with high streets down 13%, as squeezed household budgets and poor weather deterred shoppers. Vodafone also said limited information about some customers was accessed in a cyber-attack on 22 December, affecting fewer than 25,000 customers.",
-     "link": "https://www.theguardian.com/business/2026/dec/27/fewer-shoppers-uk-high-streets-boxing-day-budgets-weather",
-     "source": "Guardian Business",
+     "headline": "Trump attacks Federal Reserve and calls for lower rates",
+     "summary": "Trump called the Federal Reserve the country's 'most dangerous enemy' and called for lower rates. MarketWatch reports Wall Street has tuned out the attacks, and Democrats are vowing to block any Trump moves to exert influence over the Fed.",
+     "link": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+     "source": "CNBC",
      "paywalled": false,
      "also": [
-      "Guardian Business"
+      "MarketWatch"
      ]
-    },
-    {
-     "headline": "Japan education minister resigns over fundraising scandal",
-     "summary": "Japan's education minister resigned as Prime Minister Sanae Takaichi sought to limit fallout from a scandal over his fundraising parties, which had delayed her legislative agenda. The resignation is a significant political development in Japan.",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-28/japan-s-education-minister-quits-in-fresh-blow-to-takaichi",
-     "source": "Bloomberg Markets",
-     "paywalled": true,
-     "also": []
     }
    ]
   },
@@ -651,41 +635,9 @@
    "emoji": "⚽",
    "stories": [
     {
-     "headline": "Man Utd beat Forest; Rashford ends goal drought",
-     "summary": "Manchester United beat Nottingham Forest 2-0 at Old Trafford, with goals from Youri Tielemans and Marcus Rashford, Rashford's first in 756 days. The win was United's third league win of the season and lifted them off the bottom of the Premier League under Mauricio Pochettino. Forest boss Oliver Glasner said he was to blame for United's goals.",
-     "link": "https://www.bbc.co.uk/sport/football/articles/cqn44m149vjro?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Premier League",
-     "paywalled": false,
-     "also": [
-      "BBC Premier League",
-      "Guardian AU Sport"
-     ]
-    },
-    {
-     "headline": "Arsenal held by Crystal Palace",
-     "summary": "Arsenal drew 1-1 with Crystal Palace at Selhurst Park, with Havertz's opener followed by a Disasi header for Palace. Palace boss Thomas Frank felt Havertz's goal should have been ruled out for handball. Arsenal remain top, but their lead is down to four points and they have now gone nine games without a clean sheet.",
-     "link": "https://www.bbc.co.uk/sport/football/articles/ck86634eg437o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Premier League",
-     "paywalled": false,
-     "also": [
-      "BBC Premier League",
-      "Guardian AU Sport"
-     ]
-    },
-    {
-     "headline": "Chelsea beat Coventry; Joao Pedro hat-trick",
-     "summary": "Joao Pedro scored a hat-trick as Chelsea won at Coventry, closing the gap on the Premier League top four. The striker had been out for two months before returning.",
-     "link": "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Premier League",
-     "paywalled": false,
-     "also": [
-      "BBC Premier League"
-     ]
-    },
-    {
-     "headline": "England and South Africa second Test at Centurion",
-     "summary": "Gus Atkinson's counter-attacking innings kept England alive on day two of the second Test against South Africa at Centurion Park, with a 75 giving England the edge in a see-sawing contest. South Africa apologised after a bat thrown by Aiden Markram struck an England supporter. Captain Temba Bavuma was assessed after discomfort in his right hand.",
-     "link": "https://www.bbc.co.uk/sport/cricket/articles/ckz66p30z2gpo?at_medium=RSS&at_campaign=rss",
+     "headline": "Bedingham's 182 sets up record chase for England",
+     "summary": "South Africa's David Bedingham made 182 on day three of the second Test at Centurion Park, and South Africa reached stumps on 405-9, a lead of 385. England, who need a record run chase to win and take the series, have called up spinner Jack Leach for the third Test.",
+     "link": "https://www.bbc.co.uk/sport/cricket/articles/cqx22p5z2161o?at_medium=RSS&at_campaign=rss",
      "source": "BBC Cricket",
      "paywalled": false,
      "also": [
@@ -695,20 +647,29 @@
      ]
     },
     {
-     "headline": "Australia and New Zealand third Test at MCG",
-     "summary": "New Zealand took the lead on day three of the Boxing Day Test at the MCG, with Conway and Ravindra giving them the edge after Josh Hazlewood broke a solid opening stand for Australia. Ravindra took 4 for 14 to bowl Australia out on day two. Alex Carey, playing with a broken finger, took three catches for Australia.",
-     "link": "https://www.bbc.co.uk/sport/cricket/articles/cqlyy553xed5o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Cricket",
+     "headline": "Australia on top at MCG after fourth-day tea",
+     "summary": "Australia were effectively 11 for 3 at tea on day four of the Boxing Day Test against New Zealand, having removed three wickets while wiping out New Zealand's 146-run first-innings deficit. Play continued in temperatures above 40C.",
+     "link": "https://www.cricinfo.com/ci/content/story/1568698.html?ex_cid=OTC-RSS",
+     "source": "ESPNcricinfo",
      "paywalled": false,
      "also": [
-      "ESPNcricinfo",
       "Guardian AU Sport"
      ]
     },
     {
-     "headline": "Leicester top Prem after Bath rout; Exeter edge Saracens",
-     "summary": "Leicester beat Bath with four first-half tries at The Rec to return to the top of Premiership Rugby. Exeter beat Saracens 20-19 with a late penalty. In the URC, Munster beat Leinster at Thomond Park, Ulster beat Connacht, and Glasgow edged Edinburgh to go top.",
-     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c6x2e9emj5deo?at_medium=RSS&at_campaign=rss",
+     "headline": "Man Utd beat Forest; Rashford on song",
+     "summary": "Marcus Rashford's form has been praised as he helped United escape relegation worries under Mauricio Pochettino. Manchester United are open to selling Amad Diallo next month if it generates funds.",
+     "link": "https://www.theguardian.com/football/2026/dec/28/marcus-rashford-manchester-united-redemption-arc",
+     "source": "Guardian AU Sport",
+     "paywalled": false,
+     "also": [
+      "BBC Premier League"
+     ]
+    },
+    {
+     "headline": "Northampton win 11-try thriller",
+     "summary": "Northampton Saints beat Harlequins in an 11-try shootout at Allianz Stadium, with a McParland hat-trick helping the Prem champions outlast a spirited Harlequins side. Exeter's Henry Slade kicked a late winning penalty against Saracens.",
+     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/ckpqqlrnwdjgo?at_medium=RSS&at_campaign=rss",
      "source": "BBC Rugby Union",
      "paywalled": false,
      "also": [
@@ -716,18 +677,10 @@
      ]
     },
     {
-     "headline": "Socceroos coach Popovic steps down",
-     "summary": "Socceroos coach Tony Popovic has quit to take a club job, leaving Football Australia to find a replacement. His contract ran until after the postponed Asian Cup, and World Cup qualifying starts in September.",
-     "link": "https://www.theguardian.com/football/2026/dec/28/tony-popovic-socceroos-coach-successor-search-begins-football",
+     "headline": "Australia Socceroos coach Popovic steps down",
+     "summary": "Socceroos coach Tony Popovic's expected return to club football has left Football Australia needing to find a homegrown replacement decisively. Golf and Aston Villa items were not included in today's source material.",
+     "link": "https://www.theguardian.com/football/blog/2026/dec/29/socceroos-tony-popovic-exit-football-australia-uncertainty",
      "source": "Guardian AU Sport",
-     "paywalled": false,
-     "also": []
-    },
-    {
-     "headline": "Woods targets majors in 2027",
-     "summary": "Tiger Woods said he wants to return to golf's major championships next year as he reflects on his 'long journey' back to the sport's elite level.",
-     "link": "https://www.bbc.co.uk/sport/golf/articles/c6wyy7rp4x9yo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Golf",
      "paywalled": false,
      "also": []
     }
@@ -739,37 +692,29 @@
    "emoji": "🔬",
    "stories": [
     {
-     "headline": "Singapore first to charge Nvidia chip smuggling firm",
-     "summary": "Singapore's charges against Megaspeed mark the first criminal action against the cloud computing group suspected of aiding chip smuggling to China. The case is part of a wider US investigation involving Nvidia.",
-     "link": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips?traffic_source=rss",
-     "source": "Al Jazeera",
+     "headline": "Netherlands could remove 17Mt CO2 a year by 2040",
+     "summary": "A report says the Netherlands could develop significant carbon removal capacity by 2040, with annual volumes potentially reaching 17 million tonnes of CO2. The projection sits among several carbon storage developments this week.",
+     "link": "https://carbonherald.com/netherlands-could-remove-17-million-tonnes-of-co2-a-year-by-2040-report/?utm_source=rss&utm_medium=rss&utm_campaign=netherlands-could-remove-17-million-tonnes-of-co2-a-year-by-2040-report",
+     "source": "Carbon Herald",
+     "paywalled": false,
+     "also": []
+    },
+    {
+     "headline": "Carbon storage pilots and rules advance",
+     "summary": "Recoal has started underground emplacement of carbon-rich hydrochar in a Swiss mountain tunnel as a storage pilot. Iceland is proposing clearer rules for CO2 storage exploration, and the US Congress passed the Water Resources Development Act of 2026, which could open more sites for CO2 storage.",
+     "link": "https://carbonherald.com/recoal-launches-carbon-storage-pilot-in-swiss-mountain-tunnel/?utm_source=rss&utm_medium=rss&utm_campaign=recoal-launches-carbon-storage-pilot-in-swiss-mountain-tunnel",
+     "source": "Carbon Herald",
      "paywalled": false,
      "also": [
-      "FT"
+      "Carbon Herald"
      ]
     },
     {
-     "headline": "Ericsson boss urges European telecoms consolidation",
-     "summary": "Ericsson chief Per Narvinger said European telecoms groups should merge to compete with larger rivals, including Elon Musk's Starlink.",
-     "link": "https://www.ft.com/content/75d813af-7af2-445d-8a3c-dae4c7a0477a",
-     "source": "FT",
-     "paywalled": true,
-     "also": []
-    },
-    {
-     "headline": "US northeast braces for winter storm",
-     "summary": "Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.",
-     "link": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
+     "headline": "Quadrantid meteor shower peaks early January",
+     "summary": "The Quadrantid meteor shower is active until 12 January 2027, with peak viewing expected between 3 and 4 January. It is one of the year's notable sky events for early January.",
+     "link": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_medium=RSS&at_campaign=rss",
      "source": "BBC Science",
      "paywalled": false,
-     "also": []
-    },
-    {
-     "headline": "AI debt insurance costs hit record",
-     "summary": "The cost of credit default swaps linked to AI debt has risen throughout the year and reached new highs in recent weeks, according to the FT.",
-     "link": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1",
-     "source": "FT",
-     "paywalled": true,
      "also": []
     }
    ]
@@ -780,36 +725,26 @@
    "emoji": "🎬",
    "stories": [
     {
-     "headline": "Megaspeed court timeline",
-     "summary": "Megaspeed's criminal case has been adjourned, with the firm granted an eight-week extension before its next hearing in February. The case also involves an alleged affair between an ex-executive and Nvidia's Jensen Huang, which the items report but do not detail further.",
-     "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "paywalled": false,
-     "also": [
-      "Bloomberg Markets"
-     ]
-    },
-    {
-     "headline": "Ruth Jones rules out Gavin and Stacey return",
-     "summary": "Ruth Jones told The Times her hit show Gavin and Stacey will not return to television screens.",
-     "link": "https://www.bbc.co.uk/news/articles/cwd00jjkvlgpo?at_medium=RSS&at_campaign=rss",
+     "headline": "Samantha Morton nominated for Golden Globe",
+     "summary": "Samantha Morton said being in The Odyssey 'has changed my life', and she has been nominated for a Golden Globe for her role. She described feeling like 'the cat who's got the cream'.",
+     "link": "https://www.bbc.co.uk/news/articles/cm3ww8xqgqjlo?at_medium=RSS&at_campaign=rss",
      "source": "BBC Entertainment",
      "paywalled": false,
      "also": []
     },
     {
-     "headline": "Indian nun launches clothing brand",
-     "summary": "An Indian nun who accused a bishop of rape has launched a clothing brand called 'Stand By Me'. The items do not give further details of the allegation or any response from the bishop.",
-     "link": "https://www.npr.org/2026/12/27/nx-s1-6057850/indian-nun-who-accused-a-bishop-of-rape-launches-a-clothing-brand",
-     "source": "NPR World",
+     "headline": "Frank Ocean releases first song in six years",
+     "summary": "Frank Ocean released an untitled lo-fi song on Instagram, his first in six years, which the Guardian describes as a match for his run of classics ended in 2020. The track evokes Christmas heartache and new year resolve.",
+     "link": "https://www.theguardian.com/music/2026/dec/28/frank-ocean-first-song-in-six-years-untitled-review",
+     "source": "Guardian Culture",
      "paywalled": false,
      "also": []
     },
     {
-     "headline": "Rare Hobbit book sells for £5,200",
-     "summary": "A rare first edition of The Hobbit, found among donations at an Oxfam bookshop on Portobello Road in west London, sold for £5,200.",
-     "link": "https://www.bbc.co.uk/news/articles/c5n44x07mrx8o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Entertainment",
+     "headline": "Celebrities hit back at critics in 2026",
+     "summary": "A Guardian review looks at how artists fought back harder against critics this year, with online discourse as spicy as ever. The piece asks how long until artists face bot reviews.",
+     "link": "https://www.theguardian.com/media/2026/dec/28/2026-celebrity-critic-clashes",
+     "source": "Guardian Culture",
      "paywalled": false,
      "also": []
     }
@@ -821,33 +756,33 @@
    "emoji": "🌱",
    "stories": [
     {
-     "headline": "Los Angeles captures 3.3 billion gallons of stormwater",
-     "summary": "After powerful early-December storms, Los Angeles officials said the city captured and stored 3.3 billion gallons of stormwater between 30 November and 2 December. That is enough to fill more than 5,000 Olympic-sized pools.",
-     "link": "https://www.goodnewsnetwork.org/la-collects-3-bil-gallons-of-rainwater-during-storms/",
+     "headline": "Photon-counting CT scanners in commercial use in China",
+     "summary": "Chinese hospitals have started commercial use of photon-counting CT scanners developed by Neusoft Medical Systems after a decade of R&D. The scanners reduce patient radiation exposure by up to 90%.",
+     "link": "https://www.goodnewsnetwork.org/new-commercial-ct-scanner-design-cuts-patient-radiation-exposure-by-90/",
      "source": "Good News Network",
      "paywalled": false,
      "also": []
     },
     {
-     "headline": "Minnesota couple rescues motorists from frozen lake",
-     "summary": "A Minnesota couple took a back-road route home before Christmas Eve and came across motorists whose cars had crashed through frozen ice on a lake. Their decision may have saved a life.",
-     "link": "https://www.goodnewsnetwork.org/couples-back-road-whim-leads-to-save-motorists-crashed-in-frozen-lake/",
+     "headline": "US volunteering hits record high",
+     "summary": "83.8 million Americans volunteered through an organisation in 2025, the strongest year for formal volunteering in recorded US history. Nearly one in three Americans gave their time to help others.",
+     "link": "https://www.goodnewsnetwork.org/2025-saw-more-americans-than-ever-recorded-formally-volunteer-1-in-3/",
      "source": "Good News Network",
      "paywalled": false,
      "also": []
     },
     {
-     "headline": "Mosaic found where Aristotle taught",
-     "summary": "Archaeologists in northern Greece have unveiled a mosaic floor of thousands of pebbles, about 2,500 years old, covering 150 square metres. It was found in Mieza, inside a royal school built for Alexander the Great.",
-     "link": "https://www.goodnewsnetwork.org/greeks-uncover-ancient-mosaic-floor-in-hall-where-aristotle-taught/",
+     "headline": "99-year-old WWII veteran graduates from UCF",
+     "summary": "Ed Cerni, 99, a WWII Navy veteran, became the oldest graduate in the University of Central Florida's history. He had left school at 13 and fulfilled a goal decades in the making.",
+     "link": "https://www.goodnewsnetwork.org/99-year-old-wwii-veteran-ucf-oldest-graduate/",
      "source": "Good News Network",
      "paywalled": false,
      "also": []
     },
     {
-     "headline": "Real-life Love Actually airport reunions",
-     "summary": "Photos from airports including London Heathrow show families and friends reuniting for Christmas, recreating scenes reminiscent of the film Love Actually.",
-     "link": "https://www.goodnewsnetwork.org/real-life-scenes-of-love-actually-as-families-reunite-in-airport-home-for-christmas/",
+     "headline": "London's lost rivers brought back to the surface",
+     "summary": "A north London stream buried for decades was restored in 2016 and has been brought back into the sunlight. City Hall has now unveiled a plan to dig up other lost waterways in the capital.",
+     "link": "https://www.goodnewsnetwork.org/lost-rivers-buried-beneath-london-are-being-brought-into-the-sunlight-once-again/",
      "source": "Good News Network",
      "paywalled": false,
      "also": []
@@ -860,10 +795,10 @@
    "emoji": "📖",
    "stories": [
     {
-     "headline": "Theodore Major, forgotten English painter",
-     "summary": "The Guardian profiles Wigan-born artist Theodore Major, who was admired by John Berger and once rated above LS Lowry by Lowry himself, but who lived in squalor and died largely unknown. His masterpieces may now finally be seen, after a former financier bought his work at a Bonhams auction in Chester.",
-     "link": "https://www.theguardian.com/artanddesign/2026/dec/27/theodore-major-revival-wigan-forgotten-english-master",
-     "source": "Guardian Culture",
+     "headline": "Dog and outback cop's unlikely bond",
+     "summary": "Australian police officer David Worcester was determined to save an injured Malamute named Grinch McFly after witnessing the dog's devotion to its dead owner in a crash. The story shows how the rescue unfolded.",
+     "link": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
      "paywalled": false,
      "also": []
     }
@@ -872,7 +807,7 @@
  ],
  "feed_failures": [],
  "usage": {
-  "input_tokens": 17564,
-  "output_tokens": 4307
+  "input_tokens": 17710,
+  "output_tokens": 3419
  }
 }
