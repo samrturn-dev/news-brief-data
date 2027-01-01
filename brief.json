@@ -1,13 +1,13 @@
 {
- "date": "2026-12-31",
- "reading_minutes": 7,
- "generated_at": "2026-12-31T06:45+00:00",
+ "date": "2027-01-01",
+ "reading_minutes": 6,
+ "generated_at": "2027-01-01T06:45+00:00",
  "markets": [
   {
    "name": "FTSE 100",
-   "value": 10948.6,
-   "change_pct": 0.03,
-   "change_6m_pct": 4.3,
+   "value": 10960.3,
+   "change_pct": 0.11,
+   "change_6m_pct": 4.4,
    "spark": [
     10497.1,
     10651.8,
@@ -41,7 +41,8 @@
     10877.3,
     10496.6,
     10802.3,
-    10948.6
+    10948.6,
+    10960.3
    ]
   },
   {
@@ -88,43 +89,43 @@
   },
   {
    "name": "S&P 500",
-   "value": 7331.44,
-   "change_pct": -0.84,
-   "change_6m_pct": -2.2,
+   "value": 7265.61,
+   "change_pct": -0.9,
+   "change_6m_pct": -2.9,
    "spark": [
-    7499.36,
-    7503.85,
-    7515.34,
-    7457.69,
-    7408.3,
-    7316.15,
-    7736.52,
-    7753.11,
-    7785.76,
-    7641.16,
-    7675.7,
-    7631.47,
-    7673.52,
-    7619.98,
-    7650.5,
-    7704.13,
-    7651.54,
-    7818.93,
-    7807.24,
-    7659.44,
-    7663.43,
-    7743.98,
-    7568.92,
-    7549.94,
-    7561.67,
-    7175.83,
-    7182.78,
-    7401.26,
-    7257.08,
-    6984.58,
-    7301.33,
-    7430.93,
-    7331.44
+    7483.23,
+    7482.71,
+    7543.59,
+    7443.28,
+    7411.98,
+    7437.63,
+    7723.55,
+    7728.2,
+    7745.06,
+    7674.37,
+    7730.99,
+    7666.6,
+    7636.36,
+    7585.73,
+    7764.7,
+    7743.41,
+    7666.45,
+    7801.77,
+    7805.45,
+    7690.73,
+    7623.68,
+    7720.39,
+    7688.62,
+    7520.93,
+    7416.59,
+    6910.39,
+    7297.49,
+    7405.98,
+    7258.07,
+    6893.46,
+    7349.16,
+    7418.97,
+    7265.61
    ]
   },
   {
@@ -255,9 +256,9 @@
   },
   {
    "name": "VWRP",
-   "value": 143.76,
-   "change_pct": 0.24,
-   "change_6m_pct": 1.0,
+   "value": 143.46,
+   "change_pct": -0.21,
+   "change_6m_pct": 0.8,
    "spark": [
     142.3,
     142.44,
@@ -291,214 +292,214 @@
     137.86,
     135.56,
     142.64,
-    143.76
+    143.46
    ]
   },
   {
    "name": "GBP/CHF",
-   "value": 1.1047,
-   "change_pct": 0.0,
-   "change_6m_pct": 3.2,
+   "value": 1.1089,
+   "change_pct": 0.48,
+   "change_6m_pct": 3.5,
    "spark": [
-    1.0702,
-    1.0732,
-    1.0817,
-    1.0893,
-    1.087,
+    1.0714,
+    1.0783,
+    1.0834,
+    1.0894,
     1.0889,
-    1.0886,
-    1.0929,
-    1.0975,
-    1.0994,
-    1.0937,
+    1.0887,
+    1.088,
+    1.0902,
+    1.0982,
+    1.0849,
+    1.0941,
     1.0951,
-    1.0924,
-    1.0974,
-    1.1034,
-    1.0972,
-    1.0975,
-    1.096,
-    1.1007,
+    1.0948,
+    1.0985,
+    1.1044,
+    1.0951,
+    1.1025,
+    1.0965,
+    1.1,
+    1.1002,
+    1.104,
+    1.1044,
     1.1039,
-    1.1004,
-    1.102,
-    1.1017,
-    1.1003,
-    1.1011,
-    1.1072,
-    1.1011,
-    1.0938,
-    1.1042,
-    1.1138,
-    1.1133,
-    1.1098,
-    1.1027,
-    1.1047
+    1.0972,
+    1.1048,
+    1.1109,
+    1.0968,
+    1.0955,
+    1.1056,
+    1.1136,
+    1.1144,
+    1.1061,
+    1.1048,
+    1.1089
    ]
   },
   {
    "name": "GBP/USD",
-   "value": 1.2697,
-   "change_pct": -0.28,
-   "change_6m_pct": -4.2,
+   "value": 1.2667,
+   "change_pct": -0.27,
+   "change_6m_pct": -4.4,
    "spark": [
+    1.3251,
+    1.3398,
+    1.3387,
+    1.3479,
+    1.3375,
+    1.3287,
+    1.3427,
+    1.3491,
+    1.3491,
+    1.36,
+    1.3647,
+    1.355,
+    1.3517,
+    1.3509,
+    1.3383,
+    1.3343,
     1.3254,
-    1.3353,
-    1.3416,
-    1.3541,
-    1.3379,
-    1.329,
-    1.3492,
-    1.3455,
-    1.3498,
-    1.3537,
-    1.3638,
-    1.354,
-    1.3532,
-    1.3552,
-    1.3473,
-    1.3371,
+    1.3243,
     1.3229,
-    1.32,
-    1.3215,
-    1.3257,
-    1.3308,
-    1.3378,
-    1.3379,
-    1.3477,
-    1.3349,
-    1.3185,
-    1.3095,
-    1.3107,
-    1.3017,
-    1.3016,
-    1.2849,
-    1.2783,
-    1.2786,
-    1.2697
+    1.323,
+    1.3373,
+    1.3345,
+    1.3386,
+    1.3456,
+    1.3277,
+    1.3205,
+    1.3035,
+    1.3096,
+    1.2966,
+    1.305,
+    1.2841,
+    1.2778,
+    1.2778,
+    1.2667
    ]
   },
   {
    "name": "GBP/AUD",
-   "value": 1.9553,
-   "change_pct": -0.23,
-   "change_6m_pct": 1.5,
+   "value": 1.9574,
+   "change_pct": -0.26,
+   "change_6m_pct": 2.1,
    "spark": [
-    1.9256,
-    1.9248,
-    1.9318,
-    1.9317,
-    1.9108,
-    1.902,
-    1.9147,
-    1.9129,
-    1.9106,
-    1.9114,
-    1.906,
-    1.891,
-    1.8785,
-    1.8763,
-    1.8906,
-    1.8779,
-    1.8871,
-    1.9046,
-    1.8979,
-    1.8982,
-    1.906,
-    1.9029,
-    1.9038,
-    1.9239,
-    1.943,
-    1.9569,
-    1.9717,
-    1.9751,
-    1.9615,
-    1.9789,
-    1.9908,
-    1.9773,
-    1.964,
-    1.9553
+    1.9168,
+    1.9257,
+    1.9281,
+    1.9252,
+    1.9133,
+    1.9049,
+    1.9187,
+    1.9098,
+    1.9097,
+    1.9092,
+    1.9045,
+    1.8894,
+    1.8757,
+    1.8877,
+    1.8879,
+    1.876,
+    1.889,
+    1.9048,
+    1.9009,
+    1.8958,
+    1.9086,
+    1.901,
+    1.9043,
+    1.9414,
+    1.9399,
+    1.9591,
+    1.966,
+    1.9699,
+    1.9583,
+    1.977,
+    1.9967,
+    1.9676,
+    1.9612,
+    1.9574
    ]
   },
   {
    "name": "Gold",
-   "value": 3576.1,
-   "change_pct": 1.2,
-   "change_6m_pct": -11.4,
+   "value": 3596.7,
+   "change_pct": 1.79,
+   "change_6m_pct": -11.9,
    "spark": [
-    4038.5,
-    4157.4,
-    4005.7,
-    4018.8,
-    4050.2,
-    4036.3,
-    4152.6,
-    4419.7,
-    4437.3,
-    4571.4,
-    4653.3,
-    4396.4,
-    4439.0,
-    4351.9,
-    4424.9,
-    4298.0,
-    4186.7,
-    4187.1,
-    4190.6,
-    4181.1,
-    4060.4,
-    4051.6,
-    3940.4,
-    4114.5,
-    3886.3,
-    3685.5,
-    3535.8,
-    3679.5,
-    3797.1,
-    3689.6,
-    3677.9,
-    3646.7,
-    3576.1
+    4082.4,
+    4082.4,
+    4069.7,
+    4015.9,
+    4070.8,
+    4100.1,
+    4305.2,
+    4441.1,
+    4473.7,
+    4680.6,
+    4664.0,
+    4414.6,
+    4460.7,
+    4332.8,
+    4383.9,
+    4321.2,
+    4202.3,
+    4140.7,
+    4177.3,
+    4160.1,
+    4007.9,
+    4031.4,
+    4073.0,
+    4030.2,
+    3853.0,
+    3515.4,
+    3639.6,
+    3770.9,
+    3801.8,
+    3738.1,
+    3635.9,
+    3603.1,
+    3596.7
    ]
   },
   {
    "name": "Bitcoin",
-   "value": 51114.99,
-   "change_pct": 6.42,
-   "change_6m_pct": -12.7,
+   "value": 49323.4,
+   "change_pct": -1.23,
+   "change_6m_pct": -17.8,
    "spark": [
-    58558.86,
-    63995.02,
-    63758.22,
-    64796.6,
-    64098.5,
-    64725.31,
-    64597.5,
-    63551.88,
-    64506.25,
-    77755.27,
-    78245.81,
-    79671.97,
-    76568.12,
-    76150.32,
-    86172.28,
-    83502.61,
-    86480.3,
-    82912.23,
-    81500.8,
-    81311.89,
-    81267.59,
-    77345.05,
-    75223.15,
-    65305.06,
-    60094.09,
-    59866.37,
-    52760.89,
-    50420.13,
-    44234.39,
-    44984.32,
-    49236.99,
-    51114.99
+    60003.76,
+    63297.39,
+    62239.12,
+    64690.8,
+    64311.81,
+    62813.75,
+    64262.11,
+    63402.43,
+    64680.71,
+    78964.48,
+    77667.57,
+    79823.87,
+    77173.8,
+    76403.77,
+    84383.01,
+    83622.43,
+    85786.59,
+    83679.47,
+    81382.15,
+    81074.19,
+    77775.11,
+    80405.29,
+    73720.12,
+    64855.84,
+    61161.91,
+    59321.42,
+    45358.29,
+    46876.63,
+    43988.54,
+    47983.52,
+    48965.03,
+    49323.4
    ]
   }
  ],
@@ -509,55 +510,76 @@
    "emoji": "🌍",
    "stories": [
     {
-     "headline": "Trump signs ban on Chinese cars",
-     "summary": "President Trump has signed legislation banning Chinese cars from the US market, until at least 2042, according to a White House official. The measure is described as one of the biggest motor industry actions by Washington in decades, following national security and jobs concerns. Lawmakers and automotive giants had raised the alarm.",
-     "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+     "headline": "Avalanche buries Kashmir village",
+     "summary": "At least 60 to 65 people have been killed after an avalanche buried a remote village in Indian-controlled Kashmir, according to an Indian minister, with one report citing at least 31 dead earlier. A minister said recovery of bodies \"is proving difficult\" because of extreme weather. Search and rescue operations are continuing.",
+     "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
      "paywalled": false,
      "also": [
-      "Guardian Business"
-     ]
-    },
-    {
-     "headline": "New Year ceasefire between Ukraine and Russia",
-     "summary": "A second 48-hour ceasefire between Ukraine and Russia has taken effect. The New Year truce is due to last until the evening of 1 January, and follows deadly strikes from both sides.",
-     "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "paywalled": false,
-     "also": []
-    },
-    {
-     "headline": "US strikes on Cuba and the fallout",
-     "summary": "US military strikes hit a shipyard and military base in Havana, and Cuban President Miguel Díaz-Canel said Cuba \"will not kneel before the empire\". Trump said he was pursuing \"extremely good talks\" with unnamed Cuban officials but that his patience is \"not unlimited\". Lawmakers are questioning whether Cuba posed an imminent threat, and experts have cast doubt on Trump's claims about Cuba's drone programme.",
-     "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "paywalled": false,
-     "also": [
-      "Guardian World",
+      "BBC Science",
       "NPR World"
      ]
     },
     {
+     "headline": "Trump raises tariffs on Canadian cars to 35%",
+     "summary": "The White House said Trump has raised tariffs on Canadian passenger vehicles and auto parts from 25% to 35%, reigniting the trade war with Canada. The increase fell short of his previous threat to double tariffs on Canadian auto imports. Experts say the levies could disrupt North America's automotive sector, the second-largest in the world behind China.",
+     "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "paywalled": false,
+     "also": [
+      "CNBC",
+      "FT",
+      "Guardian World"
+     ]
+    },
+    {
+     "headline": "Trump weighs major new strikes on Iran",
+     "summary": "Reports say Trump discussed resuming major combat operations against Iran at a meeting with security officials, and Iran has warned it is 'locked and loaded'. Oil prices jumped more than 6% on the reports. Trump has also reportedly said there is 'nothing imminent'.",
+     "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "paywalled": false,
+     "also": [
+      "CNBC",
+      "FT",
+      "Guardian Business"
+     ]
+    },
+    {
+     "headline": "Russia and Ukraine hold New Year ceasefire",
+     "summary": "A 48-hour truce between Russia and Ukraine appears to be largely holding despite claims of violations from both sides, with Ukraine saying three people were killed on the first day. The two sides are also exchanging more prisoners. A third holiday ceasefire is set for 6 to 8 January for Orthodox Christmas.",
+     "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "paywalled": false,
+     "also": [
+      "Al Jazeera",
+      "NPR World"
+     ]
+    },
+    {
+     "headline": "US strikes on Cuba and fallout",
+     "summary": "Trump says the US is working to get stranded Americans out of Cuba, and said he had been briefed on Israeli intelligence that Cuba could target his Florida estate; Israel's former prime minister has denied knowledge of this. Trump has directed officials to identify groups that support the Cuban government for possible prosecution under a 1950s anti-communist law. Cuba released dissident Manuel Cuesta Morúa, who is now under house arrest, and Kim Jong Un urged Cuba to 'safeguard its sovereignty'.",
+     "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "paywalled": false,
+     "also": [
+      "Al Jazeera",
+      "BBC World",
+      "Guardian World"
+     ]
+    },
+    {
+     "headline": "Tour bus crash in Turkey kills 23",
+     "summary": "A tour bus travelling to Georgia for New Year celebrations plunged 50m down a slope in Turkey, killing 23 people and injuring 25. The crash is one of several serious incidents reported at the turn of the year.",
+     "link": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "paywalled": false,
+     "also": []
+    },
+    {
      "headline": "Al Jazeera cameraman killed in Sudan",
-     "summary": "Al Jazeera cameraman Al-Tayeb Hassan was killed in a drone strike on a hotel in Gedaref, Sudan, the broadcaster says. Reports described multiple explosions across the city.",
+     "summary": "Al Jazeera says its cameraman Al-Tayeb Hassan died in a drone strike on a hotel in Gedaref city, amid reports of multiple explosions across the city.",
      "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
-     "paywalled": false,
-     "also": []
-    },
-    {
-     "headline": "Mozambique beheadings condemned",
-     "summary": "A bishop says more than 30 Christians have been beheaded in Mozambique. The latest attacks have drawn condemnation from countries around the world.",
-     "link": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "paywalled": false,
-     "also": []
-    },
-    {
-     "headline": "Niger expels Arab nomads",
-     "summary": "Tens of thousands of Arab nomads have fled Niger ahead of a 31 December deadline to leave the country over alleged support for jihadists. Rights groups say the junta's order is unlawful and could leave Mahamid nomads stateless.",
-     "link": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order",
-     "source": "Guardian World",
      "paywalled": false,
      "also": []
     }
@@ -569,79 +591,77 @@
    "emoji": "💷",
    "stories": [
     {
-     "headline": "Snap to pay up to $500m over child safety",
-     "summary": "Snapchat owner Snap has agreed to pay up to $500m to settle a lawsuit brought by dozens of US states over child privacy. The firm will introduce features such as daily screen-time limits for teens in some states. Funds may go to crisis lifelines and youth mental health programmes.",
-     "link": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+     "headline": "FTSE 100 ends 2026 up 10%",
+     "summary": "The FTSE 100 rose by more than 10% in 2026, equalling its longest run of annual gains at six years in a row, despite war, rising interest rates and uncertainty over the AI boom.",
+     "link": "https://www.theguardian.com/business/2026/dec/31/ftse-100-shares-up-despite-war-rising-interest-rates",
+     "source": "Guardian Business",
+     "paywalled": false,
+     "also": []
+    },
+    {
+     "headline": "Oil posts biggest annual gain in five years",
+     "summary": "Brent and WTI crude posted their biggest annual gain in five years as reports of possible new US strikes on Iran lifted prices. Brent is on track to close 2026 about 45% higher than at the start of the year. Bloomberg reported US stocks fell on the last trading day of the year, with the S&P 500 down 0.9% for a four-month losing streak.",
+     "link": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+     "source": "Guardian Business",
+     "paywalled": false,
+     "also": [
+      "Bloomberg Markets",
+      "CNBC"
+     ]
+    },
+    {
+     "headline": "US bans Chinese cars until at least 2042",
+     "summary": "Trump has signed legislation banning Chinese cars from the US market until at least 2042, one of the biggest motor industry actions by Washington in decades. The move follows national security concerns and worries about jobs.",
+     "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
      "paywalled": false,
      "also": [
+      "BBC Business",
       "Guardian Business"
      ]
     },
     {
-     "headline": "Gucci boss apologises for customer remarks",
-     "summary": "Luca de Meo, boss of Gucci owner Kering, apologised after saying top customers are 'milked like cows' in leaked comments. Kering said the remarks \"do not reflect the substance or spirit of the discussion\". Kering shares slid after the leaked video emerged.",
-     "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "paywalled": false,
-     "also": [
-      "Guardian Business",
-      "MarketWatch"
-     ]
-    },
-    {
-     "headline": "Google reports stolen Gemini AI code",
-     "summary": "Google says cutting-edge AI code was stolen in a Christmas hack related to its Gemini models. The company disclosed the hack to the SEC, though it has not said why it considered the breach material. The breach adds to a wave of cyber-attacks linked to advanced AI systems.",
-     "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Business",
+     "headline": "Copper jumps after 15% US tariff",
+     "summary": "Copper futures rallied the most since July 2025 after Trump imposed a 15% US tariff on refined copper imports from 1 January. The duty is set to rise to 30% in 2028.",
+     "link": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
+     "source": "Al Jazeera",
      "paywalled": false,
      "also": [
       "CNBC"
      ]
     },
     {
-     "headline": "US copper tariff sends prices higher",
-     "summary": "The US will impose a 15% tariff on refined copper imports from 1 January, rising to 30% on 1 January 2028, the White House said. Copper jumped after the announcement. Oil also rose on reports Trump is weighing renewed strikes on Iran.",
-     "link": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b",
-     "source": "FT",
-     "paywalled": true,
+     "headline": "Millions face higher energy bills",
+     "summary": "A New Year's Day rise in the energy price cap will add about £440 a year to the typical gas and electricity bill, wiping out £100 support payments for millions of households. Cornwall Insight forecasts bills will fall by just 1% in spring.",
+     "link": "https://www.theguardian.com/business/2026/dec/31/uk-rise-energy-bills-gas-electricity-price-cap",
+     "source": "Guardian Business",
+     "paywalled": false,
      "also": [
-      "Bloomberg Markets",
-      "FT"
+      "BBC Business"
      ]
     },
     {
-     "headline": "Fed officials lean towards further rate rises",
-     "summary": "Minutes from the Federal Reserve's 8-9 December meeting show nearly all officials see the need for further rate hikes in 2027. Inflation is stuck at an elevated level. Some officials are open to increases larger than a quarter-point.",
-     "link": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
-     "source": "Guardian Business",
+     "headline": "Evergrande unit declared bankrupt",
+     "summary": "A Chinese court declared China Evergrande Group's main onshore property unit bankrupt, another step in dismantling one of the country's largest former real estate developers.",
+     "link": "https://www.bloomberg.com/news/articles/2027-01-01/chinese-court-declares-evergrande-s-main-onshore-unit-bankrupt",
+     "source": "Bloomberg Markets",
+     "paywalled": true,
+     "also": []
+    },
+    {
+     "headline": "Bet365 boss payout and profit fall",
+     "summary": "Bet365 founder Denise Coates received a £276m payout as the firm's profits fell by about 50%.",
+     "link": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
      "paywalled": false,
      "also": []
     },
     {
-     "headline": "Gold heads for worst year since 2013",
-     "summary": "Gold was on track for its biggest annual loss since 2013, as the US-Iran war, the unwinding of AI bets and tighter monetary policy hit precious metals. Indian stocks are also set for their first annual loss since 2015.",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-31/gold-set-for-worst-year-since-2013-as-war-and-rate-hikes-bite",
-     "source": "Bloomberg Markets",
-     "paywalled": true,
-     "also": [
-      "Bloomberg Markets"
-     ]
-    },
-    {
-     "headline": "Almost 6 million workers gain unfair dismissal protection",
-     "summary": "Around 6 million workers across Great Britain gain stronger protection against unfair dismissal from Friday. The change is part of the continued rollout of the Employment Rights Act, granting protection to qualifying employees after six months.",
-     "link": "https://www.theguardian.com/law/2026/dec/31/millions-of-workers-to-gain-stronger-unfair-dismissal-rights-from-friday",
-     "source": "Guardian Business",
+     "headline": "Woolworths cyber-attack cost A$647m",
+     "summary": "Australian supermarket Woolworths says a cyber-attack cost it $647m. It shut its website earlier this month after hackers gained access to its systems.",
+     "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
      "paywalled": false,
-     "also": []
-    },
-    {
-     "headline": "Sumitomo Mitsui to take control of Yes Bank",
-     "summary": "Japan's Sumitomo Mitsui Financial Group agreed to acquire a controlling stake in Yes Bank in a $5.7bn deal. It is the biggest foreign investment in India's financial sector, though Yes Bank shares fell after the announcement.",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-31/japan-s-smfg-to-get-control-of-yes-bank-in-5-7-billion-deal",
-     "source": "Bloomberg Markets",
-     "paywalled": true,
      "also": []
     }
    ]
@@ -652,43 +672,39 @@
    "emoji": "⚽",
    "stories": [
     {
-     "headline": "Liverpool come back to beat Aston Villa 5-2",
-     "summary": "Liverpool came from 2-0 down to beat Aston Villa 5-2 in the Premier League, after Tyrone Mings was sent off in the first half. Liverpool scored five second-half goals. Unai Emery criticised VAR after the red card, while Andoni Iraola praised his side's comeback.",
-     "link": "https://www.bbc.co.uk/sport/football/videos/c6y88933j152o?at_medium=RSS&at_campaign=rss",
+     "headline": "Liverpool beat Aston Villa 5-2",
+     "summary": "Liverpool came back to beat Aston Villa 5-2, after Villa had been playing well in the first half before a red card. A Villa fan said Villa could have been three or four goals ahead at that stage.",
+     "link": "https://www.bbc.co.uk/sport/football/videos/c63rr8jd4d5jo?at_medium=RSS&at_campaign=rss",
      "source": "BBC Aston Villa",
      "paywalled": false,
      "also": [
-      "BBC Aston Villa",
-      "BBC Premier League",
-      "Guardian AU Sport"
+      "BBC Aston Villa"
      ]
     },
     {
-     "headline": "Arsenal beat Fulham to extend lead",
-     "summary": "Arsenal came from behind to beat Fulham 2-1 at Craven Cottage, moving six points clear at the top of the Premier League. Fulham have now lost four successive games.",
-     "link": "https://www.bbc.co.uk/sport/football/videos/c5gm3eeepypro?at_medium=RSS&at_campaign=rss",
+     "headline": "JJ Gabriel joins Real Madrid",
+     "summary": "Real Madrid have agreed to sign 16-year-old JJ Gabriel from Manchester United on a three-year deal. United have agreed a compensation fee, believed to be more than the Fifa-regulation £300,000, after he walked out on the club in September.",
+     "link": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss",
      "source": "BBC Premier League",
      "paywalled": false,
      "also": [
+      "Al Jazeera",
       "Guardian AU Sport"
      ]
     },
     {
-     "headline": "Premier League results round-up",
-     "summary": "Man Utd beat Sunderland 2-0 at Old Trafford, with Marcus Rashford scoring, for back-to-back wins. Chelsea beat Ipswich 4-0, leaving Ipswich bottom. Brentford beat Coventry 3-1, and Bournemouth beat Crystal Palace 2-0. Nottingham Forest came from 2-0 down to draw 2-2 with Newcastle.",
-     "link": "https://www.bbc.co.uk/sport/football/videos/crkgv00eq2z2o?at_medium=RSS&at_campaign=rss",
+     "headline": "Pochettino's Man Utd have 'clicked', says Mainoo",
+     "summary": "Kobbie Mainoo feels head coach Mauricio Pochettino's methods have finally clicked after 10 games in charge of Manchester United.",
+     "link": "https://www.bbc.co.uk/sport/football/articles/cvlyyw1zk193o?at_medium=RSS&at_campaign=rss",
      "source": "BBC Premier League",
      "paywalled": false,
-     "also": [
-      "BBC Premier League",
-      "Guardian AU Sport"
-     ]
+     "also": []
     },
     {
-     "headline": "Australia cricket faces a difficult year",
-     "summary": "Australia's Test team had a dismal 2026, a year hyped as the start of a legacy-defining run. Steve Smith cast doubt on a return to the MCG and said rumours of retirement were 'news to him'. Nathan Lyon is reportedly in plans for the India tour, with Australia juggling spin options.",
-     "link": "https://www.theguardian.com/sport/2026/dec/30/australia-new-zealand-cricket-analysis",
-     "source": "Guardian AU Sport",
+     "headline": "England and Australia cricket",
+     "summary": "England are set to pick spinner Liam Patterson-White for the third Test decider in Cape Town, and Asa Tribe says he could have lost some sight in his right eye without emergency surgery on Christmas Eve. In Australia, Mitchell Starc is trying to return from a hamstring injury for the must-win Sydney Test against New Zealand, and Nathan Lyon remains in Australia's plans for India despite being dropped.",
+     "link": "https://www.cricinfo.com/ci/content/story/1569832.html?ex_cid=OTC-RSS",
+     "source": "ESPNcricinfo",
      "paywalled": false,
      "also": [
       "BBC Cricket",
@@ -697,24 +713,21 @@
      ]
     },
     {
-     "headline": "England batting under review",
-     "summary": "Coach Stephen Fleming says England will discuss moving Joe Root and Harry Brook up the order. Root may return to No.3 as England look to shore up faltering batting, with the series up for grabs at Cape Town next week. Asa Tribe said he could have lost some sight in his right eye without emergency surgery on Christmas Eve.",
-     "link": "https://www.bbc.co.uk/sport/cricket/articles/c9gkkmln345po?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Cricket",
-     "paywalled": false,
-     "also": [
-      "BBC Cricket",
-      "ESPNcricinfo"
-     ]
-    },
-    {
-     "headline": "South Africa win women's T20 series decider against India",
-     "summary": "South Africa restricted India to 134 in the decider, before a 96-run stand between Wolvaardt and Luus all but confirmed the win. The result came after South Africa's bowling first in the series decider.",
-     "link": "https://www.cricinfo.com/ci/content/story/1568974.html?ex_cid=OTC-RSS",
+     "headline": "Stokes leads Adelaide Strikers to top",
+     "summary": "Ben Stokes' all-round display took Adelaide Strikers to the top of the table, after Melbourne Stars were dismissed for 103 in pursuit of 168. Haris Rauf took 4 for 17 for the Strikers.",
+     "link": "https://www.cricinfo.com/ci/content/story/1569905.html?ex_cid=OTC-RSS",
      "source": "ESPNcricinfo",
      "paywalled": false,
+     "also": []
+    },
+    {
+     "headline": "Wallabies and Welsh derby fixtures",
+     "summary": "Bristol Bears, with AJ MacGinty returning, travel to Gloucester on New Year's Day, and Ulster's Juarno Augustus returns to face Leinster in the URC on Saturday. Welsh derby teams have also been named for 2 January.",
+     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmn8891yl435o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Rugby Union",
+     "paywalled": false,
      "also": [
-      "ESPNcricinfo"
+      "BBC Rugby Union"
      ]
     }
    ]
@@ -725,33 +738,24 @@
    "emoji": "🔬",
    "stories": [
     {
-     "headline": "Global temperatures back above 2C",
-     "summary": "Global temperatures have returned to more than 2C above preindustrial levels as a record-breaking El Niño shows no sign of fading. The Pacific region is worst hit, with deadly floods, mudslides and droughts.",
-     "link": "https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific",
-     "source": "Guardian World",
-     "paywalled": false,
-     "also": []
-    },
-    {
-     "headline": "Storms hit California and US East Coast",
-     "summary": "A powerful storm flooded streets and submerged vehicles in California, forcing the Rose Parade to be postponed for the first time in its 137-year history. Six people died during a US East Coast storm, and forecasters warn rain and winds could continue into the new year.",
-     "link": "https://www.bbc.co.uk/news/videos/c8wyy7er7zxdo?at_medium=RSS&at_campaign=rss",
+     "headline": "Rose Parade postponed for first time",
+     "summary": "The Rose Parade in California was postponed for the first time in its 137-year history because of a relentless storm. More than 35,000 customers statewide were without electricity and dozens of flights were delayed.",
+     "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
      "source": "BBC Science",
      "paywalled": false,
      "also": [
       "BBC Science",
-      "BBC World"
+      "BBC World",
+      "NPR World"
      ]
     },
     {
-     "headline": "Carbon removal and capture deals",
-     "summary": "Suriname Bamboo Company (SUBACO) signed a CO2 removal framework agreement with Remove Carbon Today. Separately, Verbio North America launched an early-stage evaluation of carbon capture and storage at its South Bend ethanol plant.",
-     "link": "https://carbonherald.com/subaco-signs-corc-framework-agreement-with-remove-carbon-today/?utm_source=rss&utm_medium=rss&utm_campaign=subaco-signs-corc-framework-agreement-with-remove-carbon-today",
-     "source": "Carbon Herald",
+     "headline": "UK electricity demand rises again",
+     "summary": "UK electricity demand rose for the third year in a row in 2026, as electric vehicle use surged, data centres grew and summer heat increased usage, according to Carbon Brief analysis.",
+     "link": "https://www.carbonbrief.org/analysis-evs-data-centres-and-summer-heat-lifts-uk-electricity-use-again-in-2026",
+     "source": "Carbon Brief",
      "paywalled": false,
-     "also": [
-      "Carbon Herald"
-     ]
+     "also": []
     }
    ]
   },
@@ -761,38 +765,33 @@
    "emoji": "🎬",
    "stories": [
     {
-     "headline": "New Year Honours include Nick Park and Lando Norris",
-     "summary": "Wallace and Gromit creator Nick Park has been knighted in the New Year Honours. Lando Norris, who won his first F1 title with McLaren in 2025, received an MBE, and Strictly judge Shirley Ballas was also recognised.",
-     "link": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Entertainment",
+     "headline": "Kiefer Sutherland faces assault charges",
+     "summary": "Actor Kiefer Sutherland is facing charges over an alleged assault on an Uber driver in a Hollywood incident. Sutherland has previously denied the allegations, arguing he was acting in self-defence.",
+     "link": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
      "paywalled": false,
-     "also": [
-      "Al Jazeera",
-      "Sky News Entertainment"
-     ]
+     "also": []
     },
     {
-     "headline": "Dune: Part Three to get China release",
-     "summary": "Screenings of Dune: Part Three in China will go ahead from Thursday, despite the cancellation of an earlier premiere. The premiere was reportedly cancelled after the costume designer cited the Dalai Lama as inspiration for a robe worn by Timothée Chalamet.",
-     "link": "https://www.theguardian.com/world/2026/dec/30/dune-part-three-shows-china-despite-row-dalai-lama-remarks",
-     "source": "Guardian World",
+     "headline": "Actor sues over GTA 6 character",
+     "summary": "Actor George Anthony Richardson is suing over the resemblance of Grand Theft Auto 6 character Boobie Ike to his own likeness, saying the images are 'substantially' similar.",
+     "link": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
      "paywalled": false,
-     "also": [
-      "BBC Entertainment"
-     ]
+     "also": []
     },
     {
-     "headline": "AI allegations against Australian writer",
-     "summary": "A magazine has removed stories by award-winning Australian writer Kailum Graves after claims they were AI-generated, which it described as \"troubling\". The items do not report a response from Graves.",
-     "link": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss",
+     "headline": "Nigerian singer surrenders after concert no-show",
+     "summary": "A Nigerian singer has surrendered to police after a concert no-show sparked a deadly rampage.",
+     "link": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
      "source": "BBC Entertainment",
      "paywalled": false,
      "also": []
     },
     {
-     "headline": "Nigerian singer sought after concert no-show",
-     "summary": "Nigerian singer Seyi Vibez is wanted by police after a concert no-show sparked a deadly rampage. Several deadly crowd-related incidents have occurred in Nigeria during the festive season.",
-     "link": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
+     "headline": "Reform proposes selling Channel 4",
+     "summary": "Reform says it would sell Channel 4 to help fund a stripped-back BBC, and wants to abolish the licence fee and stop government plans to charge every household an annual £150.",
+     "link": "https://www.bbc.co.uk/news/articles/cm788e8ppjjxo?at_medium=RSS&at_campaign=rss",
      "source": "BBC Entertainment",
      "paywalled": false,
      "also": []
@@ -805,33 +804,25 @@
    "emoji": "🌱",
    "stories": [
     {
-     "headline": "Brazil's deforestation hits record low",
-     "summary": "Brazil recorded its lowest deforestation levels in both the Amazon and the Cerrado since monitoring began. The Amazon Basin lost 1,288 square miles between July 2025 and 2026, a 42% reduction from the previous 12 months.",
-     "link": "https://www.goodnewsnetwork.org/record-low-deforestation-in-2026-seen-in-not-just-the-amazon-but-another-critical-ecosystem/",
+     "headline": "Trees absorbing more carbon than a century ago",
+     "summary": "A 100-year analysis of tree-ring data from 144 species across 500 forests shows trees have become markedly more efficient at photosynthesis since 1901. Trees are now absorbing about 25% more carbon than a century ago.",
+     "link": "https://www.goodnewsnetwork.org/trees-are-absorbing-25-more-carbon-now-than-a-century-ago-100-year-analysis-shows/",
      "source": "Good News Network",
      "paywalled": false,
      "also": []
     },
     {
-     "headline": "Iraq's marshes see water return",
-     "summary": "After five years of drought, water is returning to Iraq's central marshes, and families and their water buffalo are starting to return. Migratory birds and local fish will take longer to recover.",
-     "link": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
-     "source": "NPR World",
-     "paywalled": false,
-     "also": []
-    },
-    {
-     "headline": "Caracals return to Saudi desert",
-     "summary": "Conservationists returned two Arabian caracals to a reserve in Saudi Arabia, a species not recorded in the country's northwest since the 1990s. It is the first predator brought back under the ReWild Arabia programme.",
-     "link": "https://www.goodnewsnetwork.org/first-reintroduction-of-caracal-cat-in-saudi-arabia-at-royal-reserve/",
+     "headline": "Private landowners protect South African 'Flower Kingdom'",
+     "summary": "Private landowners in South Africa's Cape Floristic region have voluntarily committed their properties to a new suite of protected areas. The region has about 9,500 plant species, 70% of which are found nowhere else on Earth.",
+     "link": "https://www.goodnewsnetwork.org/private-landowners-in-south-africas-flower-kingdom-volunteer-their-properties-to-conservation/",
      "source": "Good News Network",
      "paywalled": false,
      "also": []
     },
     {
-     "headline": "Runner nears 365th charity half marathon",
-     "summary": "Mark Allison has run a half marathon every day since 1 January, raising about $10,300 for a hospice in memory of his family. He plans to complete his 365th straight run on New Year's Eve.",
-     "link": "https://www.goodnewsnetwork.org/mark-allison-365-half-marathons-hospice/",
+     "headline": "Kindness stories from 2026",
+     "summary": "Good News Network's year-end list highlights volunteers building beds for people in need, helpers on a snowy highway and people showing up outside prison gates.",
+     "link": "https://www.goodnewsnetwork.org/kindness-stories-2026-year-people-showed-up/",
      "source": "Good News Network",
      "paywalled": false,
      "also": []
@@ -844,11 +835,11 @@
    "emoji": "📖",
    "stories": [
     {
-     "headline": "Pessimism in the news",
-     "summary": "The Economist asks why newspapers report more bad news than good. The piece is a prompt to consider how news selection shapes what readers see of the world.",
-     "link": "https://www.economist.com/finance-and-economics/2026/12/30/in-praise-of-pessimistic-newspapers",
-     "source": "Economist Finance",
-     "paywalled": true,
+     "headline": "Greek wooden boat-building revival",
+     "summary": "Traditional wooden boat-building in Greece, a tradition thousands of years old, has declined sharply, but a new generation is working to revive the craft.",
+     "link": "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing",
+     "source": "NPR World",
+     "paywalled": false,
      "also": []
     }
    ]
@@ -856,7 +847,7 @@
  ],
  "feed_failures": [],
  "usage": {
-  "input_tokens": 19895,
-  "output_tokens": 3885
+  "input_tokens": 17277,
+  "output_tokens": 3736
  }
 }
